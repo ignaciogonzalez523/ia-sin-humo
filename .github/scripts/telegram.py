@@ -26,7 +26,7 @@ for i in nuevas[:8]:
     if len(msg) + len(bloque) > 3800:
         break
     msg += bloque
-msg += "\nhttps://ignaciogonzalez523.github.io/ia-sin-humo/"
+msg += "\nhttps://iasinhumo.pages.dev/"
 
 data = urllib.parse.urlencode({"chat_id": chat, "text": msg, "parse_mode": "HTML", "disable_web_page_preview": "true"}).encode()
 with urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/sendMessage", data=data, timeout=30) as r:
