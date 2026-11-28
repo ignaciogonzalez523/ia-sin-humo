@@ -1,5 +1,5 @@
 // Guarda la página para usarla sin conexión
-const C='ia-sin-humo-v4',BASE=['./','./index.html','./noticias.json','./hardware.json','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const C='ia-sin-humo-v5',BASE=['./','./index.html','./noticias.json','./hardware.json','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(BASE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);
