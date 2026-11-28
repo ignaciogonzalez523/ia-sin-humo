@@ -1,49 +1,374 @@
 {
-  "actualizado": "2026-11-27",
-  "destacado": {
-    "titulo": "Noviembre de los gigantes: Claude, Gemini y GPT sacan modelo nuevo en diez días",
-    "bajada": "Anthropic lanzó Claude Fable 5.2 el 9, Google la familia Gemini 4 entre el 10 y el 18, y OpenAI GPT-6.2 Astra y Sol el 17. Todos apuntan a lo mismo: un modelo tope para lo difícil, uno eficiente para el día a día y ventanas de contexto de un millón de tokens.",
-    "paraVos": "No hace falta cambiar de app cada semana. Elegí el modelo según la tarea: el grande para un trabajo práctico difícil y el eficiente para estudiar o redactar.",
-    "cat": "modelos",
-    "fecha": "2026-11-18",
-    "fuente": "tecadmin.net",
-    "url": "https://tecadmin.net/november-2026-ai-model-releases/"
+ "actualizado": "2026-11-27",
+ "destacado": {
+  "titulo": "Noviembre de los gigantes: Claude, Gemini y GPT sacan modelo nuevo en diez días",
+  "bajada": "Anthropic lanzó Claude Fable 5.2 el 9, Google la familia Gemini 4 entre el 10 y el 18, y OpenAI GPT-6.2 Astra y Sol el 17. Todos apuntan a lo mismo: un modelo tope para lo difícil, uno eficiente para el día a día y ventanas de contexto de un millón de tokens.",
+  "paraVos": "No hace falta cambiar de app cada semana. Elegí el modelo según la tarea: el grande para un trabajo práctico difícil y el eficiente para estudiar o redactar.",
+  "cat": "modelos",
+  "fecha": "2026-11-18",
+  "fuente": "tecadmin.net",
+  "url": "https://tecadmin.net/november-2026-ai-model-releases/"
+ },
+ "items": [
+  {
+   "fecha": "2026-11-24",
+   "cat": "modelos",
+   "titulo": "Ya van más de 20 modelos nuevos en noviembre",
+   "resumen": "Según el registro de llmgateway.io, en noviembre salieron más de 20 modelos de 14 empresas distintas. Los últimos fueron S1 Fast y S1 Pro, el 24.",
+   "paraVos": "No hace falta seguirlos todos: con mirar las 3 o 4 familias principales y probar con tus propias tareas alcanza.",
+   "fuente": "llmgateway.io",
+   "url": "https://llmgateway.io/timeline"
   },
-  "items": [
-    {"fecha": "2026-11-24", "cat": "modelos", "titulo": "Ya van más de 20 modelos nuevos en noviembre", "resumen": "Según el registro de llmgateway.io, en noviembre salieron más de 20 modelos de 14 empresas distintas. Los últimos fueron S1 Fast y S1 Pro, el 24.", "paraVos": "No hace falta seguirlos todos: con mirar las 3 o 4 familias principales y probar con tus propias tareas alcanza.", "fuente": "llmgateway.io", "url": "https://llmgateway.io/timeline"},
-    {"fecha": "2026-11-18", "cat": "modelos", "titulo": "Google lanza Gemini 4 Neon, pensado para agentes", "resumen": "Su calidad se acerca a la de Carbon, pero es más rápido. Está hecho para agentes que trabajan solos durante mucho tiempo. Cuesta US$3 por millón de tokens de entrada y US$15 de salida.", "paraVos": "Si usás Gemini para tareas largas de varios pasos, Neon es el punto medio entre precio y calidad.", "fuente": "llmgateway.io", "url": "https://llmgateway.io/timeline"},
-    {"fecha": "2026-11-17", "cat": "modelos", "titulo": "OpenAI presenta GPT-6.2 Astra y GPT-6.2 Sol", "resumen": "Son dos modelos para trabajo profesional que buscan bajar el costo de las tareas complejas. Astra es el más capaz, para programación difícil e investigación. Sol es el eficiente, para el uso de todos los días.", "paraVos": "La lógica es la misma en todas las empresas: un modelo grande para lo pesado y uno mediano para lo cotidiano.", "fuente": "The Neuron", "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-18-2026/"},
-    {"fecha": "2026-11-16", "cat": "modelos", "titulo": "Alibaba lanza Qwen4-Max: 2,4 billones de parámetros", "resumen": "Es un modelo de primer nivel con arquitectura de mezcla de expertos. Se usa sólo a través de la API, sin pesos abiertos, y la entrada cuesta US$1,50 por millón de tokens.", "paraVos": "Este Qwen no se puede descargar, a diferencia de otros modelos de la misma familia. Para correr algo en tu PC, buscá las versiones abiertas.", "fuente": "tecadmin.net", "url": "https://tecadmin.net/november-2026-ai-model-releases/"},
-    {"fecha": "2026-11-12", "cat": "apps", "titulo": "Claude se suma a videollamadas y llega a los agentes de empresa", "resumen": "Anthropic presentó Claude Meetings, que se suma a la videollamada y arranca el trabajo mientras se habla. También anunció que las empresas pueden correr Claude Managed Agents dentro de su propia red.", "paraVos": "Es la señal más clara del año: la IA pasa de contestar preguntas a trabajar sola en tareas largas.", "fuente": "Blog de Claude", "url": "https://claude.com/blog/category/announcements"},
-    {"fecha": "2026-11-12", "cat": "modelos", "titulo": "Gemini 4 Hydrogen reemplaza a Flash", "resumen": "Es el modelo rápido y barato de Google para el uso diario. Tiene nivel gratuito y cuesta US$1,50 por millón de tokens de entrada.", "paraVos": "Para estudiar o redactar en Gemini, este es el modelo de todos los días.", "fuente": "tecadmin.net", "url": "https://tecadmin.net/november-2026-ai-model-releases/"},
-    {"fecha": "2026-11-12", "cat": "industria", "titulo": "La IA podría sumar US$17.700 millones a la Argentina hacia 2030", "resumen": "Un estudio sobre competitividad en IA calcula que equivale al 2,1% del PBI proyectado para ese año, pero advierte que las empresas tienen que acelerar la adopción.", "paraVos": "Saber usar IA en el trabajo es una ventaja concreta en un país donde todavía pocas empresas la adoptaron formalmente.", "fuente": "APE / Camarco", "url": "https://www.camarco.org.ar/2026/11/12/la-ia-puede-sumar-us17-700-millones-a-la-argentina-hasta-2030-pero-necesita-acelerar-la-adopcion-en-empresas/"},
-    {"fecha": "2026-11-11", "cat": "local", "titulo": "MiniMax publica H3-Image con pesos abiertos", "resumen": "Es un modelo para generar imágenes cuyos pesos se pueden descargar. Salió sin precio en dólares porque no se vende por API.", "paraVos": "Los modelos de imagen abiertos se pueden correr en tu PC con herramientas como ComfyUI, si tenés una placa de video con suficiente memoria.", "fuente": "Capital and Compute", "url": "https://capitalandcompute.net/blog/new-ai-models-november-2026/"},
-    {"fecha": "2026-11-10", "cat": "apps", "titulo": "Claude suma planillas, pizarras y apps adentro del chat", "resumen": "Llegaron Claude Sheets, Whiteboards y Data, y las apps de otras empresas ahora se pueden abrir dentro de la conversación gracias a MCP.", "paraVos": "Podés armar una planilla o una pizarra de ideas sin salir del chat ni copiar y pegar entre programas.", "fuente": "Blog de Claude", "url": "https://claude.com/blog/category/announcements"},
-    {"fecha": "2026-11-10", "cat": "modelos", "titulo": "Gemini 4 Carbon llega a la API", "resumen": "Es el modelo de razonamiento más capaz de Google. Su precio de lanzamiento (US$2 / US$10 por millón de tokens) se duplica a partir del 1 de diciembre.", "paraVos": "Si lo estás probando por API, conviene hacerlo antes del 1 de diciembre.", "fuente": "tecadmin.net", "url": "https://tecadmin.net/november-2026-ai-model-releases/"},
-    {"fecha": "2026-11-09", "cat": "modelos", "titulo": "Anthropic lanza Claude Fable 5.2 y Mythos 5.2", "resumen": "Son el mismo modelo. Mythos tiene menos salvaguardas en ciberseguridad y biología y sólo lo usan organizaciones verificadas. Cuestan US$8 / US$40 y tienen 1 millón de tokens de contexto.", "paraVos": "Fable es la opción tope de Claude para programación y agentes. Para el uso normal, Opus o Sonnet 5.5 suelen alcanzar.", "fuente": "Capital and Compute", "url": "https://capitalandcompute.net/blog/new-ai-models-november-2026/"},
-    {"fecha": "2026-11-08", "cat": "apps", "titulo": "ChatGPT pasa a GPT-6 y Gemini 4 Argon queda para todos", "resumen": "OpenAI está llevando la familia GPT-6 a ChatGPT por etapas desde el 29 de octubre. Gemini 4 Argon está disponible para todos desde el 13 de octubre.", "paraVos": "Antes de pagar, revisá la página de planes de cada empresa: los precios y los nombres cambiaron varias veces desde septiembre.", "fuente": "Tech Insider", "url": "https://tech-insider.org/?p=55708"},
-    {"fecha": "2026-10-29", "cat": "industria", "titulo": "Argentina invierte en IA la mitad que el promedio regional", "resumen": "El país invierte el 0,12% de su PIB en IA contra el 0,22% del promedio latinoamericano, y sólo el 11,2% de las empresas la usa formalmente. Está sexto entre 19 países en el índice ILIA.", "paraVos": "Hay espacio para quien sepa aplicar IA a problemas concretos de industria y servicios.", "fuente": "iProfesional", "url": "https://www.iprofesional.com/tecnologia/467797-la-baja-inversion-y-la-escasa-adopcion-frenan-la-ia-en-argentina.amp"},
-    {"fecha": "2026-10-27", "cat": "apps", "titulo": "ChatGPT se conecta con el correo y el calendario de iCloud", "resumen": "Agregó plugins para iCloud Mail y Calendar en todos los planes, en la web, la app de escritorio y iOS.", "paraVos": "Las apps de IA se están conectando con tus herramientas. Revisá qué permisos les das.", "fuente": "Notas de versión de ChatGPT", "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"},
-    {"fecha": "2026-10-15", "cat": "local", "titulo": "Llegan cuatro modelos abiertos de primer nivel en dos semanas", "resumen": "Entre el 5 y el 17 de octubre salieron cuatro modelos abiertos con razonamiento de primer nivel, como Muse Spark Open de Meta. Los más grandes necesitan varias computadoras de alta memoria para correr.", "paraVos": "Lo abierto mejora rápido, pero los modelos grandes no entran en una notebook. Para tu PC conviene un modelo de 8B a 30B cuantizado.", "fuente": "Tech Insider", "url": "https://tech-insider.org/?p=42000"},
-    {"fecha": "2026-08-10", "cat": "local", "titulo": "Meta libera Muse Glimmer, de 30B, para correr en tu PC", "resumen": "Es un modelo abierto con licencia Apache 2.0 pensado para agentes locales. Cuantizado a unos 4 bits, ocupa menos de 20 GB.", "paraVos": "Con una placa de video de gama alta, o una Mac con mucha memoria, podés tener un asistente que funciona sin internet.", "fuente": "The Decoder", "url": "https://the-decoder.com/meta-returns-to-open-models-with-zuckerbergs-plan-to-out-copy-china-and-sell-compute-by-auction/"}
-  ],
-  "modelos": [
-    {"nombre": "Claude Fable 5.2", "empresa": "Anthropic", "fecha": "2026-11-09", "tipo": "grande", "uso": "Programación y agentes exigentes", "precio": "$8 / $40", "contexto": "1M", "entrada": 8},
-    {"nombre": "GPT-6.2 Astra", "empresa": "OpenAI", "fecha": "2026-11-17", "tipo": "grande", "uso": "Código difícil e investigación", "precio": "$8 / $40", "contexto": "1,05M", "entrada": 8},
-    {"nombre": "Gemini 4 Carbon", "empresa": "Google", "fecha": "2026-11-10", "tipo": "grande", "uso": "Razonamiento más capaz de Google", "precio": "$2 / $10 ($4 / $20 desde el 1/12)", "contexto": "1M", "entrada": 4},
-    {"nombre": "Claude Opus 5.5", "empresa": "Anthropic", "fecha": "2026-09-25", "tipo": "grande", "uso": "Tareas complejas y trabajo largo", "precio": "—", "contexto": "—", "entrada": null},
-    {"nombre": "Gemini 4 Neon", "empresa": "Google", "fecha": "2026-11-18", "tipo": "mediano", "uso": "Casi como Carbon, más rápido; agentes largos", "precio": "$3 / $15", "contexto": "1M", "entrada": 3},
-    {"nombre": "GPT-6.2 Sol", "empresa": "OpenAI", "fecha": "2026-11-17", "tipo": "mediano", "uso": "Eficiente para lo cotidiano", "precio": "$2 / $10", "contexto": "1,05M", "entrada": 2},
-    {"nombre": "Claude Sonnet 5.5", "empresa": "Anthropic", "fecha": "2026-09-28", "tipo": "mediano", "uso": "Más rápido y barato que Opus", "precio": "—", "contexto": "—", "entrada": null},
-    {"nombre": "Qwen4-Max", "empresa": "Alibaba", "fecha": "2026-11-16", "tipo": "mediano", "uso": "Frontera MoE a precio bajo; sólo API", "precio": "$1,50 / $4,50", "contexto": "1M", "entrada": 1.5},
-    {"nombre": "Gemini 4 Hydrogen", "empresa": "Google", "fecha": "2026-11-12", "tipo": "chico", "uso": "Rápido y barato; tiene nivel gratis", "precio": "$1,50 / $7,50", "contexto": "1M", "entrada": 1.5},
-    {"nombre": "Claude Haiku 5.5", "empresa": "Anthropic", "fecha": "2026-10-07", "tipo": "chico", "uso": "Mucho volumen y bajo costo", "precio": "—", "contexto": "—", "entrada": null},
-    {"nombre": "Muse Glimmer", "empresa": "Meta", "fecha": "2026-08-10", "tipo": "abierto", "uso": "30B para correr local; menos de 20 GB en 4 bits", "precio": "Gratis (descarga)", "contexto": "—", "entrada": null}
-  ],
-  "proximo": [
-    {"fecha": "2026-11-30", "texto": "Se retira Claude Sonnet 4.5; los pedidos pasan a Sonnet 5.5."},
-    {"fecha": "2026-12-01", "texto": "Gemini 4 Carbon duplica su precio de API a $4 / $20."},
-    {"fecha": "2026-12-11", "texto": "OpenAI apaga gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 y o3-pro en su API."},
-    {"fecha": "2027-01-22", "texto": "Se retira Claude Opus 4.5."}
+  {
+   "fecha": "2026-11-18",
+   "cat": "modelos",
+   "titulo": "Google lanza Gemini 4 Neon, pensado para agentes",
+   "resumen": "Su calidad se acerca a la de Carbon, pero es más rápido. Está hecho para agentes que trabajan solos durante mucho tiempo. Cuesta US$3 por millón de tokens de entrada y US$15 de salida.",
+   "paraVos": "Si usás Gemini para tareas largas de varios pasos, Neon es el punto medio entre precio y calidad.",
+   "fuente": "llmgateway.io",
+   "url": "https://llmgateway.io/timeline"
+  },
+  {
+   "fecha": "2026-11-17",
+   "cat": "modelos",
+   "titulo": "OpenAI presenta GPT-6.2 Astra y GPT-6.2 Sol",
+   "resumen": "Son dos modelos para trabajo profesional que buscan bajar el costo de las tareas complejas. Astra es el más capaz, para programación difícil e investigación. Sol es el eficiente, para el uso de todos los días.",
+   "paraVos": "La lógica es la misma en todas las empresas: un modelo grande para lo pesado y uno mediano para lo cotidiano.",
+   "fuente": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-18-2026/"
+  },
+  {
+   "fecha": "2026-11-16",
+   "cat": "modelos",
+   "titulo": "Alibaba lanza Qwen4-Max: 2,4 billones de parámetros",
+   "resumen": "Es un modelo de primer nivel con arquitectura de mezcla de expertos. Se usa sólo a través de la API, sin pesos abiertos, y la entrada cuesta US$1,50 por millón de tokens.",
+   "paraVos": "Este Qwen no se puede descargar, a diferencia de otros modelos de la misma familia. Para correr algo en tu PC, buscá las versiones abiertas.",
+   "fuente": "tecadmin.net",
+   "url": "https://tecadmin.net/november-2026-ai-model-releases/"
+  },
+  {
+   "fecha": "2026-11-12",
+   "cat": "apps",
+   "titulo": "Claude se suma a videollamadas y llega a los agentes de empresa",
+   "resumen": "Anthropic presentó Claude Meetings, que se suma a la videollamada y arranca el trabajo mientras se habla. También anunció que las empresas pueden correr Claude Managed Agents dentro de su propia red.",
+   "paraVos": "Es la señal más clara del año: la IA pasa de contestar preguntas a trabajar sola en tareas largas.",
+   "fuente": "Blog de Claude",
+   "url": "https://claude.com/blog/category/announcements"
+  },
+  {
+   "fecha": "2026-11-12",
+   "cat": "modelos",
+   "titulo": "Gemini 4 Hydrogen reemplaza a Flash",
+   "resumen": "Es el modelo rápido y barato de Google para el uso diario. Tiene nivel gratuito y cuesta US$1,50 por millón de tokens de entrada.",
+   "paraVos": "Para estudiar o redactar en Gemini, este es el modelo de todos los días.",
+   "fuente": "tecadmin.net",
+   "url": "https://tecadmin.net/november-2026-ai-model-releases/"
+  },
+  {
+   "fecha": "2026-11-12",
+   "cat": "industria",
+   "titulo": "La IA podría sumar US$17.700 millones a la Argentina hacia 2030",
+   "resumen": "Un estudio sobre competitividad en IA calcula que equivale al 2,1% del PBI proyectado para ese año, pero advierte que las empresas tienen que acelerar la adopción.",
+   "paraVos": "Saber usar IA en el trabajo es una ventaja concreta en un país donde todavía pocas empresas la adoptaron formalmente.",
+   "fuente": "APE / Camarco",
+   "url": "https://www.camarco.org.ar/2026/11/12/la-ia-puede-sumar-us17-700-millones-a-la-argentina-hasta-2030-pero-necesita-acelerar-la-adopcion-en-empresas/"
+  },
+  {
+   "fecha": "2026-11-11",
+   "cat": "local",
+   "titulo": "MiniMax publica H3-Image con pesos abiertos",
+   "resumen": "Es un modelo para generar imágenes cuyos pesos se pueden descargar. Salió sin precio en dólares porque no se vende por API.",
+   "paraVos": "Los modelos de imagen abiertos se pueden correr en tu PC con herramientas como ComfyUI, si tenés una placa de video con suficiente memoria.",
+   "fuente": "Capital and Compute",
+   "url": "https://capitalandcompute.net/blog/new-ai-models-november-2026/"
+  },
+  {
+   "fecha": "2026-11-10",
+   "cat": "apps",
+   "titulo": "Claude suma planillas, pizarras y apps adentro del chat",
+   "resumen": "Llegaron Claude Sheets, Whiteboards y Data, y las apps de otras empresas ahora se pueden abrir dentro de la conversación gracias a MCP.",
+   "paraVos": "Podés armar una planilla o una pizarra de ideas sin salir del chat ni copiar y pegar entre programas.",
+   "fuente": "Blog de Claude",
+   "url": "https://claude.com/blog/category/announcements"
+  },
+  {
+   "fecha": "2026-11-10",
+   "cat": "modelos",
+   "titulo": "Gemini 4 Carbon llega a la API",
+   "resumen": "Es el modelo de razonamiento más capaz de Google. Su precio de lanzamiento (US$2 / US$10 por millón de tokens) se duplica a partir del 1 de diciembre.",
+   "paraVos": "Si lo estás probando por API, conviene hacerlo antes del 1 de diciembre.",
+   "fuente": "tecadmin.net",
+   "url": "https://tecadmin.net/november-2026-ai-model-releases/"
+  },
+  {
+   "fecha": "2026-11-09",
+   "cat": "modelos",
+   "titulo": "Anthropic lanza Claude Fable 5.2 y Mythos 5.2",
+   "resumen": "Son el mismo modelo. Mythos tiene menos salvaguardas en ciberseguridad y biología y sólo lo usan organizaciones verificadas. Cuestan US$8 / US$40 y tienen 1 millón de tokens de contexto.",
+   "paraVos": "Fable es la opción tope de Claude para programación y agentes. Para el uso normal, Opus o Sonnet 5.5 suelen alcanzar.",
+   "fuente": "Capital and Compute",
+   "url": "https://capitalandcompute.net/blog/new-ai-models-november-2026/"
+  },
+  {
+   "fecha": "2026-11-08",
+   "cat": "apps",
+   "titulo": "ChatGPT pasa a GPT-6 y Gemini 4 Argon queda para todos",
+   "resumen": "OpenAI está llevando la familia GPT-6 a ChatGPT por etapas desde el 29 de octubre. Gemini 4 Argon está disponible para todos desde el 13 de octubre.",
+   "paraVos": "Antes de pagar, revisá la página de planes de cada empresa: los precios y los nombres cambiaron varias veces desde septiembre.",
+   "fuente": "Tech Insider",
+   "url": "https://tech-insider.org/?p=55708"
+  },
+  {
+   "fecha": "2026-10-29",
+   "cat": "industria",
+   "titulo": "Argentina invierte en IA la mitad que el promedio regional",
+   "resumen": "El país invierte el 0,12% de su PIB en IA contra el 0,22% del promedio latinoamericano, y sólo el 11,2% de las empresas la usa formalmente. Está sexto entre 19 países en el índice ILIA.",
+   "paraVos": "Hay espacio para quien sepa aplicar IA a problemas concretos de industria y servicios.",
+   "fuente": "iProfesional",
+   "url": "https://www.iprofesional.com/tecnologia/467797-la-baja-inversion-y-la-escasa-adopcion-frenan-la-ia-en-argentina.amp"
+  },
+  {
+   "fecha": "2026-10-27",
+   "cat": "apps",
+   "titulo": "ChatGPT se conecta con el correo y el calendario de iCloud",
+   "resumen": "Agregó plugins para iCloud Mail y Calendar en todos los planes, en la web, la app de escritorio y iOS.",
+   "paraVos": "Las apps de IA se están conectando con tus herramientas. Revisá qué permisos les das.",
+   "fuente": "Notas de versión de ChatGPT",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "fecha": "2026-10-15",
+   "cat": "local",
+   "titulo": "Llegan cuatro modelos abiertos de primer nivel en dos semanas",
+   "resumen": "Entre el 5 y el 17 de octubre salieron cuatro modelos abiertos con razonamiento de primer nivel, como Muse Spark Open de Meta. Los más grandes necesitan varias computadoras de alta memoria para correr.",
+   "paraVos": "Lo abierto mejora rápido, pero los modelos grandes no entran en una notebook. Para tu PC conviene un modelo de 8B a 30B cuantizado.",
+   "fuente": "Tech Insider",
+   "url": "https://tech-insider.org/?p=42000"
+  },
+  {
+   "fecha": "2026-08-10",
+   "cat": "local",
+   "titulo": "Meta libera Muse Glimmer, de 30B, para correr en tu PC",
+   "resumen": "Es un modelo abierto con licencia Apache 2.0 pensado para agentes locales. Cuantizado a unos 4 bits, ocupa menos de 20 GB.",
+   "paraVos": "Con una placa de video de gama alta, o una Mac con mucha memoria, podés tener un asistente que funciona sin internet.",
+   "fuente": "The Decoder",
+   "url": "https://the-decoder.com/meta-returns-to-open-models-with-zuckerbergs-plan-to-out-copy-china-and-sell-compute-by-auction/"
+  }
+ ],
+ "modelos": [
+  {
+   "nombre": "Claude Fable 5.2",
+   "empresa": "Anthropic",
+   "fecha": "2026-11-09",
+   "tipo": "grande",
+   "uso": "Programación y agentes exigentes",
+   "precio": "$8 / $40",
+   "contexto": "1M",
+   "entrada": 8
+  },
+  {
+   "nombre": "GPT-6.2 Astra",
+   "empresa": "OpenAI",
+   "fecha": "2026-11-17",
+   "tipo": "grande",
+   "uso": "Código difícil e investigación",
+   "precio": "$8 / $40",
+   "contexto": "1,05M",
+   "entrada": 8
+  },
+  {
+   "nombre": "Gemini 4 Carbon",
+   "empresa": "Google",
+   "fecha": "2026-11-10",
+   "tipo": "grande",
+   "uso": "Razonamiento más capaz de Google",
+   "precio": "$2 / $10 ($4 / $20 desde el 1/12)",
+   "contexto": "1M",
+   "entrada": 4
+  },
+  {
+   "nombre": "Claude Opus 5.5",
+   "empresa": "Anthropic",
+   "fecha": "2026-09-25",
+   "tipo": "grande",
+   "uso": "Tareas complejas y trabajo largo",
+   "precio": "—",
+   "contexto": "—",
+   "entrada": null
+  },
+  {
+   "nombre": "Gemini 4 Neon",
+   "empresa": "Google",
+   "fecha": "2026-11-18",
+   "tipo": "mediano",
+   "uso": "Casi como Carbon, más rápido; agentes largos",
+   "precio": "$3 / $15",
+   "contexto": "1M",
+   "entrada": 3
+  },
+  {
+   "nombre": "GPT-6.2 Sol",
+   "empresa": "OpenAI",
+   "fecha": "2026-11-17",
+   "tipo": "mediano",
+   "uso": "Eficiente para lo cotidiano",
+   "precio": "$2 / $10",
+   "contexto": "1,05M",
+   "entrada": 2
+  },
+  {
+   "nombre": "Claude Sonnet 5.5",
+   "empresa": "Anthropic",
+   "fecha": "2026-09-28",
+   "tipo": "mediano",
+   "uso": "Más rápido y barato que Opus",
+   "precio": "—",
+   "contexto": "—",
+   "entrada": null
+  },
+  {
+   "nombre": "Qwen4-Max",
+   "empresa": "Alibaba",
+   "fecha": "2026-11-16",
+   "tipo": "mediano",
+   "uso": "Frontera MoE a precio bajo; sólo API",
+   "precio": "$1,50 / $4,50",
+   "contexto": "1M",
+   "entrada": 1.5
+  },
+  {
+   "nombre": "Gemini 4 Hydrogen",
+   "empresa": "Google",
+   "fecha": "2026-11-12",
+   "tipo": "chico",
+   "uso": "Rápido y barato; tiene nivel gratis",
+   "precio": "$1,50 / $7,50",
+   "contexto": "1M",
+   "entrada": 1.5
+  },
+  {
+   "nombre": "Claude Haiku 5.5",
+   "empresa": "Anthropic",
+   "fecha": "2026-10-07",
+   "tipo": "chico",
+   "uso": "Mucho volumen y bajo costo",
+   "precio": "—",
+   "contexto": "—",
+   "entrada": null
+  },
+  {
+   "nombre": "Muse Glimmer",
+   "empresa": "Meta",
+   "fecha": "2026-08-10",
+   "tipo": "abierto",
+   "uso": "30B para correr local; menos de 20 GB en 4 bits",
+   "precio": "Gratis (descarga)",
+   "contexto": "—",
+   "entrada": null
+  }
+ ],
+ "proximo": [
+  {
+   "fecha": "2026-11-30",
+   "texto": "Se retira Claude Sonnet 4.5; los pedidos pasan a Sonnet 5.5."
+  },
+  {
+   "fecha": "2026-12-01",
+   "texto": "Gemini 4 Carbon duplica su precio de API a $4 / $20."
+  },
+  {
+   "fecha": "2026-12-11",
+   "texto": "OpenAI apaga gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 y o3-pro en su API."
+  },
+  {
+   "fecha": "2027-01-22",
+   "texto": "Se retira Claude Opus 4.5."
+  }
+ ],
+ "mercado": {
+  "fuente": "Momentic",
+  "url": "https://momenticmarketing.com/blog/top-ai-chatbots",
+  "fecha": "2026-10",
+  "nota": "Porcentaje de visitas web de octubre de 2026 entre los 7 chatbots más grandes. Otras mediciones dan números distintos: en apps, Sensor Tower midió en mayo 46,4% para ChatGPT, 27,7% para Gemini y 10,3% para Claude.",
+  "datos": [
+   [
+    "ChatGPT",
+    56.6
+   ],
+   [
+    "Gemini",
+    24.7
+   ],
+   [
+    "Claude",
+    11.7
+   ],
+   [
+    "DeepSeek",
+    3.5
+   ],
+   [
+    "Grok",
+    1.9
+   ],
+   [
+    "Perplexity",
+    0.8
+   ],
+   [
+    "Copilot",
+    0.7
+   ]
   ]
+ },
+ "empresas": [
+  {
+   "app": "ChatGPT",
+   "empresa": "OpenAI",
+   "fuerte": "La app más usada del mundo, con más de mil millones de usuarios por mes. Muy completa para todo.",
+   "modelos": "GPT-6.2 Astra · GPT-6.2 Sol"
+  },
+  {
+   "app": "Gemini",
+   "empresa": "Google",
+   "fuerte": "Viene integrada en Android, Gmail y el buscador. Es la que más creció en usuarios.",
+   "modelos": "Gemini 4 Carbon · Neon · Hydrogen"
+  },
+  {
+   "app": "Claude",
+   "empresa": "Anthropic",
+   "fuerte": "Muy fuerte en programación, escritura y agentes que trabajan solos en tareas largas.",
+   "modelos": "Fable 5.2 · Opus 5.5 · Sonnet 5.5 · Haiku 5.5"
+  },
+  {
+   "app": "Meta AI",
+   "empresa": "Meta",
+   "fuerte": "Está adentro de WhatsApp, Instagram y Facebook. También publica modelos abiertos.",
+   "modelos": "Muse Spark 1.2 · Muse Glimmer (abierto)"
+  },
+  {
+   "app": "DeepSeek",
+   "empresa": "DeepSeek",
+   "fuerte": "Empresa china con modelos abiertos y precios de API muy bajos.",
+   "modelos": "DeepSeek V4 · V4.1 Flash"
+  },
+  {
+   "app": "Grok",
+   "empresa": "SpaceXAI (ex xAI)",
+   "fuerte": "Integrado a X. Apunta a agentes y programación con precios más bajos.",
+   "modelos": "Grok 4.7"
+  },
+  {
+   "app": "Qwen",
+   "empresa": "Alibaba",
+   "fuerte": "Tiene muchos de los modelos abiertos más usados para correr en tu PC.",
+   "modelos": "Qwen4-Max · Qwen3.8 (abierto)"
+  },
+  {
+   "app": "Mistral Vibe",
+   "empresa": "Mistral AI",
+   "fuerte": "La principal empresa europea, con modelos abiertos y cerrados.",
+   "modelos": "Mistral Large 4"
+  }
+ ]
 }
