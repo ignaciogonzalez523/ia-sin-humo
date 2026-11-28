@@ -50,8 +50,8 @@ mark{background:var(--hl);color:var(--hli);padding:0 .2em;border-radius:4px}
 button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--c);outline-offset:3px;border-radius:6px}
 /* barra */
-.bar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
-.bar .wrap{display:flex;align-items:center;gap:12px;min-height:56px}
+.topbar{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;min-height:56px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
 .brand svg{width:28px;height:28px}
 .brand b{font:600 19px/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em}
@@ -197,10 +197,10 @@ textarea,input[type=text],input[type=search],input:not([type]),select{width:100%
 textarea:focus,input:focus,select:focus{border-color:var(--c);outline:none}
 textarea{min-height:100px;resize:vertical}
 input[type=range]{width:100%;accent-color:var(--c);height:32px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:10px;margin:16px 0 4px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9.5em),1fr));gap:10px;margin:16px 0 4px}
 .stats div{background:var(--bg);border-radius:16px;padding:10px 14px}
 .stats span{display:block;font-size:13px;color:var(--mut)}
-.stats strong{font:600 30px/1.1 "Inter Tight",Inter,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stats strong{display:block;font:600 clamp(20px,2.1vw,26px)/1.15 "Inter Tight",Inter,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .btn{font-weight:600;font-size:16px;background:var(--ink);color:var(--bg);border:0;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:44px}
 .btn.y{background:var(--c);color:#fff}
 .samples{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;min-height:38px}
@@ -315,6 +315,20 @@ mark{background:var(--cs);color:var(--c);padding:0 .15em;border-radius:5px}
 .inst{border:0;background:var(--c);color:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer;min-height:36px}
 .tg{background:var(--cs)}
 /* comparador de equipos */
+.det{background:var(--cs);border-radius:26px;padding:18px 20px;margin-bottom:14px}
+.deth{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.deth h3{font-size:24px}
+.detb{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.detb select{width:auto}
+#detCmd{margin-top:14px}
+#detCmd .cmd code{font-size:12.5px;white-space:pre-wrap}
+#detPaste{min-height:110px;font-family:"JetBrains Mono",monospace;font-size:14px}
+.detl{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px}
+.detl li{background:var(--bg);border-radius:12px;padding:9px 12px 9px 36px;font-size:14px;position:relative}
+.detl li::before{position:absolute;left:12px;top:9px;font-weight:700}
+.detl li.ok::before{content:"✓";color:#30d158}
+.detl li.na::before{content:"–";color:var(--mut)}
+
 .vs-top{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
 .tgl{display:inline-flex;align-items:center;gap:10px;background:var(--soft);border-radius:999px;padding:10px 16px;font-weight:600;cursor:pointer;margin:0}
 .tgl input{width:20px;height:20px;accent-color:var(--c)}
@@ -409,14 +423,14 @@ mark{background:var(--cs);color:var(--c);padding:0 .15em;border-radius:5px}
 @media(max-width:960px){.ccols{grid-template-columns:repeat(min(var(--n,3),2),minmax(0,1fr))}.front,.feed{grid-template-columns:minmax(0,1fr)}.aside{position:static}.machine{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.st.mid{grid-column:1/-1;min-height:0}.st.mid .brain{grid-template-columns:repeat(15,1fr)}.tips{grid-template-columns:repeat(2,minmax(0,1fr))}.dates{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.vs-pick.two{grid-template-columns:minmax(0,1fr)}.vsv{justify-self:center}.vr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 12px}.vr .vl{grid-column:1/-1;grid-row:1;text-align:left}.vr.one{grid-template-columns:minmax(0,1fr)}.vr.one .vb{display:none}.va{text-align:left;align-items:flex-start}.ccols{grid-template-columns:minmax(0,1fr)}.qo,.fgrid{grid-template-columns:minmax(0,1fr)}.res{position:static}.calc,.ways,.mk,.cos{grid-template-columns:minmax(0,1fr)}.head,.lab,.ba,.chooser,.wheel{grid-template-columns:minmax(0,1fr)}.head .art{height:140px}.three,.more{grid-template-columns:minmax(0,1fr)}.sizes{grid-template-columns:repeat(2,minmax(0,1fr))}.story{grid-template-columns:minmax(0,1fr)}.stick{order:-1;top:62px;height:46vh;z-index:5;border-radius:24px;padding:10px}.step{min-height:56vh}.ed .mode{display:inline-flex}.ed span{display:none}}
 @media(max-width:600px){.machine{grid-template-columns:minmax(0,1fr)}.st{min-height:0}.tips{grid-template-columns:minmax(0,1fr)}.brand span{display:none}.brand svg{width:38px;height:38px}.nw{grid-template-columns:3.6em minmax(0,1fr);gap:12px}.nw .d{font-size:28px}.cr{grid-template-columns:minmax(0,1fr) 4.5em}.cr .bar{grid-column:1/-1;order:3}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);font-weight:600;color:var(--mut);text-align:left}}
-@media(max-width:980px){.bar .wrap{flex-wrap:wrap;row-gap:0;padding-top:8px}.tabs{order:3;flex-basis:100%;justify-content:flex-start;padding-bottom:6px}.brand{margin-right:auto}.tiles{grid-template-columns:minmax(0,1fr)}.tile{min-height:0}}
+@media(max-width:980px){.topbar .wrap{flex-wrap:wrap;row-gap:0;padding-top:8px}.tabs{order:3;flex-basis:100%;justify-content:flex-start;padding-bottom:6px}.brand{margin-right:auto}.tiles{grid-template-columns:minmax(0,1fr)}.tile{min-height:0}}
 @media(max-width:760px){.stick{top:112px}.aside{position:static}}
 @media(max-width:420px){.mode button{padding:6px 9px}.brand b{font-size:17px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header class="bar band"><div class="wrap">
+<header class="topbar band"><div class="wrap">
   <a class="brand" href="#portada"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="var(--ink)"/><circle cx="9" cy="10" r="2.4" fill="var(--c)"/><circle cx="19" cy="8.5" r="1.8" fill="var(--bg)"/><circle cx="18.5" cy="19" r="2.6" fill="var(--bg)"/><circle cx="9" cy="19" r="1.8" fill="var(--bg)"/><path d="M9 10L19 8.5M9 10l9.5 9M9 10v9M19 8.5l-.5 10.5M9 19h9.5" stroke="var(--bg)" stroke-width=".9" opacity=".7"/></svg><b>IA sin humo</b></a>
   <nav class="tabs" id="tabs" aria-label="Secciones"><a href="#portada">Portada</a><a href="#como-funciona">Cómo funciona</a><a href="#laboratorio">Laboratorio</a><a href="#prompts">Prompts</a><a href="#comparar">Comparar</a><a href="#modelos">Modelos</a><a href="#en-tu-pc">IA en tu PC</a><a href="#novedades" id="tabNov"><i></i>Novedades</a><a href="#glosario">Glosario</a></nav>
   <div class="ctrl"><button class="inst" id="instBtn" hidden>Instalar app</button><button class="thm" id="thm" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro / oscuro"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div>
@@ -623,6 +637,20 @@ mark{background:var(--cs);color:var(--c);padding:0 .15em;border-radius:5px}
     <div><h2 style="font-size:clamp(28px,3.4vw,40px)">Tu equipo, pieza por pieza</h2><p class="mut" style="margin:.3em 0 0">Buscá tu procesador y tu placa por nombre, como en un comparador de celulares. Si no sabés qué tenés: en Windows, Administrador de tareas (Ctrl+Shift+Esc) → <b>Rendimiento</b>; en Mac, menú Apple → <b>Acerca de esta Mac</b>.</p></div>
     <label class="tgl"><input type="checkbox" id="vsOn"> <span>Comparar con otro equipo</span></label>
   </div>
+  <div class="det">
+    <div class="deth"><div><h3>Completalo solo</h3><p class="sm mut" style="margin:.3em 0 0">El navegador puede ver tu placa de video y algo de tu memoria. Para tener los datos exactos (procesador, RAM, disco) usá el comando: lo copiás, lo pegás en la terminal y traés el resultado acá.</p></div>
+      <div class="detb"><select id="detSide" aria-label="Equipo a completar" hidden><option value="A">Completar equipo A</option><option value="B">Completar equipo B</option></select><button class="btnb" id="detAuto">Detectar desde el navegador</button><button class="pill" id="detCmdT" aria-expanded="false">Datos exactos con un comando</button></div></div>
+    <div id="detOut"></div>
+    <div id="detCmd" hidden>
+      <div class="pills" id="detOs"><button class="pill" data-os="win" aria-pressed="true">Windows</button><button class="pill" data-os="mac" aria-pressed="false">Mac</button><button class="pill" data-os="lin" aria-pressed="false">Linux</button></div>
+      <p class="sm" id="detHow"></p>
+      <div class="cmd"><code id="detCode"></code><button class="btn sm2" data-copy="detCode">Copiar</button></div>
+      <label for="detPaste">Pegá acá lo que te devolvió</label>
+      <textarea id="detPaste" placeholder="CPU: ...&#10;RAM: ...&#10;GPU: ..."></textarea>
+      <button class="btn" id="detGo" style="margin-top:10px">Completar con estos datos</button>
+      <p class="sm mut">El comando sólo lee datos del equipo y los muestra en pantalla: no instala ni cambia nada, y no se envía nada a ningún lado.</p>
+    </div>
+  </div>
   <div class="vs-pick" id="vsPick"></div>
   <div class="vs-score" id="vsScore"></div>
   <div class="vs-sec"><h3>Ficha técnica</h3><div class="vs-rows" id="vsRows"></div></div>
@@ -812,7 +840,7 @@ async function startM(){const my=++run,p=PR[pi];presets.querySelectorAll('button
 
 /* tokens */
 const tkIn=document.getElementById('tkIn'),tkM=document.getElementById('tkM');
-const money=v=>'US$ '+(v<.01?v.toFixed(5):v.toFixed(2)).replace('.',',');
+const money=v=>v>=.01?'US$ '+v.toFixed(2).replace('.',','):v>0?(v*100).toPrecision(2).replace('.',',')+' centavos':'US$ 0';
 function drawTk(){const t=toks(tkIn.value),n=t.length,pr=+tkM.value||0;document.getElementById('tkView').innerHTML=t.map(s=>chip(s)).join('')||'<span class="sm mut">Escribí algo arriba.</span>';document.getElementById('tkN').textContent=n.toLocaleString('es-AR');document.getElementById('tkP').textContent=money(n*pr/1e6);document.getElementById('tkK').textContent=money(n*pr/1e3)}
 tkIn.oninput=drawTk;tkM.onchange=drawTk;
 
@@ -922,7 +950,7 @@ function pickHTML(s){const cf=VS[s],cpu=HWD&&fC(cf.cpu),soc=cpu&&cpu.soc;return 
  (soc?'':'<div><label>Tipo y velocidad</label><select data-f="rt">'+RT.map(r=>'<option'+(cf.rt===r[0]?' selected':'')+'>'+r[0]+'</option>').join('')+'</select></div><div><label>Módulos</label><select data-f="ch"><option value="2"'+(+cf.ch!==1?' selected':'')+'>Dos (doble canal)</option><option value="1"'+(+cf.ch===1?' selected':'')+'>Uno solo</option></select></div>')+
  '<div><label>Disco</label><select data-f="dk">'+DK.map(d=>'<option value="'+d[0]+'"'+(cf.dk===d[0]?' selected':'')+'>'+d[1]+'</option>').join('')+'</select></div><div><label>Espacio libre (GB)</label><input type="number" min="0" data-f="free" value="'+(+cf.free||0)+'"></div></div><p class="sm hint"></p></div>'}
 function drawVs(){if(!HWD)return;const sides=VS.on?['A','B']:['A'],R=sides.map(s=>calcHw(VS[s]));
- document.getElementById('vsOn').checked=VS.on;
+ document.getElementById('vsOn').checked=VS.on;document.getElementById('detSide').hidden=!VS.on;
  const pk=document.getElementById('vsPick');if(pk.dataset.k!==sides.join()+'|'+sides.map(s=>!!(fC(VS[s].cpu)||{}).soc).join()+'|'+sides.map(s=>VS[s].cpu).join()){pk.innerHTML=sides.map(pickHTML).join(VS.on?'<div class="vsv">VS</div>':'');pk.dataset.k=sides.join()+'|'+sides.map(s=>!!(fC(VS[s].cpu)||{}).soc).join()+'|'+sides.map(s=>VS[s].cpu).join()}
  pk.classList.toggle('two',VS.on);
  const nm=r=>r.soc?r.cpu.n:(r.gpu?r.gpu.n.replace(/^(NVIDIA GeForce|AMD Radeon|Intel Arc) /,''):r.cpu.n.replace(/^(Intel Core|AMD Ryzen|Intel|AMD) /,''))+' · '+r.ram+' GB';
@@ -946,11 +974,64 @@ const vsPick=document.getElementById('vsPick');
 vsPick.addEventListener('change',e=>{const pk=e.target.closest('.pk');if(!pk)return;const s=pk.dataset.s;
  if(e.target.classList.contains('pre')){const p=PRE[+e.target.value][1];if(p){VS[s]=Object.assign({},p);vsPick.dataset.k='';saveHw();drawVs()}return}
  const f=e.target.dataset.f;if(!f)return;const v=e.target.value;
- if(f==='cpu'){if(!fC(v)){pk.querySelector('.hint').textContent='No encontramos ese procesador: elegí uno de la lista.';return}VS[s].cpu=v;const c=fC(v);if(c.soc){VS[s].gpu='';if(!c.soc.mems.includes(+VS[s].ram))VS[s].ram=c.soc.mems[Math.min(1,c.soc.mems.length-1)]}vsPick.dataset.k=''}
+ if(f==='cpu'){if(!fC(v)){pk.querySelector('.hint').textContent='No encontramos ese procesador: elegí uno de la lista.';return}VS[s].cpu=v;const c=fC(v);fixRt(VS[s]);if(c.soc){VS[s].gpu='';if(!c.soc.mems.includes(+VS[s].ram))VS[s].ram=c.soc.mems[Math.min(1,c.soc.mems.length-1)]}vsPick.dataset.k=''}
  else if(f==='gpu'){if(v&&!fG(v)){pk.querySelector('.hint').textContent='No encontramos esa placa: elegí una de la lista o dejalo vacío.';return}VS[s].gpu=v}
  else VS[s][f]=['ram','ch','free'].includes(f)?+v:v;
  pk.querySelector('.hint').textContent='';saveHw();drawVs()});
-document.getElementById('vsOn').onchange=e=>{VS.on=e.target.checked;vsPick.dataset.k='';saveHw();drawVs()};
+document.getElementById('vsOn').onchange=e=>{VS.on=e.target.checked;document.getElementById('detSide').hidden=!VS.on;vsPick.dataset.k='';saveHw();drawVs()};
+/* detección del equipo */
+function fixRt(cf){const c=fC(cf.cpu);if(!c||c.soc||c.k==='arm')return;const ty=c.mem.split('/'),rb=(cf.rt||'').split('-')[0];if(!ty.some(m=>m===rb||(m.startsWith('LPDDR')&&rb.startsWith(m)))){const d={DDR3:'DDR3-1600',DDR4:'DDR4-3200',DDR5:'DDR5-5600',LPDDR4:'LPDDR4X-4266',LPDDR4X:'LPDDR4X-4266',LPDDR5:'LPDDR5-6400',LPDDR5X:'LPDDR5X-7500'};cf.rt=d[ty[0]]||'DDR4-3200'}}
+const nrm=t=>String(t||'').toLowerCase().replace(/\(r\)|\(tm\)|®|™/g,'').replace(/\s+/g,' ').trim();
+function matchCpu(t){const x=nrm(t);if(/snapdragon/.test(x)){if(/elite/.test(x))return HWD.cpu.find(c=>/X Elite/.test(c.n));if(/plus/.test(x))return HWD.cpu.find(c=>/X Plus/.test(c.n))}
+ let best=null;HWD.cpu.forEach(c=>{const k=nrm(c.n).replace(/ \((\d+) núcleos\)/,'');if(x.includes(k)&&(!best||k.length>best[1].length))best=[c,k]});return best&&best[0]}
+const PREF={"geforce rtx 3060":12};
+function matchGpu(t,vram){const x=nrm(t),lap=/laptop|mobile|max-q|notebook/.test(x);let cands=[],bk='';
+ HWD.gpu.forEach(g=>{const k=nrm(g.n).replace(/ \(notebook\)/,'').replace(/ \d+ gb$/,'').replace(/^(nvidia|amd|intel) /,'');if(x.includes(k)){if(k.length>bk.length){bk=k;cands=[g]}else if(k===bk)cands.push(g)}});
+ if(!cands.length)return null;let c=cands.filter(g=>(g.k==='lap')===lap);if(!c.length)c=cands;
+ if(vram){c.sort((a,b)=>Math.abs(a.v-vram)-Math.abs(b.v-vram));return c[0]}const pv=PREF[bk];return(pv&&c.find(g=>g.v===pv))||c[0]}
+const isIgpu=t=>/intel.*(uhd|iris|hd graphics|graphics)|radeon\(?\s*(tm)?\)? graphics|radeon graphics|vega|adreno|8[0-9]{2}m|7[68]0m|6[68]0m|arc\(tm\) graphics|arc 1[34]0/i.test(t)&&!/rtx|gtx|rx \d|arc a\d|arc b\d/i.test(t);
+const detSide=()=>VS.on?document.getElementById('detSide').value:'A';
+function setOut(rows,extra){document.getElementById('detOut').innerHTML='<ul class="detl">'+rows.map(r=>'<li class="'+(r[0]?'ok':'na')+'"><b>'+r[1]+'</b> '+esc(r[2])+'</li>').join('')+'</ul>'+(extra?'<p class="sm">'+extra+'</p>':'')}
+document.getElementById('detAuto').onclick=async()=>{if(!HWD)return;const s=detSide(),cf=VS[s],R=[];const ua=navigator.userAgent;
+ if(/Android|iPhone|iPad|Mobile/.test(ua)){setOut([[0,'Estás en un celular:','abrí esta página desde la computadora que querés analizar.']]);return}
+ let ren='';try{const gl=document.createElement('canvas').getContext('webgl')||document.createElement('canvas').getContext('experimental-webgl');if(gl){const e=gl.getExtension('WEBGL_debug_renderer_info');ren=e?gl.getParameter(e.UNMASKED_RENDERER_WEBGL):gl.getParameter(gl.RENDERER)}}catch(e){}
+ let arch='';try{if(navigator.userAgentData){const h=await navigator.userAgentData.getHighEntropyValues(['architecture','platform']);arch=(h.platform||'')+(h.architecture?' · '+h.architecture:'')}}catch(e){}
+ const th=navigator.hardwareConcurrency||0,dm=navigator.deviceMemory||0;
+ const am=/apple m\d( pro| max| ultra)?/i.exec(ren||'');
+ if(am){const c=matchCpu(am[0]);if(c){cf.cpu=c.n;cf.gpu='';if(!c.soc.mems.includes(+cf.ram))cf.ram=c.soc.mems[Math.min(1,c.soc.mems.length-1)];R.push([1,'Chip:',c.n])}}
+ else if(ren){const g=matchGpu(ren);if(g){cf.gpu=g.n;R.push([1,'Placa de video:',g.n+(g.n.match(/\d+ GB/)?' (si la tuya tiene otra memoria, cambiala)':'')])}
+  else if(isIgpu(ren)){cf.gpu='';R.push([1,'Gráfica:','sólo integrada ('+ren.replace(/^ANGLE \(|\)$/g,'').split(',').slice(0,2).join(',')+')'])}
+  else R.push([0,'Gráfica:','el navegador informa "'+ren.slice(0,80)+'", que no está en la lista'])}
+ else R.push([0,'Gráfica:','tu navegador la oculta (pasa en Brave, Firefox y Safari por privacidad)']);
+ if(/apple gpu/i.test(ren))R.push([0,'Chip de Apple:','Safari no dice cuál es. Probá con Chrome o con el comando de Mac.']);
+ if(!am)R.push([0,'Procesador:','el navegador no lo muestra'+(th?'. Tiene '+th+' hilos: buscalo en la lista o usá el comando':'')]);
+ R.push([0,'Memoria RAM:',dm?'el navegador sólo informa "'+(dm>=8?'8 GB o más':dm+' GB')+'" (es un valor redondeado)':'el navegador no la informa']);
+ R.push([0,'Disco:','no se puede ver desde el navegador']);if(arch)R.push([1,'Sistema:',arch]);
+ vsPick.dataset.k='';saveHw();drawVs();setOut(R,'Para completar lo que falta con datos exactos, usá <b>Datos exactos con un comando</b>.')};
+const CMDS={win:['Abrí PowerShell: tecla Windows, escribí "PowerShell" y Enter. Pegá el comando y apretá Enter.',
+"$p=Get-CimInstance Win32_Processor;$m=@(Get-CimInstance Win32_PhysicalMemory);$r=[math]::Round(($m|Measure-Object Capacity -Sum).Sum/1GB);\"CPU: $($p.Name)\";\"RAM: $r GB $($m[0].ConfiguredClockSpeed) MT/s $($m.Count) modulos\";\"TIPO: $($m[0].SMBIOSMemoryType)\";\"GPU: $((Get-CimInstance Win32_VideoController).Name -join ' | ')\";try{\"VRAM: $(nvidia-smi --query-gpu=memory.total --format=csv,noheader,nounits)\"}catch{};\"DISCO: $((Get-PhysicalDisk|ForEach-Object{\"$($_.MediaType) $($_.BusType)\"}) -join ' | ')\";\"LIBRE: $([math]::Round((Get-PSDrive C).Free/1GB)) GB\""],
+mac:['Abrí la Terminal: Cmd+Espacio, escribí "Terminal" y Enter. Pegá el comando y apretá Enter.',
+'echo "CPU: $(sysctl -n machdep.cpu.brand_string)"; echo "RAM: $(( $(sysctl -n hw.memsize) / 1073741824 )) GB"; echo "DISCO: SSD NVMe"; echo "LIBRE: $(df -g / | awk \'NR==2{print $4}\') GB"'],
+lin:['Abrí una terminal (Ctrl+Alt+T en la mayoría). Pegá el comando y apretá Enter.',
+'echo "CPU: $(lscpu | sed -n \'s/^Model name: *//p\' | head -1)"; echo "RAM: $(free -g | awk \'/^Mem:/{print $2+1}\') GB"; echo "GPU: $(lspci | grep -iE \'vga|3d\' | cut -d: -f3- | paste -sd\'|\')"; echo "VRAM: $(nvidia-smi --query-gpu=memory.total --format=csv,noheader,nounits 2>/dev/null)"; echo "DISCO: $(lsblk -dno ROTA,TRAN | head -1)"; echo "LIBRE: $(df -BG / | awk \'NR==2{print $4}\')"']};
+let detOs=/Mac/.test(navigator.platform||'')?'mac':/Linux/.test(navigator.platform||'')?'lin':'win';
+const drawOs=()=>{document.querySelectorAll('#detOs [data-os]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.os===detOs));document.getElementById('detHow').textContent=CMDS[detOs][0];document.getElementById('detCode').textContent=CMDS[detOs][1]};drawOs();
+document.getElementById('detOs').onclick=e=>{const b=e.target.closest('[data-os]');if(b){detOs=b.dataset.os;drawOs()}};
+document.getElementById('detCmdT').onclick=e=>{const d=document.getElementById('detCmd');d.hidden=!d.hidden;e.currentTarget.setAttribute('aria-expanded',!d.hidden)};
+document.getElementById('detGo').onclick=()=>{if(!HWD)return;const t=document.getElementById('detPaste').value,s=detSide(),cf=VS[s],R=[];const L=k=>{const m=new RegExp('^\\s*'+k+'\\s*:\\s*(.*)$','im').exec(t);return m?m[1].trim():''};
+ const cs=L('CPU'),c=cs&&matchCpu(cs);if(c){cf.cpu=c.n;R.push([1,'Procesador:',c.n])}else if(cs)R.push([0,'Procesador:','"'+cs+'" no está en la lista: elegilo a mano o avisanos']);
+ const rs=L('RAM'),gb=parseFloat(rs);if(gb){const opts=c&&c.soc?c.soc.mems:[4,6,8,12,16,24,32,48,64,96,128,192];cf.ram=opts.reduce((a,b)=>Math.abs(b-gb)<Math.abs(a-gb)?b:a);R.push([1,'Memoria:',cf.ram+' GB'])}
+ if(!(c&&c.soc)){const sp=+((/(\d{3,5})\s*MT/i.exec(rs)||[])[1]||0),mods=+((/(\d+)\s*modulo/i.exec(rs)||[])[1]||0),ty=+L('TIPO')||0;
+  let base=ty===34?'DDR5':ty===26?'DDR4':ty===24?'DDR3':ty===35?(sp>=7000?'LPDDR5X':'LPDDR5'):ty===30?'LPDDR4X':sp>=4800?'DDR5':sp?'DDR4':'';
+  if(!base)fixRt(cf);if(base){const cand=RT.filter(r=>r[0].startsWith(base+'-'));const pick=sp?cand.reduce((a,b)=>Math.abs(b[1]-sp)<Math.abs(a[1]-sp)?b:a):cand[0];if(pick){cf.rt=pick[0];R.push([1,'Tipo de RAM:',pick[0]])}}
+  if(mods){cf.ch=(mods>=2||base.startsWith('LP'))?2:1;R.push([1,'Módulos:',mods+(cf.ch===2?' (doble canal)':' (un solo canal)')])}
+  const vr=parseFloat(L('VRAM'))||0,gl=L('GPU');if(gl){let g=null;gl.split('|').some(p=>(g=matchGpu(p,vr?vr/1024:0)));if(g){cf.gpu=g.n;R.push([1,'Placa de video:',g.n])}else{cf.gpu='';R.push([isIgpu(gl)?1:0,'Placa de video:',isIgpu(gl)?'sólo integrada':'"'+gl.slice(0,70)+'" no está en la lista'])}}}
+ else cf.gpu='';
+ const ds=L('DISCO');if(ds){cf.dk=c&&c.soc?'nvme4':/nvme/i.test(ds)?'nvme3':/hdd|^\s*1\b/i.test(ds)?'hdd':/emmc|mmc/i.test(ds)?'emmc':'sata';R.push([1,'Disco:',(DK.find(d=>d[0]===cf.dk)||[])[1]+(cf.dk==='nvme3'?' (si es Gen 4 o 5, cambialo)':'')])}
+ const fr=parseFloat(L('LIBRE'));if(fr>=0&&L('LIBRE')){cf.free=Math.round(fr);R.push([1,'Espacio libre:',cf.free+' GB'])}
+ if(!R.length){setOut([[0,'No entendimos el texto:','pegá exactamente lo que devolvió el comando.']]);return}
+ vsPick.dataset.k='';saveHw();drawVs();setOut(R,'Listo. Revisá los datos abajo y corregí lo que haga falta.')};
+
 fetch('hardware.json').then(r=>r.json()).then(d=>{HWD=d;document.getElementById('cpuL').innerHTML=d.cpu.map(c=>'<option value="'+esc(c.n)+'">'+c.c+' núcleos · '+esc(c.mem)+'</option>').join('');document.getElementById('gpuL').innerHTML=d.gpu.map(g=>'<option value="'+esc(g.n)+'">'+g.v+' GB · '+g.bw+' GB/s</option>').join('');document.getElementById('hwNote').textContent=d.cpu.length+' procesadores y chips, '+d.gpu.length+' placas de video. '+d.nota;drawVs()}).catch(()=>{document.getElementById('vsRows').innerHTML='<div class="empty">No se pudo cargar la base de datos de hardware.</div>'});
 const FACTS=[["Memoria de la placa (VRAM)","Es lo que más importa. Si el modelo entra entero en la VRAM, anda rápido. Si no entra, una parte se pasa a la RAM y todo se frena.","Los pesos tienen que leerse en cada token. La GDDR6/7 de una placa da cientos de GB/s a más de 1 TB/s; por eso la VRAM manda."],
 ["Memoria RAM","Guarda lo que no entra en la placa y, si no tenés placa, guarda el modelo entero. Con 16 GB andás bien con modelos medianos.","La DDR4/DDR5 de doble canal da del orden de 50 a 100 GB/s, mucho menos que una placa: de ahí la diferencia de velocidad."],
