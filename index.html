@@ -193,7 +193,7 @@ svg text{font-family:Inter,sans-serif}
 .panel{background:var(--soft);border-radius:28px;padding:clamp(18px,2.4vw,28px)}
 .panel.wide{grid-column:1/-1}
 label{font-weight:600;font-size:15px;display:block;margin:14px 0 6px}
-textarea,input[type=text],input[type=search],select{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink)}
+textarea,input[type=text],input[type=search],input:not([type]),select{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink)}
 textarea:focus,input:focus,select:focus{border-color:var(--c);outline:none}
 textarea{min-height:100px;resize:vertical}
 input[type=range]{width:100%;accent-color:var(--c);height:32px}
@@ -314,6 +314,50 @@ mark{background:var(--cs);color:var(--c);padding:0 .15em;border-radius:5px}
 .ctot b{color:var(--ink);font-size:18px}
 .inst{border:0;background:var(--c);color:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer;min-height:36px}
 .tg{background:var(--cs)}
+/* comparador de equipos */
+.vs-top{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.tgl{display:inline-flex;align-items:center;gap:10px;background:var(--soft);border-radius:999px;padding:10px 16px;font-weight:600;cursor:pointer;margin:0}
+.tgl input{width:20px;height:20px;accent-color:var(--c)}
+.vs-pick{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.vs-pick.two{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start}
+.vsv{align-self:center;width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:800 17px "Inter Tight",Inter,sans-serif}
+.pk{background:var(--soft);border-radius:26px;padding:18px 20px}
+.pkh{display:flex;gap:10px;align-items:center}
+.pkb{width:36px;height:36px;border-radius:11px;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
+.pk2{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:0 12px}
+.pk input[type=number]{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink)}
+.hint{color:var(--acc2);margin:8px 0 0;min-height:1em}
+.vs-score{display:flex;gap:14px;align-items:center;margin-top:22px;flex-wrap:wrap}
+.dial{flex:1;min-width:16em;display:flex;gap:16px;align-items:center;background:var(--soft);border-radius:26px;padding:16px 20px;border:2px solid transparent}
+.dial.win{border-color:var(--c)}
+.dial svg{width:96px;height:96px;flex:none}
+.dial div{display:flex;flex-direction:column;gap:2px}
+.dial b{font-size:18px;line-height:1.25}
+.wtag{align-self:flex-start;background:var(--c);color:#fff;border-radius:99px;font-size:12px;font-weight:700;padding:2px 10px;margin-top:4px}
+.vs-sec{margin-top:32px}
+.vs-sec h3{margin-bottom:12px}
+.vs-rows{display:grid;background:var(--soft);border-radius:24px;padding:6px 18px}
+.vr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,11em) minmax(0,1fr);gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.vr:last-child{border-bottom:0}
+.vr.one{grid-template-columns:minmax(0,15em) minmax(0,1fr) minmax(0,1fr)}
+.vl{font-size:14px;color:var(--mut);text-align:center}
+.vr.one .vl{text-align:left}
+.va{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-size:15px}
+.vz{display:flex;flex-direction:column;gap:6px;font-size:15px}
+.vv{font-size:15px;font-weight:500}
+.va.w,.vz.w{font-weight:700;color:var(--c)}
+.vb{display:block;height:8px;width:100%;background:var(--bg);border-radius:99px;overflow:hidden}
+.vb i{display:block;height:100%;background:var(--c);border-radius:99px}
+.vb.l{transform:scaleX(-1)}
+.vs-tab td{vertical-align:middle}
+.stt{display:inline-block;font-size:12px;font-weight:600;border-radius:99px;padding:2px 9px;margin-right:4px}
+.stt.gpu{background:color-mix(in srgb,#30d158 20%,var(--bg));color:light-dark(#1a7f37,#5ee08a)}
+.stt.ajuste{background:color-mix(in srgb,#30d158 12%,var(--bg));color:light-dark(#1a7f37,#5ee08a)}
+.stt.mixto{background:color-mix(in srgb,#ff9f0a 22%,var(--bg));color:light-dark(#9a5b00,#ffc062)}
+.stt.cpu{background:color-mix(in srgb,var(--c) 16%,var(--bg));color:var(--c)}
+.stt.no{background:var(--soft);color:var(--mut)}
+.vs-warn{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24em),1fr));gap:14px;margin-top:24px}
+.vs-warn .panel{display:flex;flex-direction:column;gap:12px}
 /* en tu pc */
 .calc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;align-items:start}
 .fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}
@@ -363,7 +407,7 @@ mark{background:var(--cs);color:var(--c);padding:0 .15em;border-radius:5px}
 .co p{grid-column:1/-1;margin:6px 0 0;font-size:14px;line-height:1.45}
 .co .md{grid-column:1/-1;font-size:13px;color:var(--c);margin-top:4px}
 @media(max-width:960px){.ccols{grid-template-columns:repeat(min(var(--n,3),2),minmax(0,1fr))}.front,.feed{grid-template-columns:minmax(0,1fr)}.aside{position:static}.machine{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.st.mid{grid-column:1/-1;min-height:0}.st.mid .brain{grid-template-columns:repeat(15,1fr)}.tips{grid-template-columns:repeat(2,minmax(0,1fr))}.dates{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){.ccols{grid-template-columns:minmax(0,1fr)}.qo,.fgrid{grid-template-columns:minmax(0,1fr)}.res{position:static}.calc,.ways,.mk,.cos{grid-template-columns:minmax(0,1fr)}.head,.lab,.ba,.chooser,.wheel{grid-template-columns:minmax(0,1fr)}.head .art{height:140px}.three,.more{grid-template-columns:minmax(0,1fr)}.sizes{grid-template-columns:repeat(2,minmax(0,1fr))}.story{grid-template-columns:minmax(0,1fr)}.stick{order:-1;top:62px;height:46vh;z-index:5;border-radius:24px;padding:10px}.step{min-height:56vh}.ed .mode{display:inline-flex}.ed span{display:none}}
+@media(max-width:760px){.vs-pick.two{grid-template-columns:minmax(0,1fr)}.vsv{justify-self:center}.vr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 12px}.vr .vl{grid-column:1/-1;grid-row:1;text-align:left}.vr.one{grid-template-columns:minmax(0,1fr)}.vr.one .vb{display:none}.va{text-align:left;align-items:flex-start}.ccols{grid-template-columns:minmax(0,1fr)}.qo,.fgrid{grid-template-columns:minmax(0,1fr)}.res{position:static}.calc,.ways,.mk,.cos{grid-template-columns:minmax(0,1fr)}.head,.lab,.ba,.chooser,.wheel{grid-template-columns:minmax(0,1fr)}.head .art{height:140px}.three,.more{grid-template-columns:minmax(0,1fr)}.sizes{grid-template-columns:repeat(2,minmax(0,1fr))}.story{grid-template-columns:minmax(0,1fr)}.stick{order:-1;top:62px;height:46vh;z-index:5;border-radius:24px;padding:10px}.step{min-height:56vh}.ed .mode{display:inline-flex}.ed span{display:none}}
 @media(max-width:600px){.machine{grid-template-columns:minmax(0,1fr)}.st{min-height:0}.tips{grid-template-columns:minmax(0,1fr)}.brand span{display:none}.brand svg{width:38px;height:38px}.nw{grid-template-columns:3.6em minmax(0,1fr);gap:12px}.nw .d{font-size:28px}.cr{grid-template-columns:minmax(0,1fr) 4.5em}.cr .bar{grid-column:1/-1;order:3}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);font-weight:600;color:var(--mut);text-align:left}}
 @media(max-width:980px){.bar .wrap{flex-wrap:wrap;row-gap:0;padding-top:8px}.tabs{order:3;flex-basis:100%;justify-content:flex-start;padding-bottom:6px}.brand{margin-right:auto}.tiles{grid-template-columns:minmax(0,1fr)}.tile{min-height:0}}
 @media(max-width:760px){.stick{top:112px}.aside{position:static}}
@@ -575,23 +619,18 @@ mark{background:var(--cs);color:var(--c);padding:0 .15em;border-radius:5px}
 <!-- IA EN TU PC -->
 <section class="view wrap" id="v-en-tu-pc">
   <div class="head"><div><div class="kick">IA en tu PC</div><h1>Tu propia IA, sin internet y gratis</h1><p class="lede">Hay modelos que podés descargar y correr en tu computadora. Tus datos no salen de tu máquina y funcionan sin conexión. A cambio, son menos capaces que Claude, ChatGPT o Gemini.</p></div><div class="art" data-art="23"></div></div>
-  <div class="calc">
-    <div class="panel">
-      <h2 style="font-size:32px">¿Qué modelo entra en tu compu?</h2>
-      <p>Completá lo que sepas de tu equipo. Si no sabés algo, en Windows abrí el Administrador de tareas (Ctrl+Shift+Esc) y entrá a <b>Rendimiento</b>: ahí ves el procesador, la memoria y la GPU. En Mac, menú Apple → <b>Acerca de esta Mac</b>.</p>
-      <div class="fgrid">
-        <div><label for="hwP">Sistema</label><select id="hwP"><option value="win">PC con Windows</option><option value="lin">PC con Linux</option><option value="macm">Mac con chip M (M1 a M5)</option><option value="maci">Mac con procesador Intel</option></select></div>
-        <div class="pcOnly"><label for="hwG">Placa de video</label><select id="hwG"><option value="nv">NVIDIA dedicada (GeForce / RTX)</option><option value="amd">AMD dedicada (Radeon RX)</option><option value="arc">Intel Arc dedicada</option><option value="igpu">Integrada (Intel UHD / Iris, Radeon integrada)</option><option value="none">No sé / no tengo</option></select></div>
-        <div class="vramOnly"><label for="hwV">Memoria de la placa (VRAM)</label><select id="hwV"><option>2</option><option>4</option><option>6</option><option selected>8</option><option>10</option><option>12</option><option>16</option><option>20</option><option>24</option><option>32</option><option>48</option></select></div>
-        <div><label for="hwR" id="hwRl">Memoria RAM</label><select id="hwR"><option>4</option><option>8</option><option selected>16</option><option>24</option><option>32</option><option>36</option><option>48</option><option>64</option><option>96</option><option>128</option></select></div>
-        <div><label for="hwC">Procesador</label><select id="hwC"></select></div>
-        <div><label for="hwD">Disco</label><select id="hwD"><option value="nvme">SSD NVMe (M.2)</option><option value="ssd">SSD SATA</option><option value="hdd">Disco rígido (HDD)</option></select></div>
-        <div><label for="hwF">Formato</label><select id="hwF"><option value="desk">Escritorio</option><option value="lap">Notebook</option></select></div>
-      </div>
-      <p class="sm mut" style="margin-top:12px">Los valores en GB van sin la unidad. La memoria de la placa sólo aparece si es dedicada.</p>
-    </div>
-    <div class="panel res" id="hwOut" aria-live="polite"></div>
+  <div class="vs-top">
+    <div><h2 style="font-size:clamp(28px,3.4vw,40px)">Tu equipo, pieza por pieza</h2><p class="mut" style="margin:.3em 0 0">Buscá tu procesador y tu placa por nombre, como en un comparador de celulares. Si no sabés qué tenés: en Windows, Administrador de tareas (Ctrl+Shift+Esc) → <b>Rendimiento</b>; en Mac, menú Apple → <b>Acerca de esta Mac</b>.</p></div>
+    <label class="tgl"><input type="checkbox" id="vsOn"> <span>Comparar con otro equipo</span></label>
   </div>
+  <div class="vs-pick" id="vsPick"></div>
+  <div class="vs-score" id="vsScore"></div>
+  <div class="vs-sec"><h3>Ficha técnica</h3><div class="vs-rows" id="vsRows"></div></div>
+  <div class="vs-sec"><h3>Qué modelos corre y a qué velocidad</h3><p class="sm mut" style="margin-top:0">Velocidad en tokens por segundo (1 token ≈ ¾ de palabra). Leer cómodo arranca en unos 8; escribir más rápido de lo que leés, en unos 20.</p><div class="scroll"><table class="vs-tab" id="vsTab"></table></div></div>
+  <div class="vs-warn" id="vsWarn"></div>
+  <datalist id="cpuL"></datalist><datalist id="gpuL"></datalist>
+  <p class="sm mut" id="hwNote"></p>
+  <details class="xt"><summary>Cómo se calcula</summary><p>Generar texto con un modelo es leer todos sus pesos de memoria por cada token. Por eso la velocidad estimada sale de dividir el ancho de banda de la memoria donde está el modelo (placa, memoria unificada o RAM) por lo que ocupa el modelo cuantizado a 4 bits, con un factor de eficiencia realista. Si el modelo no entra en la placa, la parte que queda en RAM se calcula a la velocidad de la RAM. En los modelos MoE sólo se lee la parte activa. Es una estimación: el número real cambia con el programa, los drivers y el largo del contexto.</p></details>
   <h2 class="sec" style="font-size:clamp(28px,3.4vw,40px)">Qué afecta el rendimiento</h2>
   <p class="lede" style="font-size:19px">Correr un modelo es, sobre todo, leer muchísimos números de la memoria lo más rápido posible. Por eso importa más la memoria que el procesador.</p>
   <div class="facts" id="facts"></div>
@@ -818,56 +857,101 @@ const need=document.getElementById('need');need.innerHTML=NEED.map((n,i)=>'<opti
 function renderAns(){const n=NEED[+need.value];const ex=DATA?DATA.modelos.filter(m=>m.tipo===n[1]).map(m=>m.nombre).slice(0,4).join(', '):'';document.getElementById('ans').innerHTML='<div class="kick">Te conviene</div><h3>'+n[2]+'</h3><p>'+n[3]+'</p>'+(ex?'<p class="sm" style="opacity:.8">Por ejemplo: '+esc(ex)+'</p>':'')}
 need.onchange=renderAns;
 
-/* IA en tu PC */
-const HW={P:document.getElementById('hwP'),G:document.getElementById('hwG'),V:document.getElementById('hwV'),R:document.getElementById('hwR'),C:document.getElementById('hwC'),D:document.getElementById('hwD'),F:document.getElementById('hwF')};
-const CPU_PC=[["new8","Moderno, 8 núcleos o más (Ryzen 5000+ / Core 12.ª gen+ / Core Ultra)"],["new4","Moderno, 4 a 6 núcleos"],["old","De hace más de 6 o 7 años (Core 8.ª gen o anterior, Ryzen 1000–2000)"],["low","Básico (Celeron, Pentium, Athlon, Atom)"]];
-const CPU_MAC=[["base","Chip base (M1, M2, M3, M4, M5)"],["pro","Chip Pro"],["max","Chip Max o Ultra"]];
-const CPU_MACI=[["old","Intel (Core i5 / i7 / i9)"]];
-const MOD=[{n:"Chico (unos 4B)",tag:"qwen3.5:4b",mem:3.5,disk:3,uso:"Resúmenes, traducciones y preguntas simples."},
-{n:"Mediano chico (unos 8B)",tag:"qwen3:8b",mem:6,disk:5.2,uso:"Buen nivel para estudiar, resumir y charlar, y entra en placas de 8 GB."},
-{n:"Mediano (unos 12B)",tag:"gemma4:12b",mem:8.5,disk:8,uso:"Charla, estudio y algo de código. El punto ideal para la mayoría."},
-{n:"Grande (unos 27B)",tag:"qwen3.8:27b",mem:18,disk:17,uso:"Razonamiento y redacción de buen nivel."},
-{n:"Programación (30B, MoE)",tag:"qwen3-coder:30b",mem:20,disk:19,uso:"Ayudante para programar. Al ser mezcla de expertos, anda más rápido de lo que su tamaño sugiere."},
-{n:"Muy grande (unos 70B)",tag:null,mem:44,disk:40,uso:"Calidad alta, para equipos con mucha memoria."}];
-let lastTag='gemma4:12b';
-function fillCpu(){const p=HW.P.value,list=p==='macm'?CPU_MAC:p==='maci'?CPU_MACI:CPU_PC,cur=HW.C.value;HW.C.innerHTML=list.map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('');if(list.some(x=>x[0]===cur))HW.C.value=cur}
-function drawHw(){const p=HW.P.value,mac=p==='macm'||p==='maci',g=mac?(p==='macm'?'apple':'none'):HW.G.value,ded=['nv','amd','arc'].includes(g),vram=+HW.V.value,ram=+HW.R.value,cpu=HW.C.value;
- document.querySelectorAll('.pcOnly').forEach(e=>e.hidden=mac);document.querySelectorAll('.vramOnly').forEach(e=>e.hidden=!ded);document.getElementById('hwRl').textContent=p==='macm'?'Memoria unificada':'Memoria RAM';
- let fast=0,slow=0;if(ded){fast=vram-0.8;slow=Math.max(0,ram*0.5-1)}else if(g==='apple'){fast=ram*(ram>=32?0.72:0.64)-1}else{slow=Math.max(0,ram*0.55-1.2)}
- const fitFast=MOD.filter(m=>m.mem<=fast),fitAll=MOD.filter(m=>m.mem<=fast+slow);
- const main=(fitFast.filter(m=>m.tag).pop())||(fitAll.filter(m=>m.tag).pop())||null,onFast=main&&main.mem<=fast;
- const bigger=fitAll.filter(m=>m.mem>(main?main.mem:0)).pop();
- let sp,spTxt;
- if(!main){sp=5;spTxt='No alcanza'}else if(onFast){sp=g==='nv'?92:g==='amd'?82:g==='arc'?72:cpu==='max'?90:cpu==='pro'?78:64;spTxt=sp>=85?'Muy rápido':sp>=70?'Rápido':'Bueno'}
- else{sp=ded?38:cpu==='new8'?34:cpu==='new4'?24:cpu==='old'?14:8;if(p==='maci')sp=Math.min(sp,16);spTxt=sp>=30?'Usable':sp>=18?'Lento':'Muy lento'}
- const where=!main?'':onFast?(g==='apple'?'Corre en la GPU del chip M, usando la memoria unificada.':'Entra completo en la memoria de tu placa de video.'):ded?'No entra entero en la placa: una parte va a la RAM y eso lo frena.':'Corre en el procesador, usando la RAM.';
- const W=[];
- if(ram<8)W.push('Con menos de 8 GB de RAM el propio sistema ocupa casi todo. Sólo modelos muy chicos y con todo lo demás cerrado.');
- if(g==='igpu')W.push('La gráfica integrada no tiene memoria propia: usa la RAM y casi no acelera. El trabajo lo hace el procesador.');
- if(g==='none'&&!mac)W.push('Sin placa dedicada, todo depende del procesador y de la RAM. Elegí modelos chicos.');
- if(g==='nv')W.push('NVIDIA es lo mejor soportado (CUDA). Tené los drivers actualizados.');
- if(g==='amd')W.push('En AMD, Ollama usa ROCm sólo en placas compatibles. Si la tuya no figura, LM Studio puede usarla con Vulkan.');
- if(g==='arc')W.push('Intel Arc funciona con Vulkan en LM Studio y llama.cpp, pero el soporte es más nuevo y varía según el modelo.');
- if(ded&&vram<=4)W.push('Con 4 GB o menos de VRAM sólo entran modelos chicos. Lo que no entra se reparte con la RAM y se vuelve lento.');
- if(p==='maci')W.push('Las Mac con Intel no tienen aceleración útil para IA: todo corre en el procesador y es lento.');
- if(g==='apple'&&cpu==='base')W.push('El chip base tiene menos ancho de banda de memoria que los Pro y Max, así que escribe más despacio con el mismo modelo.');
- if(cpu==='low')W.push('Los procesadores básicos (Celeron, Pentium, Atom) suelen no tener instrucciones AVX2. Algunas versiones optimizadas pueden no andar o ir muy lentas.');
- if(cpu==='old'&&!ded&&g!=='apple')W.push('Con un procesador viejo y sin placa dedicada, contá con pocas palabras por segundo.');
- if(HW.D.value==='hdd')W.push('Con disco rígido, cargar un modelo de varios GB puede tardar minutos. Con un SSD tarda segundos.');
- if(HW.F.value==='lap')W.push('En notebook: enchufala, poné el modo de máximo rendimiento y cuidá la ventilación. Con batería, la placa rinde mucho menos.');
- if(p==='win'&&!ded)W.push('Las notebooks con NPU (Copilot+) traen un chip para IA, pero por ahora Ollama y LM Studio casi no lo aprovechan: cuentan la memoria y la placa.');
- const disk=main?main.disk+(bigger?bigger.disk:0)+4:0;
- let h='<span class="sm mut">Te recomendamos</span>';
- if(main){lastTag=main.tag;h+='<span class="big">'+main.n+'</span><p>'+main.uso+' '+where+'</p><div class="mrow"><code>ollama run '+main.tag+'</code><button class="btn sm2" data-txt="ollama run '+main.tag+'">Copiar</button></div>';
-  if(bigger)h+='<div class="mrow"><span class="sm">'+(bigger.tag?'También podés probar, más lento:':'Si querés más calidad:')+'</span><code>'+(bigger.tag?'ollama run '+bigger.tag:bigger.n+', repartido entre placa y RAM')+'</code></div>';}
- else h+='<span class="big">Mejor en la nube</span><p>Con este equipo, ningún modelo útil entra con comodidad. Usá Claude, ChatGPT o Gemini desde el navegador.</p>';
- h+='<div class="spd"><div class="spdh"><span>Velocidad estimada</span><b>'+spTxt+'</b></div><div class="spdb"><i style="width:'+sp+'%"></i></div></div>';
- if(main)h+='<p class="sm mut">Espacio libre en disco recomendado: unos '+disk+' GB.</p>';
- if(W.length)h+='<ul class="warn">'+W.map(w=>'<li>'+w+'</li>').join('')+'</ul>';
- h+='<p class="sm mut">Estimación aproximada a partir de reglas generales: la velocidad real depende del modelo exacto, el contexto y los drivers.</p>';
- document.getElementById('hwOut').innerHTML=h;
- ['cmd1','cmd3'].forEach(id=>{const e=document.getElementById(id);if(e&&main)e.textContent=e.textContent.replace(/[\w.-]+:[\w.]+$/,main.tag)});const c4=document.getElementById('cmd4');if(c4&&main)c4.textContent=c4.textContent.replace(/"model":"[^"]+"/,'"model":"'+main.tag+'"')}
-HW.P.onchange=()=>{fillCpu();drawHw()};['G','V','R','C','D','F'].forEach(k=>HW[k].onchange=drawHw);fillCpu();
+/* IA en tu PC: comparador de equipos */
+const RT=[["DDR3-1600",1600],["DDR4-2400",2400],["DDR4-2666",2666],["DDR4-3200",3200],["DDR4-3600",3600],["DDR5-4800",4800],["DDR5-5600",5600],["DDR5-6000",6000],["DDR5-6400",6400],["LPDDR4X-4266",4266],["LPDDR5-6400",6400],["LPDDR5X-7500",7500],["LPDDR5X-8533",8533]];
+const DK=[["nvme4","SSD NVMe Gen 4",7],["nvme3","SSD NVMe Gen 3",3.5],["nvme5","SSD NVMe Gen 5",12],["sata","SSD SATA",0.55],["emmc","eMMC (notebooks baratas)",0.25],["hdd","Disco rígido (HDD)",0.15]];
+const MS=[["Chico 4B","qwen3.5:4b",4,0],["Mediano 8B","qwen3:8b",8,0],["Mediano 12B","gemma4:12b",12,0],["Grande 27B","qwen3.8:27b",27,0],["Código 30B (MoE)","qwen3-coder:30b",30,3.3],["Muy grande 70B","",70,0],["Gigante 120B (MoE)","gpt-oss:120b",117,5.1]];
+const PRE=[["Elegí un ejemplo…",null],
+["PC gamer de entrada",{cpu:"AMD Ryzen 5 5600",gpu:"NVIDIA GeForce RTX 3060 12 GB",ram:16,rt:"DDR4-3200",ch:2,dk:"nvme3",free:200}],
+["PC gamer de gama alta",{cpu:"AMD Ryzen 7 7800X3D",gpu:"NVIDIA GeForce RTX 4070 Super",ram:32,rt:"DDR5-6000",ch:2,dk:"nvme4",free:500}],
+["PC para IA con RTX 4090",{cpu:"Intel Core i9-14900K",gpu:"NVIDIA GeForce RTX 4090",ram:64,rt:"DDR5-6000",ch:2,dk:"nvme4",free:1000}],
+["PC con RTX 3090 usada",{cpu:"AMD Ryzen 7 5700X",gpu:"NVIDIA GeForce RTX 3090",ram:64,rt:"DDR4-3200",ch:2,dk:"nvme4",free:500}],
+["PC con AMD RX 7900 XTX",{cpu:"AMD Ryzen 7 7700X",gpu:"AMD Radeon RX 7900 XTX",ram:32,rt:"DDR5-6000",ch:2,dk:"nvme4",free:500}],
+["Notebook gamer",{cpu:"Intel Core i5-12450H",gpu:"NVIDIA GeForce RTX 4050 (notebook)",ram:16,rt:"DDR5-4800",ch:2,dk:"nvme4",free:200}],
+["Notebook común de oficina",{cpu:"Intel Core i5-1235U",gpu:"",ram:8,rt:"DDR4-3200",ch:2,dk:"nvme3",free:100}],
+["Notebook con Ryzen y Radeon 780M",{cpu:"AMD Ryzen 7 7840HS",gpu:"",ram:32,rt:"DDR5-5600",ch:2,dk:"nvme4",free:300}],
+["Notebook básica",{cpu:"Intel Celeron N4020",gpu:"",ram:4,rt:"DDR4-2400",ch:1,dk:"emmc",free:20}],
+["MacBook Air M4 de 16 GB",{cpu:"Apple M4",gpu:"",ram:16,dk:"nvme4",free:200}],
+["MacBook Pro M5 Max de 128 GB",{cpu:"Apple M5 Max",gpu:"",ram:128,dk:"nvme5",free:1000}],
+["Mini PC Ryzen AI Max+ 395 de 128 GB",{cpu:"AMD Ryzen AI Max+ 395",gpu:"",ram:128,dk:"nvme4",free:1000}]];
+let HWD=null,VS={on:false,A:Object.assign({},PRE[1][1]),B:Object.assign({},PRE[10][1])};
+try{const sv=JSON.parse(localStorage.getItem('ia-hw')||'null');if(sv&&sv.A)VS=sv}catch(e){}
+const saveHw=()=>{try{localStorage.setItem('ia-hw',JSON.stringify(VS))}catch(e){}};
+const fC=n=>HWD.cpu.find(x=>x.n===n),fG=n=>HWD.gpu.find(x=>x.n===n);
+function calcHw(cf){const cpu=fC(cf.cpu)||HWD.cpu[0],soc=cpu.soc,gpu=soc?null:fG(cf.gpu),W=[];
+ let ram=+cf.ram||8;if(soc&&!soc.mems.includes(ram))ram=soc.mems[Math.min(1,soc.mems.length-1)];
+ const rtv=(RT.find(r=>r[0]===cf.rt)||RT[3])[1],ch=+cf.ch||2;
+ const ramBW=soc?soc.bw:(cpu.k==='arm'?(cpu.n.includes('Elite')?135:135):rtv*8*ch/1000);
+ let cpuF=cpu.c>=8?1:cpu.c>=6?.9:cpu.c>=4?.7:.45;if(!cpu.a2)cpuF*=.4;
+ const strongIg=/680M|760M|780M|8[4-9]0M|Arc 1[34]0|Arc \(|140T/.test(cpu.ig||'');
+ let gMem=0,gBW=0,back='Sólo procesador',sys=Math.max(0,ram-3.5);
+ if(soc){const fr=soc.frac==='apple'?(ram>=36?.75:.66):soc.frac==='strix'?.75:.9;gMem=ram*fr-1.5;gBW=soc.bw;back=soc.back;sys=0}
+ else if(gpu){gMem=gpu.v-.7;gBW=gpu.bw;back=gpu.back}
+ else if(strongIg)back='Vulkan (gráfica integrada) o procesador';
+ const dk=(DK.find(d=>d[0]===cf.dk)||DK[0]),free=+cf.free||0;
+ const rows=MS.map(([n,tag,p,act])=>{const size=p*.6,need=size+1.2,B=act?act*.6+.3:size;let where='no',tps=0;
+  if(soc){if(need<=gMem){where='gpu';tps=gBW*.65/B}else if(need<=ram-3){where='ajuste';tps=gBW*.6/B}}
+  else if(gpu){if(need<=gMem){where='gpu';tps=gBW*(act?.4:.7)/B}else if(need<=gMem+sys){where='mixto';const fr=Math.max(0,gMem)/need;tps=1/(B*fr/(gBW*.7)+B*(1-fr)/(ramBW*.5*cpuF))}}
+  if(where==='no'&&!soc&&need<=sys){where='cpu';tps=ramBW*(strongIg?.6:.5)*cpuF/B}
+  return{n,tag,p,size,where,tps:Math.min(tps,240),load:size/dk[2],disk:size<=free}});
+ const ok=rows.filter(r=>r.where!=='no'&&r.tps>=5),best=ok[ok.length-1],r8=rows[1];
+ const gen=rows.filter(r=>r.tag&&!r.tag.includes('coder'));const rec=gen.filter(r=>['gpu','cpu','ajuste'].includes(r.where)&&r.tps>=8).pop()||gen.filter(r=>r.where!=='no'&&r.tps>=5).pop()||gen.filter(r=>r.where!=='no').pop()||null;
+ const score=Math.round(Math.min(100,(best?Math.log2(best.p)/Math.log2(117)*60:0)+Math.min(40,(r8.where!=='no'?r8.tps:0)/2)));
+ if(ram<8)W.push('Con menos de 8 GB de RAM el sistema ya ocupa casi todo: sólo modelos muy chicos y con todo cerrado.');
+ if(!soc&&!gpu&&!cpu.ig)W.push('Ese procesador no tiene gráfica integrada y no elegiste placa: revisá si tu PC tiene una placa dedicada.');
+ if(!soc&&!gpu&&cpu.ig)W.push('Sin placa dedicada, el modelo corre en la RAM. La gráfica integrada ('+cpu.ig+') '+(strongIg?'ayuda un poco con Vulkan en LM Studio.':'casi no ayuda.'));
+ if(gpu&&gpu.mk==='nv')W.push('NVIDIA es lo mejor soportado (CUDA). Tené los drivers actualizados.');
+ if(gpu&&gpu.mk==='amd')W.push(/ROCm \//.test(gpu.back)?'Tu Radeon funciona con ROCm en Ollama (mejor en Linux) y con Vulkan en LM Studio.':/parcial/.test(gpu.back)?'Tu Radeon no está en la lista oficial de ROCm: en Linux se puede forzar, y en LM Studio anda con Vulkan.':'Para esta Radeon usá LM Studio con Vulkan: ROCm no la soporta.');
+ if(gpu&&gpu.mk==='intel')W.push('Intel Arc funciona con Vulkan en LM Studio y llama.cpp. El soporte es más nuevo y varía según el modelo.');
+ if(gpu&&gpu.v<=4)W.push('Con '+gpu.v+' GB de VRAM sólo entran modelos chicos. Lo que no entra se reparte con la RAM y se vuelve lento.');
+ if(gpu&&gpu.k==='lap')W.push('Placa de notebook: enchufá la compu y usá el modo de máximo rendimiento. Con batería rinde mucho menos.');
+ if(soc&&soc.frac==='apple')W.push('En Mac, macOS deja usar a la GPU cerca de '+(ram>=36?'tres cuartos':'dos tercios')+' de la memoria. Se puede subir ese límite, pero la compu queda justa para el resto.');
+ if(soc&&soc.frac==='strix')W.push('En los Ryzen AI Max, la memoria que usa la GPU se configura en el BIOS o en el driver (hasta 96 GB en Windows).');
+ if(cpu.k==='arm')W.push('Los Snapdragon con Windows corren modelos en el procesador (ARM). LM Studio tiene versión nativa; el soporte de la GPU Adreno todavía es limitado.');
+ if(!cpu.a2)W.push('Este procesador no tiene AVX2: muchas versiones optimizadas no funcionan o van muy lentas.');
+ if(!soc&&ch===1)W.push('Con un solo módulo de RAM, el ancho de banda es la mitad. Con dos módulos iguales (doble canal), el modelo en RAM anda casi el doble de rápido.');
+ if(!soc&&cpu.k!=='arm'&&cf.rt){const rb=cf.rt.split('-')[0],okm=cpu.mem.split('/').some(m=>m===rb||(m.startsWith('LPDDR')&&rb.startsWith(m)));if(!okm)W.push('Ojo: '+cpu.n+' usa '+cpu.mem+', y elegiste '+cf.rt+'. Revisá el tipo de memoria.')}
+ if(dk[0]==='hdd'||dk[0]==='emmc')W.push('Con '+dk[1]+', cargar un modelo de varios GB tarda minutos. Un SSD lo hace en segundos.');
+ if(rec&&rec.size>free)W.push('No te alcanza el espacio libre: el modelo recomendado ocupa unos '+Math.ceil(rec.size)+' GB.');
+ return{cpu,gpu,soc,ram,ramBW,gMem:Math.max(0,gMem),gBW,back,sys,rows,best,rec,score,W,dk,free,ch}}
+const fmtN=(v,d=0)=>v.toLocaleString('es-AR',{maximumFractionDigits:d,minimumFractionDigits:d});
+function pickHTML(s){const cf=VS[s],cpu=HWD&&fC(cf.cpu),soc=cpu&&cpu.soc;return '<div class="pk" data-s="'+s+'"><div class="pkh"><span class="pkb">'+s+'</span><select class="pre" aria-label="Ejemplos de equipos">'+PRE.map((p,i)=>'<option value="'+i+'">'+p[0]+'</option>').join('')+'</select></div>'+
+ '<label>Procesador o chip</label><input class="hi" data-f="cpu" list="cpuL" value="'+esc(cf.cpu)+'" placeholder="Ej.: Ryzen 5 5600, i5-1235U, Apple M4">'+
+ (soc?'':'<label>Placa de video dedicada</label><input class="hi" data-f="gpu" list="gpuL" value="'+esc(cf.gpu||'')+'" placeholder="Vacío = sin placa dedicada">')+
+ '<div class="pk2"><div><label>'+(soc?'Memoria unificada':'RAM')+'</label><select data-f="ram">'+(soc?soc.mems:[4,6,8,12,16,24,32,48,64,96,128,192]).map(v=>'<option'+(+cf.ram===v?' selected':'')+' value="'+v+'">'+v+' GB</option>').join('')+'</select></div>'+
+ (soc?'':'<div><label>Tipo y velocidad</label><select data-f="rt">'+RT.map(r=>'<option'+(cf.rt===r[0]?' selected':'')+'>'+r[0]+'</option>').join('')+'</select></div><div><label>Módulos</label><select data-f="ch"><option value="2"'+(+cf.ch!==1?' selected':'')+'>Dos (doble canal)</option><option value="1"'+(+cf.ch===1?' selected':'')+'>Uno solo</option></select></div>')+
+ '<div><label>Disco</label><select data-f="dk">'+DK.map(d=>'<option value="'+d[0]+'"'+(cf.dk===d[0]?' selected':'')+'>'+d[1]+'</option>').join('')+'</select></div><div><label>Espacio libre (GB)</label><input type="number" min="0" data-f="free" value="'+(+cf.free||0)+'"></div></div><p class="sm hint"></p></div>'}
+function drawVs(){if(!HWD)return;const sides=VS.on?['A','B']:['A'],R=sides.map(s=>calcHw(VS[s]));
+ document.getElementById('vsOn').checked=VS.on;
+ const pk=document.getElementById('vsPick');if(pk.dataset.k!==sides.join()+'|'+sides.map(s=>!!(fC(VS[s].cpu)||{}).soc).join()+'|'+sides.map(s=>VS[s].cpu).join()){pk.innerHTML=sides.map(pickHTML).join(VS.on?'<div class="vsv">VS</div>':'');pk.dataset.k=sides.join()+'|'+sides.map(s=>!!(fC(VS[s].cpu)||{}).soc).join()+'|'+sides.map(s=>VS[s].cpu).join()}
+ pk.classList.toggle('two',VS.on);
+ const nm=r=>r.soc?r.cpu.n:(r.gpu?r.gpu.n.replace(/^(NVIDIA GeForce|AMD Radeon|Intel Arc) /,''):r.cpu.n.replace(/^(Intel Core|AMD Ryzen|Intel|AMD) /,''))+' · '+r.ram+' GB';
+ document.getElementById('vsScore').innerHTML=R.map((r,i)=>{const w=VS.on&&r.score>R[1-i].score;return '<div class="dial'+(w?' win':'')+'"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="var(--line)" stroke-width="10"/><circle cx="60" cy="60" r="52" fill="none" stroke="var(--c)" stroke-width="10" stroke-linecap="round" stroke-dasharray="'+(r.score*3.267).toFixed(1)+' 400" transform="rotate(-90 60 60)"/><text x="60" y="68" text-anchor="middle" font-size="30" font-weight="700" fill="var(--ink)">'+r.score+'</text></svg><div><span class="sm mut">Puntaje IA '+(VS.on?'· Equipo '+'AB'[i]:'')+'</span><b>'+esc(nm(r))+'</b><span class="sm">'+(r.best?'Corre bien hasta: '+r.best.n:'No corre modelos útiles')+'</span>'+(w?'<span class="wtag">Gana</span>':'')+'</div></div>'}).join(VS.on?'<div class="vsv">VS</div>':'');
+ const tps8=r=>r.rows[1].where==='no'?0:r.rows[1].tps;
+ const ROWS=[["Procesador",r=>r.cpu.n,null],["Núcleos / hilos",r=>r.cpu.c+' / '+r.cpu.t,r=>r.cpu.c],["Instrucciones AVX2 / AVX-512",r=>(r.cpu.k==='arm'||r.soc&&r.soc.frac!=='strix'?'No aplica (ARM)':(r.cpu.a2?'Sí':'No')+' / '+(r.cpu.a5?'Sí':'No')),null],
+ ["Gráfica",r=>r.soc?r.cpu.ig:r.gpu?r.gpu.n:(r.cpu.ig?r.cpu.ig+' (integrada)':'Ninguna'),null],["Memoria de la placa / unificada",r=>r.soc?r.ram+' GB unificada':r.gpu?r.gpu.v+' GB':'—',r=>r.soc?r.ram:r.gpu?r.gpu.v:0],
+ ["Memoria útil para el modelo",r=>fmtN(r.soc?r.gMem:(r.gpu?r.gMem+r.sys:r.sys),0)+' GB',r=>r.soc?r.gMem:(r.gpu?r.gMem+r.sys:r.sys)],["Ancho de banda de la placa / chip",r=>r.gBW?fmtN(r.gBW)+' GB/s':'—',r=>r.gBW],
+ ["Ancho de banda de la RAM",r=>r.soc?'(es la misma)':fmtN(r.ramBW)+' GB/s',r=>r.soc?r.gBW:r.ramBW],["Aceleración",r=>r.back,null],["Velocidad con un modelo de 8B",r=>tps8(r)?fmtN(tps8(r))+' tokens/s':'No entra',tps8],
+ ["Modelo más grande que corre bien",r=>r.best?r.best.n:'Ninguno',r=>r.best?r.best.p:0],["Carga de un modelo de 8 GB",r=>(8/r.dk[2]<60?fmtN(8/r.dk[2])+' s':fmtN(8/r.dk[2]/60,1)+' min'),r=>r.dk[2]],["Disco",r=>r.dk[1]+' · '+r.free+' GB libres',null]];
+ document.getElementById('vsRows').innerHTML=ROWS.map(([l,f,num])=>{const v=R.map(f),n=num?R.map(num):null,mx=n?Math.max(...n,1e-9):0;
+  if(!VS.on)return '<div class="vr one"><span class="vl">'+l+'</span><span class="vv">'+esc(v[0])+'</span>'+(n?'<span class="vb"><i style="width:'+(n[0]/mx*100||0)+'%"></i></span>':'<span></span>')+'</div>';
+  const wa=n&&n[0]>n[1],wb=n&&n[1]>n[0];
+  return '<div class="vr"><span class="va'+(wa?' w':'')+'">'+esc(v[0])+(n?'<span class="vb l"><i style="width:'+(n[0]/mx*100||0)+'%"></i></span>':'')+'</span><span class="vl">'+l+'</span><span class="vz'+(wb?' w':'')+'">'+esc(v[1])+(n?'<span class="vb"><i style="width:'+(n[1]/mx*100||0)+'%"></i></span>':'')+'</span></div>'}).join('');
+ const st=r=>r.where==='no'?'<span class="stt no">No entra</span>':'<span class="stt '+r.where+'">'+({gpu:'En la placa',ajuste:'Ajustando el límite',mixto:'Placa + RAM',cpu:'En RAM'}[r.where])+'</span> <b>'+fmtN(r.tps,r.tps<10?1:0)+'</b> t/s<span class="sm mut"> · carga '+(r.load<1?'menos de 1 s':r.load<60?fmtN(r.load)+' s':fmtN(r.load/60,1)+' min')+'</span>';
+ document.getElementById('vsTab').innerHTML='<thead><tr><th>Modelo</th>'+R.map((r,i)=>'<th>'+(VS.on?'Equipo '+'AB'[i]:'Tu equipo')+'</th>').join('')+'</tr></thead><tbody>'+MS.map((m,j)=>'<tr><td data-l="Modelo"><b>'+m[0]+'</b>'+(m[1]?'<br><code class="sm">'+m[1]+'</code>':'')+'</td>'+R.map((r,i)=>'<td data-l="'+(VS.on?'Equipo '+'AB'[i]:'Tu equipo')+'">'+st(r.rows[j])+'</td>').join('')+'</tr>').join('')+'</tbody>';
+ document.getElementById('vsWarn').innerHTML=R.map((r,i)=>'<div class="panel"><h3 style="font-size:22px">'+(VS.on?'Equipo '+'AB'[i]+': ':'')+(r.rec?'Te recomendamos: '+esc(r.rec.n):'Mejor usá la nube')+'</h3>'+(r.rec?'<div class="mrow"><code>ollama run '+esc(r.rec.tag)+'</code><button class="btn sm2" data-txt="ollama run '+esc(r.rec.tag)+'">Copiar</button></div>':'<p>Con este equipo ningún modelo útil entra con comodidad: usá Claude, ChatGPT o Gemini desde el navegador.</p>')+(r.W.length?'<ul class="warn">'+r.W.map(w=>'<li>'+esc(w)+'</li>').join('')+'</ul>':'')+'</div>').join('');
+ const a=R[0];if(a.rec){['cmd1','cmd3'].forEach(id=>{const e=document.getElementById(id);if(e)e.textContent=e.textContent.replace(/[\w.-]+:[\w.]+$/,a.rec.tag)});const c4=document.getElementById('cmd4');if(c4)c4.textContent=c4.textContent.replace(/"model":"[^"]+"/,'"model":"'+a.rec.tag+'"')}}
+function drawHw(){drawVs()}
+const vsPick=document.getElementById('vsPick');
+vsPick.addEventListener('change',e=>{const pk=e.target.closest('.pk');if(!pk)return;const s=pk.dataset.s;
+ if(e.target.classList.contains('pre')){const p=PRE[+e.target.value][1];if(p){VS[s]=Object.assign({},p);vsPick.dataset.k='';saveHw();drawVs()}return}
+ const f=e.target.dataset.f;if(!f)return;const v=e.target.value;
+ if(f==='cpu'){if(!fC(v)){pk.querySelector('.hint').textContent='No encontramos ese procesador: elegí uno de la lista.';return}VS[s].cpu=v;const c=fC(v);if(c.soc){VS[s].gpu='';if(!c.soc.mems.includes(+VS[s].ram))VS[s].ram=c.soc.mems[Math.min(1,c.soc.mems.length-1)]}vsPick.dataset.k=''}
+ else if(f==='gpu'){if(v&&!fG(v)){pk.querySelector('.hint').textContent='No encontramos esa placa: elegí una de la lista o dejalo vacío.';return}VS[s].gpu=v}
+ else VS[s][f]=['ram','ch','free'].includes(f)?+v:v;
+ pk.querySelector('.hint').textContent='';saveHw();drawVs()});
+document.getElementById('vsOn').onchange=e=>{VS.on=e.target.checked;vsPick.dataset.k='';saveHw();drawVs()};
+fetch('hardware.json').then(r=>r.json()).then(d=>{HWD=d;document.getElementById('cpuL').innerHTML=d.cpu.map(c=>'<option value="'+esc(c.n)+'">'+c.c+' núcleos · '+esc(c.mem)+'</option>').join('');document.getElementById('gpuL').innerHTML=d.gpu.map(g=>'<option value="'+esc(g.n)+'">'+g.v+' GB · '+g.bw+' GB/s</option>').join('');document.getElementById('hwNote').textContent=d.cpu.length+' procesadores y chips, '+d.gpu.length+' placas de video. '+d.nota;drawVs()}).catch(()=>{document.getElementById('vsRows').innerHTML='<div class="empty">No se pudo cargar la base de datos de hardware.</div>'});
 const FACTS=[["Memoria de la placa (VRAM)","Es lo que más importa. Si el modelo entra entero en la VRAM, anda rápido. Si no entra, una parte se pasa a la RAM y todo se frena.","Los pesos tienen que leerse en cada token. La GDDR6/7 de una placa da cientos de GB/s a más de 1 TB/s; por eso la VRAM manda."],
 ["Memoria RAM","Guarda lo que no entra en la placa y, si no tenés placa, guarda el modelo entero. Con 16 GB andás bien con modelos medianos.","La DDR4/DDR5 de doble canal da del orden de 50 a 100 GB/s, mucho menos que una placa: de ahí la diferencia de velocidad."],
 ["Ancho de banda","Es qué tan rápido se pueden leer los datos de la memoria. Por eso un chip Max de Apple escribe más rápido que el chip base con el mismo modelo.","Regla aproximada: tokens/s ≈ ancho de banda ÷ tamaño del modelo en memoria. Un modelo de 8 GB con 400 GB/s da como mucho unos 50 tokens/s."],
