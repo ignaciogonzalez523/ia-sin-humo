@@ -371,5 +371,316 @@
    "modelos": "Mistral Large 4"
   }
  ],
- "telegram": ""
+ "telegram": "",
+ "dolar": {
+  "oficial": 1620,
+  "tarjeta": 2112.5,
+  "fecha": "2026-11-27",
+  "fuente": "DolarApi (Banco Nación)"
+ },
+ "planes": [
+  {
+   "app": "ChatGPT",
+   "plan": "Gratis",
+   "usd": 0,
+   "nota": "Con límites de mensajes y de funciones."
+  },
+  {
+   "app": "ChatGPT",
+   "plan": "Go",
+   "usd": 8,
+   "nota": "Más mensajes que el gratis; puede incluir publicidad."
+  },
+  {
+   "app": "ChatGPT",
+   "plan": "Plus",
+   "usd": 20,
+   "nota": "El plan estándar."
+  },
+  {
+   "app": "ChatGPT",
+   "plan": "Pro",
+   "usd": 100,
+   "nota": "También hay versión de USD 200 con más uso."
+  },
+  {
+   "app": "Claude",
+   "plan": "Gratis",
+   "usd": 0,
+   "nota": "Con límites de uso."
+  },
+  {
+   "app": "Claude",
+   "plan": "Pro",
+   "usd": 20,
+   "nota": "USD 17 por mes si pagás el año."
+  },
+  {
+   "app": "Claude",
+   "plan": "Max",
+   "usd": 100,
+   "nota": "5 veces el uso de Pro, más créditos de API."
+  },
+  {
+   "app": "Claude",
+   "plan": "Ultra",
+   "usd": 200,
+   "nota": "Ex Max 20x: más uso y créditos de API."
+  },
+  {
+   "app": "Gemini",
+   "plan": "Gratis",
+   "usd": 0,
+   "nota": "Con límites de uso."
+  },
+  {
+   "app": "Gemini",
+   "plan": "AI Plus",
+   "usd": 4.99,
+   "nota": "Incluye almacenamiento en la nube."
+  },
+  {
+   "app": "Gemini",
+   "plan": "AI Pro",
+   "usd": 19.99,
+   "nota": "Incluye 5 TB de almacenamiento."
+  },
+  {
+   "app": "Gemini",
+   "plan": "AI Ultra",
+   "usd": 99.99,
+   "nota": "También hay versión de USD 199,99."
+  },
+  {
+   "app": "Perplexity",
+   "plan": "Pro",
+   "usd": 20,
+   "nota": "Búsqueda con IA."
+  }
+ ],
+ "planesFuente": {
+  "nombre": "eWeek y FourWeekMBA (noviembre de 2026)",
+  "url": "https://fourweekmba.com/ai-subscription-plans-tracker/"
+ },
+ "api": [
+  {
+   "nombre": "Claude Fable 5.2",
+   "in": 8,
+   "out": 40
+  },
+  {
+   "nombre": "Claude Opus 5.5",
+   "in": 4,
+   "out": 20
+  },
+  {
+   "nombre": "Claude Sonnet 5.5",
+   "in": 2,
+   "out": 10
+  },
+  {
+   "nombre": "Claude Haiku 5.5",
+   "in": 0.1,
+   "out": 0.5
+  },
+  {
+   "nombre": "GPT-6.2 Astra",
+   "in": 8,
+   "out": 40
+  },
+  {
+   "nombre": "GPT-6.2 Sol",
+   "in": 2,
+   "out": 10
+  },
+  {
+   "nombre": "GPT-6 Luna",
+   "in": 0.1,
+   "out": 0.5
+  },
+  {
+   "nombre": "Gemini 4 Carbon",
+   "in": 4,
+   "out": 20
+  },
+  {
+   "nombre": "Gemini 4 Neon",
+   "in": 3,
+   "out": 15
+  },
+  {
+   "nombre": "Gemini 4 Hydrogen",
+   "in": 1.5,
+   "out": 7.5
+  },
+  {
+   "nombre": "Qwen4-Max",
+   "in": 1.5,
+   "out": 4.5
+  },
+  {
+   "nombre": "Grok 4.6",
+   "in": 2,
+   "out": 6
+  }
+ ],
+ "placas": [
+  {
+   "gpu": "NVIDIA GeForce RTX 3050 6 GB",
+   "ars": 424990,
+   "tienda": "Mercado Libre",
+   "fecha": "2026-11"
+  },
+  {
+   "gpu": "AMD Radeon RX 7600",
+   "ars": 569999,
+   "tienda": "Mercado Libre",
+   "fecha": "2026-11"
+  },
+  {
+   "gpu": "NVIDIA GeForce RTX 5060 Ti 8 GB",
+   "ars": 927513,
+   "tienda": "Quantum Hardstore",
+   "fecha": "2026-11"
+  },
+  {
+   "gpu": "NVIDIA GeForce RTX 5070",
+   "ars": 1417899,
+   "tienda": "Mercado Libre",
+   "fecha": "2026-11"
+  },
+  {
+   "gpu": "NVIDIA GeForce RTX 5060 Ti 16 GB",
+   "ars": 1644089,
+   "tienda": "Mercado Libre",
+   "fecha": "2026-10"
+  },
+  {
+   "gpu": "NVIDIA GeForce RTX 5070 Ti",
+   "ars": 2183798,
+   "tienda": "Quantum Hardstore",
+   "fecha": "2026-11"
+  },
+  {
+   "gpu": "NVIDIA GeForce RTX 5090",
+   "ars": 7903499,
+   "tienda": "Mercado Libre",
+   "fecha": "2026-11"
+  }
+ ],
+ "pcs": [
+  {
+   "n": "Ryzen 5 5600GT + 16 GB, sin placa",
+   "ars": 1308400,
+   "tienda": "Mercado Libre",
+   "cf": {
+    "cpu": "AMD Ryzen 5 5600GT",
+    "gpu": "",
+    "ram": 16,
+    "rt": "DDR4-3200",
+    "ch": 2,
+    "dk": "nvme3",
+    "free": 400
+   }
+  },
+  {
+   "n": "Ryzen 5 5500 + RX 7600 8 GB + 32 GB",
+   "ars": 1615619,
+   "tienda": "FullH4rd",
+   "cf": {
+    "cpu": "AMD Ryzen 5 5500",
+    "gpu": "AMD Radeon RX 7600",
+    "ram": 32,
+    "rt": "DDR4-3200",
+    "ch": 2,
+    "dk": "nvme3",
+    "free": 900
+   }
+  },
+  {
+   "n": "Ryzen 5 5500X3D + RTX 5060 + 32 GB",
+   "ars": 2095789,
+   "tienda": "FullH4rd",
+   "cf": {
+    "cpu": "AMD Ryzen 5 5500X3D",
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "ram": 32,
+    "rt": "DDR4-3200",
+    "ch": 2,
+    "dk": "nvme3",
+    "free": 900
+   }
+  },
+  {
+   "n": "Ryzen 7 5700X + RTX 5060 + 32 GB",
+   "ars": 2121679,
+   "tienda": "FullH4rd",
+   "cf": {
+    "cpu": "AMD Ryzen 7 5700X",
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "ram": 32,
+    "rt": "DDR4-3200",
+    "ch": 2,
+    "dk": "nvme3",
+    "free": 900
+   }
+  },
+  {
+   "n": "Ryzen 5 5500X3D + RTX 5060 Ti + 32 GB",
+   "ars": 2185589,
+   "tienda": "FullH4rd",
+   "cf": {
+    "cpu": "AMD Ryzen 5 5500X3D",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti 8 GB",
+    "ram": 32,
+    "rt": "DDR4-3200",
+    "ch": 2,
+    "dk": "nvme3",
+    "free": 900
+   }
+  },
+  {
+   "n": "Ryzen 9 5900XT + RTX 5060 + 32 GB",
+   "ars": 2546879,
+   "tienda": "FullH4rd",
+   "cf": {
+    "cpu": "AMD Ryzen 9 5900XT",
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "ram": 32,
+    "rt": "DDR4-3200",
+    "ch": 2,
+    "dk": "nvme3",
+    "free": 900
+   }
+  },
+  {
+   "n": "Ryzen 5 5500X3D + RTX 5080 + 32 GB",
+   "ars": 4394649,
+   "tienda": "FullH4rd",
+   "cf": {
+    "cpu": "AMD Ryzen 5 5500X3D",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "ram": 32,
+    "rt": "DDR4-3200",
+    "ch": 2,
+    "dk": "nvme3",
+    "free": 900
+   }
+  },
+  {
+   "n": "Ryzen 7 5700X + RTX 5080 + 32 GB",
+   "ars": 4873679,
+   "tienda": "FullH4rd",
+   "cf": {
+    "cpu": "AMD Ryzen 7 5700X",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "ram": 32,
+    "rt": "DDR4-3200",
+    "ch": 2,
+    "dk": "nvme3",
+    "free": 900
+   }
+  }
+ ],
+ "preciosNota": "Precios de una publicación concreta en tiendas argentinas en octubre y noviembre de 2026. Cambian todo el tiempo: tomalos como referencia y editalos si encontrás otro."
 }
