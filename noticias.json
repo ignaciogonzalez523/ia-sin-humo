@@ -522,9 +522,9 @@
  ],
  "telegram": "",
  "dolar": {
-  "oficial": 1630,
+  "oficial": 1635,
   "tarjeta": 2119,
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-01",
   "fuente": "DolarApi (Banco Nación)"
  },
  "planes": [
