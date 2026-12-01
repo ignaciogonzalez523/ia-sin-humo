@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27",
+ "actualizado": "2026-12-01",
  "destacado": {
   "titulo": "Noviembre de los gigantes: Claude, Gemini y GPT sacan modelo nuevo en diez días",
   "bajada": "Anthropic lanzó Claude Fable 5.2 el 9, Google la familia Gemini 4 entre el 10 y el 18, y OpenAI GPT-6.2 Astra y Sol el 17. Todos apuntan a lo mismo: un modelo tope para lo difícil, uno eficiente para el día a día y ventanas de contexto de un millón de tokens.",
@@ -11,6 +11,42 @@
  },
  "items": [
   {
+   "fecha": "2026-11-30",
+   "cat": "local",
+   "titulo": "Mistral libera Clipstral, un modelo que entiende fotos, videos y texto",
+   "resumen": "Mistral publicó Multimodal Embed (apodado Clipstral), un modelo abierto de 1.240 millones de parámetros con licencia Apache 2.0. No chatea: convierte imágenes, videos y texto en números comparables, para buscar y ordenar contenido.",
+   "paraVos": "Si querés armar un buscador de fotos o videos propio (por ejemplo, para un proyecto de la facu), es una base libre y gratis; eso sí, Mistral lo pensó para una placa de servidor, no para una notebook.",
+   "fuente": "Mistral AI",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+  },
+  {
+   "fecha": "2026-11-25",
+   "cat": "local",
+   "titulo": "JetBrains saca Mellum2.1 Instruct, un modelo abierto para programar",
+   "resumen": "JetBrains, la empresa de IntelliJ y PyCharm, lanzó Mellum2.1 Instruct con pesos abiertos. Responde directo, sin \"pensar en voz alta\" (sin cadena de razonamiento), para que los agentes de código vayan más rápido.",
+   "paraVos": "Para cambios chicos de código, un modelo que contesta directo puede ser más rápido que uno que razona; igual, probá siempre lo que te devuelve con tus tests.",
+   "fuente": "No Code MBA",
+   "url": "https://www.nocode.mba/ai-release-tracker/2026/11"
+  },
+  {
+   "fecha": "2026-11-25",
+   "cat": "modelos",
+   "titulo": "China Telecom muestra Xing4.1, con contexto de un millón de tokens",
+   "resumen": "China Telecom presentó Xing4.1-Preview, un modelo de 285.000 millones de parámetros que usa sólo 17.000 millones por respuesta (arquitectura MoE, una mezcla de \"expertos\"). Lee hasta un millón de tokens de una vez, algo así como varios libros.",
+   "paraVos": "Muestra que las empresas chinas siguen sacando modelos grandes y eficientes; para vos, es más competencia que tiende a bajar precios.",
+   "fuente": "No Code MBA",
+   "url": "https://www.nocode.mba/ai-release-tracker/2026/11"
+  },
+  {
+   "fecha": "2026-11-25",
+   "cat": "industria",
+   "titulo": "Arrancó la 2da Semana de la Inteligencia Artificial en Buenos Aires",
+   "resumen": "El Gobierno abrió la segunda edición en el Centro Cultural de la Ciencia, con charlas hasta el viernes 27. Hubo paneles con Globant, Google, Microsoft, AWS, CONAE e INVAP.",
+   "paraVos": "Si estudiás ingeniería, estos eventos son gratis y sirven para ver qué buscan las empresas y el Estado en IA.",
+   "fuente": "Argentina.gob.ar",
+   "url": "https://www.argentina.gob.ar/noticias/la-secretaria-de-innovacion-ciencia-y-tecnologia-adriana-baravalle-abrio-la-2da-semana-de"
+  },
+  {
    "fecha": "2026-11-24",
    "cat": "modelos",
    "titulo": "Ya van más de 20 modelos nuevos en noviembre",
@@ -18,6 +54,114 @@
    "paraVos": "No hace falta seguirlos todos: con mirar las 3 o 4 familias principales y probar con tus propias tareas alcanza.",
    "fuente": "llmgateway.io",
    "url": "https://llmgateway.io/timeline"
+  },
+  {
+   "fecha": "2026-11-24",
+   "cat": "apps",
+   "titulo": "Claude: los artifacts se instalan como apps y llegan las skills por MCP",
+   "resumen": "Las páginas que arma Claude (artifacts) ahora se pueden instalar como apps en Mac y Windows, con acceso a tus conexiones y avisos opcionales. Además, en beta pública, un agente conectado a un servidor MCP (el estándar para enchufar la IA a otras herramientas) puede bajarse las instrucciones que escribió el autor de ese servidor.",
+   "paraVos": "Una calculadora o un tablero que le pediste a Claude puede quedar como una app más en tu compu, sin abrir el navegador.",
+   "fuente": "ThursdAI",
+   "url": "https://thursdai.news/releases/2026-11"
+  },
+  {
+   "fecha": "2026-11-24",
+   "cat": "apps",
+   "titulo": "Google obliga a los agentes de IA a usar MCP en Workspace",
+   "resumen": "Google sacó servidores MCP oficiales para Gmail, Drive, Docs y Calendar. Desde el 1 de febrero de 2027, los agentes de IA que sigan entrando por la vía vieja quedan limitados al nivel gratis; las apps comunes siguen andando igual.",
+   "paraVos": "Si usás un asistente que lee tu Gmail o tu Drive, no tenés que hacer nada; el cambio es para quienes programan esos agentes.",
+   "fuente": "ThursdAI",
+   "url": "https://thursdai.news/releases/2026-11"
+  },
+  {
+   "fecha": "2026-11-24",
+   "cat": "apps",
+   "titulo": "Gemini 4 Neon llega a Google Workspace",
+   "resumen": "El modelo Gemini 4 Neon empezó a llegar a las cuentas de Workspace a través de la app de Gemini. Según Cognition, en una prueba de programación queda a un punto de Claude Opus 5.5 costando cerca de un tercio.",
+   "paraVos": "Si tu facultad o tu trabajo usa Google Workspace, vas a poder usar este modelo desde la app de Gemini sin pagar aparte.",
+   "fuente": "ThursdAI",
+   "url": "https://thursdai.news/releases/2026-11"
+  },
+  {
+   "fecha": "2026-11-23",
+   "cat": "industria",
+   "titulo": "El empleo en el software argentino se frena mientras avanza la IA",
+   "resumen": "Según la cámara Cessi, el sector terminó el primer semestre con 162.708 empleos registrados, 549 menos que al arrancar el año. Hoy las empresas dicen que su principal problema es la falta de clientes, no conseguir gente.",
+   "paraVos": "Si estudiás ingeniería o sistemas, el mercado está más selectivo: sumar experiencia real usando IA en proyectos te puede diferenciar.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/23/software-argentino-se-estanca-el-empleo-y-la-industria-busca-clientes-en-medio-del-avance-de-la-inteligencia-artificial/"
+  },
+  {
+   "fecha": "2026-11-23",
+   "cat": "modelos",
+   "titulo": "Z.ai anuncia GLM-5.4, su primer modelo \"en bucle\"",
+   "resumen": "La china Z.ai presentó GLM-5.4, que pasa varias veces por las mismas capas del modelo para razonar más a fondo y suma visión para programar a partir de imágenes. Todavía no hay fecha: la API abre después de una evaluación de seguridad y los pesos se publicarían más adelante.",
+   "paraVos": "Por ahora no lo podés usar; si liberan los pesos, puede ser otra opción abierta para correr o probar gratis.",
+   "fuente": "ThursdAI",
+   "url": "https://thursdai.news/releases/2026-11"
+  },
+  {
+   "fecha": "2026-11-23",
+   "cat": "industria",
+   "titulo": "Claude y OpenAI publican pruebas de un problema matemático famoso",
+   "resumen": "Anthropic publicó una demostración de VP ≠ VNP, un problema abierto de teoría de la complejidad, hecha con Claude y verificada por computadora con Lean. Horas después OpenAI publicó la suya; ninguna fue revisada todavía por matemáticos.",
+   "paraVos": "Es una señal de que la IA ya ayuda en matemática seria, pero hasta que los expertos la revisen tomalo como un anuncio, no como un resultado confirmado.",
+   "fuente": "ThursdAI",
+   "url": "https://thursdai.news/releases/2026-11"
+  },
+  {
+   "fecha": "2026-11-23",
+   "cat": "industria",
+   "titulo": "Jensen Huang vuelve a ser CEO de NVIDIA",
+   "resumen": "El directorio de NVIDIA, la empresa que fabrica la mayoría de los chips para IA, lo repuso por unanimidad como presidente y CEO, 11 días después de que renunciara.",
+   "paraVos": "NVIDIA también hace las placas de video que se usan para correr IA en casa, así que su rumbo pesa en los precios y los lanzamientos.",
+   "fuente": "ThursdAI",
+   "url": "https://thursdai.news/releases/2026-11"
+  },
+  {
+   "fecha": "2026-11-21",
+   "cat": "local",
+   "titulo": "Ollama suma Inkling 2 Mini para correr en la compu",
+   "resumen": "La versión 0.40.17 de Ollama agrega Inkling 2 Mini, un modelo de 26.000 millones de parámetros que usa sólo 5.400 millones por vez (mezcla de expertos). Por ahora funciona sólo en Mac con chip Apple.",
+   "paraVos": "Si tenés una Mac con chip M, lo probás con un solo comando: ollama run inkling-2-mini.",
+   "fuente": "Releasebot (notas de Ollama)",
+   "url": "https://releasebot.io/updates/ollama"
+  },
+  {
+   "fecha": "2026-11-21",
+   "cat": "apps",
+   "titulo": "ChatGPT y la API de OpenAI se cayeron unas 3 horas y media",
+   "resumen": "El sábado 21 fallaron el login, las conversaciones, la búsqueda y la voz. Según OpenAI, dos bases de datos de respaldo se rompieron a la vez durante un mantenimiento.",
+   "paraVos": "Si tenés una entrega, no dependas de una sola app: tené a mano otra IA como plan B.",
+   "fuente": "note.com",
+   "url": "https://note.com/ai_saboru_kz/n/n18740faca9bd?hl=en"
+  },
+  {
+   "fecha": "2026-11-20",
+   "cat": "apps",
+   "titulo": "Claude puede usar la computadora en planes de empresa",
+   "resumen": "Anthropic habilitó en beta el uso de computadora (que Claude maneje apps por vos) para los planes Team y Enterprise. Viene apagado y sólo el dueño de la cuenta lo puede activar.",
+   "paraVos": "Si tu facultad o trabajo usa Claude Team, preguntá si lo activaron: sirve para automatizar tareas repetitivas.",
+   "fuente": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-this-week-in-ai-apps-5-changes-to-claude-chatgpt-gemini/"
+  },
+  {
+   "fecha": "2026-11-20",
+   "cat": "apps",
+   "titulo": "Microsoft 365 Copilot suma GPT-6.2 Sol y Astra",
+   "resumen": "Microsoft agregó los modelos nuevos de OpenAI a Copilot. Sol llega de a poco a los usuarios habilitados y Astra, en Word, Excel y PowerPoint, queda para un programa de acceso anticipado.",
+   "paraVos": "Si usás Office con Copilot, en las próximas semanas vas a tener un modelo más nuevo sin hacer nada.",
+   "fuente": "note.com",
+   "url": "https://note.com/ai_saboru_kz/n/n18740faca9bd?hl=en"
+  },
+  {
+   "fecha": "2026-11-20",
+   "cat": "apps",
+   "titulo": "ChatGPT Space llega a todos los usuarios Plus",
+   "resumen": "OpenAI empezó a habilitar Space para los usuarios Plus mayores de 18 en todo el mundo. Los usuarios gratis no pueden abrir las páginas compartidas.",
+   "paraVos": "Si pagás Plus, fijate si ya te apareció; si usás la versión gratis, por ahora no lo vas a ver.",
+   "fuente": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-this-week-in-ai-apps-5-changes-to-claude-chatgpt-gemini/"
   },
   {
    "fecha": "2026-11-18",
@@ -119,6 +263,15 @@
    "url": "https://tech-insider.org/?p=55708"
   },
   {
+   "fecha": "2026-11-01",
+   "cat": "industria",
+   "titulo": "Argentina, primera del mundo en uso semanal de IA",
+   "resumen": "Según el informe 2026 del Reuters Institute de la Universidad de Oxford, el 68% de los argentinos usa IA generativa al menos una vez por semana, contra 51% en 2025. El mismo informe ubica al país entre los de menor alfabetización en IA.",
+   "paraVos": "Usarla mucho no es lo mismo que usarla bien: chequeá siempre lo que te responde, aunque suene convincente.",
+   "fuente": "Noticias de la Calle",
+   "url": "https://www.noticiasdelacalle.com.ar/noticias/2026/11/01/204651-argentina-lidera-el-uso-de-inteligencia-artificial-en-el-mundo-el-68por_ciento-la-utiliza-cada-semana"
+  },
+  {
    "fecha": "2026-10-29",
    "cat": "industria",
    "titulo": "Argentina invierte en IA la mitad que el promedio regional",
@@ -182,7 +335,7 @@
    "fecha": "2026-11-10",
    "tipo": "grande",
    "uso": "Razonamiento más capaz de Google",
-   "precio": "$2 / $10 ($4 / $20 desde el 1/12)",
+   "precio": "$4 / $20",
    "contexto": "1M",
    "entrada": 4
   },
@@ -269,20 +422,16 @@
  ],
  "proximo": [
   {
-   "fecha": "2026-11-30",
-   "texto": "Se retira Claude Sonnet 4.5; los pedidos pasan a Sonnet 5.5."
-  },
-  {
-   "fecha": "2026-12-01",
-   "texto": "Gemini 4 Carbon duplica su precio de API a $4 / $20."
-  },
-  {
    "fecha": "2026-12-11",
    "texto": "OpenAI apaga gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 y o3-pro en su API."
   },
   {
    "fecha": "2027-01-22",
    "texto": "Se retira Claude Opus 4.5."
+  },
+  {
+   "fecha": "2027-02-01",
+   "texto": "Google Workspace exige a los agentes de IA usar sus servidores MCP; si no, quedan en el nivel gratis."
   }
  ],
  "mercado": {
@@ -373,9 +522,9 @@
  ],
  "telegram": "",
  "dolar": {
-  "oficial": 1620,
-  "tarjeta": 2112.5,
-  "fecha": "2026-11-27",
+  "oficial": 1630,
+  "tarjeta": 2119,
+  "fecha": "2026-11-30",
   "fuente": "DolarApi (Banco Nación)"
  },
  "planes": [
