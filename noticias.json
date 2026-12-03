@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "destacado": {
     "titulo": "Noviembre de los gigantes: Claude, Gemini y GPT sacan modelo nuevo en diez días",
     "bajada": "Anthropic lanzó Claude Fable 5.2 el 9, Google la familia Gemini 4 entre el 10 y el 18, y OpenAI GPT-6.2 Astra y Sol el 17. Todos apuntan a lo mismo: un modelo tope para lo difícil, uno eficiente para el día a día y ventanas de contexto de un millón de tokens.",
@@ -10,6 +10,78 @@
     "url": "https://tecadmin.net/november-2026-ai-model-releases/"
   },
   "items": [
+    {
+      "fecha": "2026-12-02",
+      "cat": "modelos",
+      "titulo": "Google presenta Gemini 4 Live, para charlar por voz",
+      "resumen": "Google mostró Gemini 4 Live y Gemini 4 Live Translate, en versión de prueba para programadores. Según la empresa, la voz responde más de 3 veces más rápido que la anterior y el traductor cubre más de 70 idiomas.",
+      "paraVos": "El traductor va a ir llegando a Google Translate y Meet, así que te puede servir para videollamadas en otro idioma.",
+      "fuente": "Digest AI",
+      "url": "https://digestai.news/story/google-launches-gemini-4-live-faster-than-gemini-3-8-live"
+    },
+    {
+      "fecha": "2026-12-02",
+      "cat": "apps",
+      "titulo": "Dots, el agente siempre activo de OpenAI, llega a ChatGPT Plus",
+      "resumen": "Dots es un asistente que trabaja solo, con su propia computadora virtual, y ahora lo pueden usar quienes pagan Plus (USD 20 por mes). Es para mayores de 18, su uso cuenta dentro de los límites del plan y las fuentes no coinciden en qué países cubre esta ampliación.",
+      "paraVos": "Si tenés Plus, fijate si ya te aparece y empezá con tareas chicas, revisando lo que hace antes de darle más permisos.",
+      "fuente": "AI Daily Digest (GitHub)",
+      "url": "https://github.com/diclogic/ai-daily-digest/issues/232"
+    },
+    {
+      "fecha": "2026-12-02",
+      "cat": "industria",
+      "titulo": "Europa ya prohíbe la IA que genera imágenes íntimas sin permiso",
+      "resumen": "Desde el 2 de diciembre, la ley europea de IA prohíbe sistemas que crean o editan imágenes íntimas de personas identificables sin su consentimiento, y los que generan material de abuso sexual infantil. Las multas llegan hasta 35 millones de euros o el 7% de la facturación mundial.",
+      "paraVos": "La regla es europea, pero marca un criterio claro: nunca generes ni compartas imágenes íntimas de alguien sin su permiso.",
+      "fuente": "The Next Web",
+      "url": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines"
+    },
+    {
+      "fecha": "2026-12-02",
+      "cat": "industria",
+      "titulo": "CDW compra Lovelytics, una firma de datos e IA con raíces argentinas",
+      "resumen": "La estadounidense CDW cerró la compra por unos USD 525 millones. Lovelytics se fusionó en 2025 con la porteña Datalytics, cerca del 40% de sus más de 600 profesionales trabaja desde Argentina y planea sumar 150 personas en la región en 2027.",
+      "paraVos": "Si estudiás ingeniería, datos e IA es un área con empresas que contratan desde Argentina para clientes de afuera.",
+      "fuente": "Forbes Argentina",
+      "url": "https://www.forbesargentina.com/negocios/el-gigante-estadounidense-cdw-compro-una-firma-inteligencia-artificial-adn-argentino-us-525-millones-n103794"
+    },
+    {
+      "fecha": "2026-12-02",
+      "cat": "industria",
+      "titulo": "ATE lanza un observatorio sobre IA, trabajo y Estado",
+      "resumen": "El gremio de trabajadores estatales presentó un observatorio para capacitar, investigar y opinar sobre cómo la tecnología afecta el empleo público. Su secretario general estimó que entre el 30% y el 45% de las horas en la administración pública son tareas rutinarias que se pueden automatizar.",
+      "paraVos": "Las tareas repetitivas son las más expuestas: conviene aprender a usar IA y reforzar lo que pide criterio propio.",
+      "fuente": "ATE",
+      "url": "https://ate.org.ar/20261202-nacional/"
+    },
+    {
+      "fecha": "2026-12-02",
+      "cat": "local",
+      "titulo": "Ai2 libera MolmoWeb 2, un modelo abierto que navega la web",
+      "resumen": "Es un agente (un programa que hace tareas solo) que mira la pantalla y usa páginas web, en tamaños de 4, 9 y 27 mil millones de parámetros, que son las perillas internas del modelo. Publicaron los pesos (el modelo para descargar), datos y código de entrenamiento.",
+      "paraVos": "El más grande pide unos 80 GB de memoria de placa de video, así que en una PC común mirá la versión de 4B.",
+      "fuente": "Digest AI",
+      "url": "https://digestai.news/story/ai2-releases-molmoweb-2-with-open-training-recipe-for-web-agents"
+    },
+    {
+      "fecha": "2026-12-01",
+      "cat": "modelos",
+      "titulo": "Amazon saca Ergo, su primer modelo propio de pesos abiertos",
+      "resumen": "Tiene 1,1 billones de parámetros, aunque activa unos 55 mil millones a la vez, y apunta a programación y tareas largas. Se puede descargar para usarlo en servidores propios o usarlo en la nube de Amazon.",
+      "paraVos": "Que sea abierto no quiere decir que entre en tu PC: por tamaño es para servidores de empresas.",
+      "fuente": "Kill The AI",
+      "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/"
+    },
+    {
+      "fecha": "2026-12-01",
+      "cat": "modelos",
+      "titulo": "Gemini: suben precios en la API y se redirigen los modelos 2.5",
+      "resumen": "Desde el 1 de diciembre, Gemini 4 Carbon y Argon pasan de USD 2 a 4 por millón de tokens de entrada (pedacitos de texto) y de 10 a 20 de salida. Además, los pedidos a Gemini 2.5 Pro y 2.5 Flash ahora van a modelos más nuevos.",
+      "paraVos": "Si tenés un proyecto con la API de Gemini, revisá qué modelo usa, cuánto te cuesta y si sigue funcionando igual.",
+      "fuente": "Hello Growth",
+      "url": "https://hellogrowth.ai/en/blog/ai-news-december-2026"
+    },
     {
       "fecha": "2026-11-30",
       "cat": "local",
@@ -419,6 +491,16 @@
       "entrada": null
     },
     {
+      "nombre": "Amazon Ergo",
+      "empresa": "Amazon",
+      "fecha": "2026-12-01",
+      "tipo": "abierto",
+      "uso": "Programación y agentes; 1,1 billones de parámetros, para servidores",
+      "precio": "Gratis (descarga)",
+      "contexto": "—",
+      "entrada": null
+    },
+    {
       "nombre": "Muse Glimmer",
       "empresa": "Meta",
       "fecha": "2026-08-10",
@@ -433,6 +515,22 @@
     {
       "fecha": "2026-12-11",
       "texto": "OpenAI apaga gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 y o3-pro en su API."
+    },
+    {
+      "fecha": "2026-12-11",
+      "texto": "ChatGPT retira los GPTs personalizados y los modos de voz Advanced y Standard."
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "GPT-5.6 Sol y Terra salen de ChatGPT y Codex."
+    },
+    {
+      "fecha": "2027-01-01",
+      "texto": "Gemini 3.8 Flash y 3.6 Flash duplican su precio en la API."
+    },
+    {
+      "fecha": "2027-01-14",
+      "texto": "OpenAI saca GPT-4o y GPT-4.1 de su API."
     },
     {
       "fecha": "2027-01-22",
@@ -490,7 +588,7 @@
       "app": "Gemini",
       "empresa": "Google",
       "fuerte": "Viene integrada en Android, Gmail y el buscador. Es la que más creció en usuarios.",
-      "modelos": "Gemini 4 Carbon · Neon · Hydrogen"
+      "modelos": "Gemini 4 Carbon · Neon · Hydrogen · Live"
     },
     {
       "app": "Claude",
