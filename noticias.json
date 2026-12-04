@@ -1,15 +1,60 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "destacado": {
-    "titulo": "Noviembre de los gigantes: Claude, Gemini y GPT sacan modelo nuevo en diez días",
-    "bajada": "Anthropic lanzó Claude Fable 5.2 el 9, Google la familia Gemini 4 entre el 10 y el 18, y OpenAI GPT-6.2 Astra y Sol el 17. Todos apuntan a lo mismo: un modelo tope para lo difícil, uno eficiente para el día a día y ventanas de contexto de un millón de tokens.",
-    "paraVos": "No hace falta cambiar de app cada semana. Elegí el modelo según la tarea: el grande para un trabajo práctico difícil y el eficiente para estudiar o redactar.",
-    "cat": "modelos",
-    "fecha": "2026-11-18",
-    "fuente": "tecadmin.net",
-    "url": "https://tecadmin.net/november-2026-ai-model-releases/"
+    "titulo": "Gemini Tasks: un agente de IA gratis, ya disponible en Argentina",
+    "bajada": "Google abrió en 190 países, incluida la Argentina, una función de Gemini que hace tareas por su cuenta: ordena el correo, arma documentos o vigila precios de vuelos. Es gratis, aunque no le aparece a todo el mundo, y pide ser mayor de 18 y usar una cuenta personal.",
+    "paraVos": "Probalo con una tarea sencilla y revisá qué permisos le das antes de dejar que toque tu correo o tu calendario.",
+    "cat": "apps",
+    "fecha": "2026-12-02",
+    "fuente": "La Nación",
+    "url": "https://www.lanacion.com.ar/tecnologia/gemini-tasks-el-agente-de-ia-de-google-ya-esta-disponible-en-argentina-nid03122026/"
   },
   "items": [
+    {
+      "fecha": "2026-12-04",
+      "cat": "local",
+      "titulo": "Qwen4-35B-A3B: un modelo abierto de Alibaba para tu PC",
+      "resumen": "Alibaba publicó para descargar un modelo que lee texto, imágenes y video, con licencia Apache 2.0, que permite uso comercial. Las versiones comprimidas (cuantizadas) en 4 bits piden unos 24 GB sumando RAM y memoria de la placa de video.",
+      "paraVos": "Si tenés 24 GB entre RAM y placa y unos 30 GB libres en disco, podés probarlo en tu compu con herramientas como Ollama.",
+      "fuente": "pasqualepillitteri.it",
+      "url": "https://pasqualepillitteri.it/en/news/39001/qwen4-35b-a3b-run-locally-24gb"
+    },
+    {
+      "fecha": "2026-12-03",
+      "cat": "modelos",
+      "titulo": "MiniMax lanza M4, con contexto de un millón de tokens",
+      "resumen": "La empresa china MiniMax presentó M4, que entiende texto, imágenes y video. Por ahora se usa por API (la conexión para programadores) o con planes pagos; prometió publicar los pesos para descargarlo, pero todavía no lo hizo.",
+      "paraVos": "No lo cuentes todavía como modelo abierto: hasta que no salgan los pesos, no lo podés bajar.",
+      "fuente": "DEV Community",
+      "url": "https://dev.to/rohan_techofficial_81a0f/minimax-m4-1m-token-ai-model-launches-59i7"
+    },
+    {
+      "fecha": "2026-12-03",
+      "cat": "industria",
+      "titulo": "México prepara foros para regular la IA",
+      "resumen": "La presidenta Claudia Sheinbaum dijo que regular la inteligencia artificial es indispensable. Anunció que el año que viene empieza un debate en foros con especialistas y legisladores.",
+      "paraVos": "Todavía no hay reglas nuevas, pero muestra que la regulación de la IA está entrando en la agenda de la región.",
+      "fuente": "Prensa Latina",
+      "url": "https://www.prensa-latina.cu/2026/12/03/mexico-celebrara-foros-para-avanzar-hacia-regulacion-de-ia/"
+    },
+    {
+      "fecha": "2026-12-02",
+      "cat": "apps",
+      "titulo": "Gemini Tasks, el agente de Google, llega gratis a Argentina",
+      "resumen": "Google habilitó en 190 países una función de Gemini que hace tareas por su cuenta, como ordenar el correo o vigilar precios de vuelos. Pide ser mayor de 18, usar una cuenta personal y tener activado el historial; los planes pagos dan más uso.",
+      "paraVos": "Podés probarlo sin pagar, pero revisá a qué apps y datos le das acceso antes de dejarlo trabajar solo.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/tecnologia/gemini-tasks-el-agente-de-ia-de-google-ya-esta-disponible-en-argentina-nid03122026/"
+    },
+    {
+      "fecha": "2026-12-02",
+      "cat": "industria",
+      "titulo": "América Latina aprueba una agenda común sobre IA",
+      "resumen": "Países de América Latina y el Caribe aprobaron en San Pablo la agenda eLAC2028, con 36 objetivos sobre tecnología e inteligencia artificial. Firmaron todos menos Costa Rica, que objetó un párrafo sobre gobernanza digital.",
+      "paraVos": "No cambia nada en tu día a día, pero marca hacia dónde quiere ir la región con la IA.",
+      "fuente": "ImpactoTIC",
+      "url": "https://impactotic.co/tecnologia/agenda-elac2028-cepal-inteligencia-artificial-america-latina"
+    },
     {
       "fecha": "2026-12-02",
       "cat": "modelos",
@@ -63,6 +108,15 @@
       "paraVos": "El más grande pide unos 80 GB de memoria de placa de video, así que en una PC común mirá la versión de 4B.",
       "fuente": "Digest AI",
       "url": "https://digestai.news/story/ai2-releases-molmoweb-2-with-open-training-recipe-for-web-agents"
+    },
+    {
+      "fecha": "2026-12-01",
+      "cat": "apps",
+      "titulo": "Claude llega al Apple Watch",
+      "resumen": "Anthropic sacó la app de Claude para el reloj de Apple, para hablarle por voz. Está en todos los planes, incluido el gratis, y necesita watchOS 26 o posterior y un iPhone para configurarla.",
+      "paraVos": "Si tenés Apple Watch, podés hacerle preguntas rápidas sin sacar el teléfono.",
+      "fuente": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/"
     },
     {
       "fecha": "2026-12-01",
@@ -491,6 +545,16 @@
       "entrada": null
     },
     {
+      "nombre": "Qwen4-35B-A3B",
+      "empresa": "Alibaba",
+      "fecha": "2026-12-04",
+      "tipo": "abierto",
+      "uso": "Texto, imágenes y video; unos 24 GB de memoria en 4 bits",
+      "precio": "Gratis (descarga)",
+      "contexto": "1M",
+      "entrada": null
+    },
+    {
       "nombre": "Amazon Ergo",
       "empresa": "Amazon",
       "fecha": "2026-12-01",
@@ -618,7 +682,7 @@
       "app": "Qwen",
       "empresa": "Alibaba",
       "fuerte": "Tiene muchos de los modelos abiertos más usados para correr en tu PC.",
-      "modelos": "Qwen4-Max · Qwen3.8 (abierto)"
+      "modelos": "Qwen4-Max · Qwen4-35B-A3B (abierto)"
     },
     {
       "app": "Mistral Vibe",
