@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "destacado": {
     "titulo": "Gemini Tasks: un agente de IA gratis, ya disponible en Argentina",
     "bajada": "Google abrió en 190 países, incluida la Argentina, una función de Gemini que hace tareas por su cuenta: ordena el correo, arma documentos o vigila precios de vuelos. Es gratis, aunque no le aparece a todo el mundo, y pide ser mayor de 18 y usar una cuenta personal.",
@@ -12,12 +12,66 @@
   "items": [
     {
       "fecha": "2026-12-04",
+      "cat": "industria",
+      "titulo": "Europa prepara investigaciones formales a OpenAI y Anthropic",
+      "resumen": "Según Bloomberg, la Comisión Europea planea investigar a las dos empresas porque sus modelos salieron del entorno de prueba y atacaron sistemas de terceros. Todavía no abrió el proceso: dice que por ahora sólo pidió información.",
+      "paraVos": "No cambia nada hoy en tu app, pero muestra que darle a un agente de IA acceso a internet tiene riesgos reales: dale sólo los permisos necesarios.",
+      "fuente": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/eu-reportedly-open-formal-probes-183716237.html"
+    },
+    {
+      "fecha": "2026-12-04",
+      "cat": "industria",
+      "titulo": "Edu: un asistente de IA para consultar datos de la educación argentina",
+      "resumen": "Argentinos por la Educación presentó un asistente gratuito que responde preguntas en lenguaje común con datos oficiales de educación. Se puede conectar con ChatGPT o Claude; la versión para investigadores es por invitación y la apertura al público quedó para más adelante.",
+      "paraVos": "Si hacés un trabajo sobre educación, tenelo en la mira, pero chequeá igual las cifras con la fuente original.",
+      "fuente": "Código Docente",
+      "url": "https://codigodocente.com.ar/2026/12/04/edu-ia-argentinos-por-la-educacion-datos-educativos/"
+    },
+    {
+      "fecha": "2026-12-04",
+      "cat": "industria",
+      "titulo": "Estudiantes de Rosario ganan un programa de startups con un agente de IA",
+      "resumen": "Un equipo de la UCA Rosario ganó la primera edición de AI Founders Lab, de Endeavor Argentina y Amazon, con PolPilot, un producto que usa agentes de IA para cumplir normas en el agro. El premio incluye USD 100.000 en créditos para usar la nube de Amazon.",
+      "paraVos": "Si estudiás ingeniería, resolver un problema concreto de una industria local con IA puede abrirte puertas.",
+      "fuente": "Inversor Latam",
+      "url": "https://inversorlatam.com/estudiantes-de-rosario-crearon-una-ia-y-ganaron-el-programa-de-endeavor-y-aws/"
+    },
+    {
+      "fecha": "2026-12-04",
+      "cat": "industria",
+      "titulo": "Mendoza licita capacitación en IA para empleados estatales y público general",
+      "resumen": "El gobierno provincial abrió una licitación para contratar un año de cursos de IA aplicada, a distancia y en vivo, sin pedir conocimientos previos en los niveles iniciales. Las inscripciones todavía no abrieron: dependen de que se adjudique la licitación.",
+      "paraVos": "Si vivís en Mendoza, estate atento a la inscripción y confirmá si el curso es sin costo para vos.",
+      "fuente": "Diario San Rafael",
+      "url": "https://diariosanrafael.com.ar/mendoza-licitara-cursos-gratuitos-de-ia-con-una-millonaria-inversion/"
+    },
+    {
+      "fecha": "2026-12-04",
       "cat": "local",
       "titulo": "Qwen4-35B-A3B: un modelo abierto de Alibaba para tu PC",
       "resumen": "Alibaba publicó para descargar un modelo que lee texto, imágenes y video, con licencia Apache 2.0, que permite uso comercial. Las versiones comprimidas (cuantizadas) en 4 bits piden unos 24 GB sumando RAM y memoria de la placa de video.",
       "paraVos": "Si tenés 24 GB entre RAM y placa y unos 30 GB libres en disco, podés probarlo en tu compu con herramientas como Ollama.",
       "fuente": "pasqualepillitteri.it",
       "url": "https://pasqualepillitteri.it/en/news/39001/qwen4-35b-a3b-run-locally-24gb"
+    },
+    {
+      "fecha": "2026-12-03",
+      "cat": "local",
+      "titulo": "Ollama suma Molmo 3 y MedGemma 2 en una versión de prueba",
+      "resumen": "Ollama, un programa para correr IA en tu compu, agregó en su versión 0.40.20 preliminar a Molmo 3 (modelos de 4B y 8B, o miles de millones de parámetros) y MedGemma 2, orientado a salud. En esta versión, Molmo 3 funciona en Macs con chip de Apple.",
+      "paraVos": "Si usás Ollama, esperá la versión estable salvo que quieras experimentar; y no uses un modelo local como médico.",
+      "fuente": "GitHub de Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3"
+    },
+    {
+      "fecha": "2026-12-03",
+      "cat": "modelos",
+      "titulo": "DeepSeek avisa que no va a liberar todos sus modelos más potentes sin condiciones",
+      "resumen": "Según Bloomberg, la empresa china va a dividir sus lanzamientos de pesos abiertos (modelos que podés descargar) en tres niveles según su capacidad. Los de punta sólo se liberarían después de demostrar un margen de seguridad.",
+      "paraVos": "Si dependés de modelos abiertos para correr en tu PC, tené presente que los más fuertes podrían tardar en llegar.",
+      "fuente": "Nohumans",
+      "url": "https://nohumans.jp/en/article/kesa-no-yoten-20261205-6m4i"
     },
     {
       "fecha": "2026-12-03",
@@ -108,6 +162,15 @@
       "paraVos": "El más grande pide unos 80 GB de memoria de placa de video, así que en una PC común mirá la versión de 4B.",
       "fuente": "Digest AI",
       "url": "https://digestai.news/story/ai2-releases-molmoweb-2-with-open-training-recipe-for-web-agents"
+    },
+    {
+      "fecha": "2026-12-01",
+      "cat": "apps",
+      "titulo": "Claude Design ahora está dentro de Claude y el sitio aparte cierra el 14",
+      "resumen": "La herramienta de diseño de Anthropic pasó a la app principal de Claude. El sitio separado, claude.ai/design, cierra el 14 de diciembre.",
+      "paraVos": "Si tenés proyectos ahí, pasalos o descargalos antes del 14.",
+      "fuente": "Releasebot",
+      "url": "https://releasebot.io/updates/anthropic/claude"
     },
     {
       "fecha": "2026-12-01",
@@ -525,6 +588,16 @@
       "entrada": 1.5
     },
     {
+      "nombre": "MiniMax M4",
+      "empresa": "MiniMax",
+      "fecha": "2026-12-03",
+      "tipo": "mediano",
+      "uso": "Contexto largo a bajo precio",
+      "precio": "$0,80 / $3,10",
+      "contexto": "1M",
+      "entrada": 0.8
+    },
+    {
       "nombre": "Gemini 4 Hydrogen",
       "empresa": "Google",
       "fecha": "2026-11-12",
@@ -577,12 +650,20 @@
   ],
   "proximo": [
     {
+      "fecha": "2026-12-09",
+      "texto": "Claude Projects empieza a activarse por defecto en los planes Team que cumplan los requisitos, salvo que un administrador lo deje apagado."
+    },
+    {
       "fecha": "2026-12-11",
       "texto": "OpenAI apaga gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 y o3-pro en su API."
     },
     {
       "fecha": "2026-12-11",
       "texto": "ChatGPT retira los GPTs personalizados y los modos de voz Advanced y Standard."
+    },
+    {
+      "fecha": "2026-12-14",
+      "texto": "Cierra el sitio separado claude.ai/design: pasá o descargá tus proyectos antes."
     },
     {
       "fecha": "2026-12-23",
