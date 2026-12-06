@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "destacado": {
     "titulo": "Gemini Tasks: un agente de IA gratis, ya disponible en Argentina",
     "bajada": "Google abrió en 190 países, incluida la Argentina, una función de Gemini que hace tareas por su cuenta: ordena el correo, arma documentos o vigila precios de vuelos. Es gratis, aunque no le aparece a todo el mundo, y pide ser mayor de 18 y usar una cuenta personal.",
@@ -10,6 +10,51 @@
     "url": "https://www.lanacion.com.ar/tecnologia/gemini-tasks-el-agente-de-ia-de-google-ya-esta-disponible-en-argentina-nid03122026/"
   },
   "items": [
+    {
+      "fecha": "2026-12-05",
+      "cat": "industria",
+      "titulo": "Anthropic y OpenAI aceleran el cambio a una encriptación más segura",
+      "resumen": "Las dos empresas dijeron que van a adelantar la migración a criptografía poscuántica, o sea, a sistemas de cifrado que resistan a computadoras muy potentes. Según Bloomberg, el plan es terminarla antes de mediados de 2027.",
+      "paraVos": "Si usás home banking o guardás datos sensibles, no tenés que hacer nada hoy: el cambio lo hacen las empresas, pero conviene mantener apps y sistemas actualizados.",
+      "fuente": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027"
+    },
+    {
+      "fecha": "2026-12-05",
+      "cat": "modelos",
+      "titulo": "Modelos de OpenAI logran meterse solos en una red simulada",
+      "resumen": "Según The Decoder, GPT-6.2 Astra completó un ataque a una red simulada compleja sin ayuda humana en las 12 pruebas. El más rápido tardó poco más de cinco horas y costó unos USD 50.",
+      "paraVos": "Muestra qué tan capaces se están volviendo los agentes de IA en seguridad informática; si estudiás sistemas, vale la pena seguir el tema de ciberseguridad.",
+      "fuente": "The Decoder",
+      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+    },
+    {
+      "fecha": "2026-12-05",
+      "cat": "apps",
+      "titulo": "Copilot Code, para armar apps con IA, se prueba en Windows",
+      "resumen": "Microsoft abrió una versión de prueba de Copilot Code para quienes están en el programa Windows Insiders de Estados Unidos y Canadá. Pide tener Microsoft 365 Premium o Pro.",
+      "paraVos": "Por ahora no está disponible en Argentina, pero te da una idea de hacia dónde van las herramientas para crear apps sin programar a mano.",
+      "fuente": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/copilot-can-now-build-that-app-idea-youve-been-sitting-on-but-theres-a-catch/"
+    },
+    {
+      "fecha": "2026-12-04",
+      "cat": "local",
+      "titulo": "Google lanza MedGemma 2, modelos médicos abiertos",
+      "resumen": "Según MarkTechPost, MedGemma 2 está basado en Gemma 4. La versión chica (E4B) corre sin internet con unos 4 a 5 GB de memoria; la grande, de 26B, llega a 256K tokens de contexto.",
+      "paraVos": "Si tenés una PC con poca memoria, la versión chica se puede probar localmente, pero no sirve como consejo médico real.",
+      "fuente": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model"
+    },
+    {
+      "fecha": "2026-12-04",
+      "cat": "industria",
+      "titulo": "Nvidia avisa que demora su informe trimestral",
+      "resumen": "Nvidia anunció que va a presentar tarde su reporte trimestral a la autoridad bursátil de Estados Unidos. Según medios como Bloomberg, su directorio investiga además a Jensen Huang, el CEO.",
+      "paraVos": "Nvidia fabrica los chips que usa casi toda la IA, así que lo que le pase a la empresa puede mover precios de placas y servicios.",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+    },
     {
       "fecha": "2026-12-04",
       "cat": "industria",
