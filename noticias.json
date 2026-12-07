@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-07",
   "destacado": {
     "titulo": "Gemini Tasks: un agente de IA gratis, ya disponible en Argentina",
     "bajada": "Google abrió en 190 países, incluida la Argentina, una función de Gemini que hace tareas por su cuenta: ordena el correo, arma documentos o vigila precios de vuelos. Es gratis, aunque no le aparece a todo el mundo, y pide ser mayor de 18 y usar una cuenta personal.",
@@ -10,6 +10,51 @@
     "url": "https://www.lanacion.com.ar/tecnologia/gemini-tasks-el-agente-de-ia-de-google-ya-esta-disponible-en-argentina-nid03122026/"
   },
   "items": [
+    {
+      "fecha": "2026-12-07",
+      "cat": "industria",
+      "titulo": "El ARC Prize 2026 ya tiene ganadores",
+      "resumen": "Cuatro equipos pasaron el 85% en una prueba privada de razonamiento (ARC-AGI-2) con límites de cómputo, y se entregó el primer gran premio. Un premio de USD 700.000 de la prueba más difícil, ARC-AGI-3, quedó sin ganador.",
+      "paraVos": "Sirve para ver que las IA ya resuelven bien acertijos de lógica nuevos, pero todavía falla la prueba más exigente.",
+      "fuente": "ARC Prize",
+      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+    },
+    {
+      "fecha": "2026-12-07",
+      "cat": "local",
+      "titulo": "Amazon libera Chronos-3, modelos para predecir series de datos",
+      "resumen": "Es una familia de modelos descargables que predicen números a futuro, como ventas o consumo. Amazon dice que el error baja cerca de un 30% si se les suma contexto escrito, según su propia prueba.",
+      "paraVos": "Si estudiás o trabajás con datos, podés probar predicciones en tu compu, sin mandar nada a la nube.",
+      "fuente": "New Runtime",
+      "url": "https://newruntime.com/analysis/chronos-3-forecasts-run-locally-but-its-documented-text-steering-path-goes/"
+    },
+    {
+      "fecha": "2026-12-07",
+      "cat": "local",
+      "titulo": "Europa libera Prelude 9B, un modelo abierto de punta a punta",
+      "resumen": "El proyecto OpenEuroLLM publicó un modelo base de 9.000 millones de parámetros, con datos en 35 idiomas. Entregan también los datos de entrenamiento, el código y los registros, con licencia Apache 2.0.",
+      "paraVos": "Es un modelo base, no un chat listo para usar: sirve más para aprender cómo se entrena una IA que para charlar.",
+      "fuente": "Techzine",
+      "url": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/"
+    },
+    {
+      "fecha": "2026-12-07",
+      "cat": "industria",
+      "titulo": "OpenAI dice que resolvió un problema de matemática de cuatro dimensiones",
+      "resumen": "La empresa afirma que su IA refutó una conjetura sobre esferas en cuatro dimensiones y publicó seis manuscritos. Uno parece verificado con una herramienta de pruebas formales, pero falta que lo revisen expertos independientes.",
+      "paraVos": "Tomalo con pinzas hasta que lo confirmen matemáticos de afuera; igual muestra hacia dónde va la IA en ciencia.",
+      "fuente": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0"
+    },
+    {
+      "fecha": "2026-12-05",
+      "cat": "industria",
+      "titulo": "YouTube deja de pagar a la música hecha 100% con IA",
+      "resumen": "Las canciones totalmente generadas por IA quedan afuera de los pagos de las suscripciones. Los artistas también tendrán una herramienta para avisar cuando alguien imita su voz.",
+      "paraVos": "Si subís música hecha con IA, no esperes cobrar por las suscripciones; si sos artista, vas a poder pedir que bajen las copias de tu voz.",
+      "fuente": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
     {
       "fecha": "2026-12-05",
       "cat": "industria",
@@ -135,6 +180,15 @@
       "paraVos": "Todavía no hay reglas nuevas, pero muestra que la regulación de la IA está entrando en la agenda de la región.",
       "fuente": "Prensa Latina",
       "url": "https://www.prensa-latina.cu/2026/12/03/mexico-celebrara-foros-para-avanzar-hacia-regulacion-de-ia/"
+    },
+    {
+      "fecha": "2026-12-02",
+      "cat": "industria",
+      "titulo": "N5, una fintech argentina, lanza Memo: IA para registrar reuniones de ventas",
+      "resumen": "Según la empresa, la herramienta graba y transcribe reuniones comerciales, arma los próximos pasos y actualiza el CRM, el sistema donde se guardan los clientes. Es un comunicado de la propia empresa, publicado como publicidad.",
+      "paraVos": "Muestra cómo la IA llega a tareas administrativas de empresas argentinas; los datos de mejora son de la compañía.",
+      "fuente": "Infobae (comunicado)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/02/n5-lanza-memo-una-nueva-inteligencia-artificial-y-recibe-el-premio-a-la-innovacion-con-impacto-2026/"
     },
     {
       "fecha": "2026-12-02",
