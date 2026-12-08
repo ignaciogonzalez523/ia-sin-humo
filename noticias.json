@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "destacado": {
     "titulo": "Gemini Tasks: un agente de IA gratis, ya disponible en Argentina",
     "bajada": "Google abrió en 190 países, incluida la Argentina, una función de Gemini que hace tareas por su cuenta: ordena el correo, arma documentos o vigila precios de vuelos. Es gratis, aunque no le aparece a todo el mundo, y pide ser mayor de 18 y usar una cuenta personal.",
@@ -10,6 +10,42 @@
     "url": "https://www.lanacion.com.ar/tecnologia/gemini-tasks-el-agente-de-ia-de-google-ya-esta-disponible-en-argentina-nid03122026/"
   },
   "items": [
+    {
+      "fecha": "2026-12-07",
+      "cat": "apps",
+      "titulo": "Claude, ChatGPT y otras apps de IA llegarían a la pantalla hogareña de Apple",
+      "resumen": "Una versión casi final de iOS 27.3 permite usar por voz apps como Claude y ChatGPT en HomeView, la pantalla de Apple para la casa. MacRumors espera la actualización para la semana que viene, como muy pronto.",
+      "paraVos": "Si tenés HomeView, vas a necesitar actualizarlo junto con el iPhone; no reemplaza a Siri.",
+      "fuente": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/07/homeview-ai-apps/"
+    },
+    {
+      "fecha": "2026-12-07",
+      "cat": "local",
+      "titulo": "Cohere libera dos modelos para pasar audio a texto",
+      "resumen": "Transcribe 2 y Transcribe Nano entienden 14 idiomas. Son abiertos, con licencia Apache 2.0, que permite usarlos y modificarlos con pocas condiciones.",
+      "paraVos": "Pueden servirte para transcribir clases o entrevistas; antes fijate si incluyen castellano y qué equipo piden.",
+      "fuente": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    },
+    {
+      "fecha": "2026-12-07",
+      "cat": "local",
+      "titulo": "Sale InvokeAI 7.0, para crear imágenes en tu propia PC",
+      "resumen": "La nueva versión de este programa cambia su base de datos: después de actualizar, la versión 6 ya no la puede leer. Pide Python 3.12.",
+      "paraVos": "Si ya lo usás, hacé una copia de seguridad antes de actualizar.",
+      "fuente": "InvokeAI",
+      "url": "https://invoke.ai/releases/version/invokeai-7-0-0/"
+    },
+    {
+      "fecha": "2026-12-07",
+      "cat": "industria",
+      "titulo": "Grandes empresas de IA tienen que sumar auditores de seguridad antes de fin de año",
+      "resumen": "Google, Meta, Nvidia, OpenAI, Anthropic y SpaceX firmaron en septiembre un acuerdo voluntario con la Casa Blanca. Antes de que termine diciembre deben tener un equipo interno de seguridad y auditores externos.",
+      "paraVos": "Es un compromiso voluntario y no una ley, así que conviene mirar si lo cumplen.",
+      "fuente": "Cam MacMurchy",
+      "url": "https://cammacmurchy.com/ai-briefing/ai-briefing-2026-12-07/"
+    },
     {
       "fecha": "2026-12-07",
       "cat": "industria",
@@ -45,6 +81,15 @@
       "paraVos": "Tomalo con pinzas hasta que lo confirmen matemáticos de afuera; igual muestra hacia dónde va la IA en ciencia.",
       "fuente": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-03994-0"
+    },
+    {
+      "fecha": "2026-12-05",
+      "cat": "industria",
+      "titulo": "El FBI avisa de ataques informáticos automatizados con IA",
+      "resumen": "Según el FBI, desde al menos octubre hay ataques contra organismos de gobierno, policía e infraestructura clave. La IA se usa desde la búsqueda del blanco hasta el robo de datos.",
+      "paraVos": "Mantené tus programas actualizados y activá la verificación en dos pasos.",
+      "fuente": "The AI Rankings",
+      "url": "https://theairankings.com/daily/2026-12-07/"
     },
     {
       "fecha": "2026-12-05",
@@ -261,6 +306,15 @@
       "paraVos": "El más grande pide unos 80 GB de memoria de placa de video, así que en una PC común mirá la versión de 4B.",
       "fuente": "Digest AI",
       "url": "https://digestai.news/story/ai2-releases-molmoweb-2-with-open-training-recipe-for-web-agents"
+    },
+    {
+      "fecha": "2026-12-01",
+      "cat": "industria",
+      "titulo": "Proponen que enseñar sobre IA y medios sea obligatorio en las escuelas argentinas",
+      "resumen": "El diputado Guillermo Agüero (UCR) presentó un proyecto para que todas las escuelas enseñen a entender, revisar y verificar información, incluida la que involucra IA. También prevé capacitación gratuita para docentes.",
+      "paraVos": "Por ahora es sólo un proyecto: no cambia nada en las aulas hasta que el Congreso lo apruebe.",
+      "fuente": "Parlamentario",
+      "url": "https://www.parlamentario.com/2026/12/01/proponen-que-la-alfabetizacion-mediatica-y-en-inteligencia-artificial-sea-obligatoria-en-todas-las-escuelas/"
     },
     {
       "fecha": "2026-12-01",
@@ -767,6 +821,10 @@
     {
       "fecha": "2026-12-23",
       "texto": "GPT-5.6 Sol y Terra salen de ChatGPT y Codex."
+    },
+    {
+      "fecha": "2026-12-31",
+      "texto": "Vence el plazo para que las empresas de IA del acuerdo voluntario con la Casa Blanca tengan equipo de seguridad y auditores externos."
     },
     {
       "fecha": "2027-01-01",
