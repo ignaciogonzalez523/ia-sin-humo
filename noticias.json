@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-10",
   "destacado": {
     "titulo": "Gemini Tasks: un agente de IA gratis, ya disponible en Argentina",
     "bajada": "Google abrió en 190 países, incluida la Argentina, una función de Gemini que hace tareas por su cuenta: ordena el correo, arma documentos o vigila precios de vuelos. Es gratis, aunque no le aparece a todo el mundo, y pide ser mayor de 18 y usar una cuenta personal.",
@@ -10,6 +10,69 @@
     "url": "https://www.lanacion.com.ar/tecnologia/gemini-tasks-el-agente-de-ia-de-google-ya-esta-disponible-en-argentina-nid03122026/"
   },
   "items": [
+    {
+      "fecha": "2026-12-09",
+      "cat": "apps",
+      "titulo": "Google abre su agente Gemini para empresas, y también acepta a Claude",
+      "resumen": "Google empezó a ofrecer en todo el mundo un agente (una IA que hace tareas por su cuenta) para empresas que usan sus herramientas de oficina. Si el administrador lo habilita, puede usar modelos de Claude, y los de OpenAI llegan a prueba más adelante.",
+      "paraVos": "Si en tu trabajo usan Gmail y Docs de empresa, puede aparecerte en las próximas semanas; las cuentas personales quedan afuera de este anuncio.",
+      "fuente": "The Decoder",
+      "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/"
+    },
+    {
+      "fecha": "2026-12-09",
+      "cat": "industria",
+      "titulo": "Argentina: la detección de videos y audios falsos con IA creció 135%",
+      "resumen": "Un informe de Sumsub, una empresa de verificación de identidad, midió ese salto de los deepfakes (imágenes o voces falsas hechas con IA) en 2026. También ubica al país segundo en la región en tasa de fraude de identidad, según los registros propios de la empresa.",
+      "paraVos": "Si te piden plata o datos por audio o video, confirmá por otro canal antes de hacer nada.",
+      "fuente": "Diario de Cuyo",
+      "url": "https://www.diariodecuyo.com.ar/tecnologia/argentina-registra-la-segunda-tasa-fraude-identidad-mas-alta-latinoamerica-y-los-deepfakes-crecieron-un-135-n6590753"
+    },
+    {
+      "fecha": "2026-12-09",
+      "cat": "industria",
+      "titulo": "Reino Unido investiga a Meta por frenar asistentes de IA rivales en WhatsApp",
+      "resumen": "El organismo británico de competencia quiere saber si Meta abusó de su posición para bloquear a otros asistentes y favorecer al suyo, Muse. Por ahora es una investigación: no hay una falta comprobada.",
+      "paraVos": "Lo que se resuelva puede influir en qué asistentes de IA podés usar dentro de WhatsApp, al menos en Reino Unido.",
+      "fuente": "Info Arenales (Ámbito)",
+      "url": "https://infoarenales.com/2026/12/09/el-reino-unido-abre-una-investigacion-contra-meta-por-restringir-asistentes-de-ia-en-whatsapp/"
+    },
+    {
+      "fecha": "2026-12-08",
+      "cat": "modelos",
+      "titulo": "Google lanza Nano Banana 3 para crear y editar imágenes por capas",
+      "resumen": "El nuevo modelo de imágenes trabaja con capas, fondos transparentes y cambios sobre un objeto puntual. Google lo está sumando al buscador, a Gemini y a otras de sus herramientas.",
+      "paraVos": "Probalo para armar un flyer o una presentación y corregir una sola parte sin rehacer toda la imagen.",
+      "fuente": "Kill The AI",
+      "url": "https://killtheai.com/news/top-10-ai-news-today-december-9-2026/"
+    },
+    {
+      "fecha": "2026-12-08",
+      "cat": "apps",
+      "titulo": "Canva presenta Cora, un asistente que arma el diseño completo",
+      "resumen": "Le pedís una presentación o piezas para redes y Cora las arma dentro del editor, para que después las retoques. El despliegue incluye a usuarios gratuitos y Pro de todo el mundo.",
+      "paraVos": "Si usás Canva para trabajos de la facu, fijate si ya te aparece y revisá bien lo que arme.",
+      "fuente": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+    },
+    {
+      "fecha": "2026-12-08",
+      "cat": "industria",
+      "titulo": "Chile presenta una nueva propuesta para regular la IA",
+      "resumen": "El gobierno mandó al Senado cambios al proyecto de ley de IA: propone espacios de prueba controlados y un plan nacional, sin un régimen general de multas. Todavía no es ley.",
+      "paraVos": "Sirve para comparar qué camino están tomando los países de la región mientras se discute cómo controlar la IA.",
+      "fuente": "TVR",
+      "url": "https://www.tvr.cl/categoria/nacional/chile-avanza-propuesta-regular-inteligencia-artificial"
+    },
+    {
+      "fecha": "2026-12-08",
+      "cat": "industria",
+      "titulo": "El presidente de Microsoft pide leyes más duras para la IA",
+      "resumen": "Brad Smith reclamó una ley federal en Estados Unidos, con límites a las capacidades más peligrosas y evaluaciones del Estado a los modelos avanzados.",
+      "paraVos": "No cambia nada en tus apps hoy, pero muestra que hasta las grandes empresas del sector están pidiendo reglas.",
+      "fuente": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns"
+    },
     {
       "fecha": "2026-12-07",
       "cat": "apps",
@@ -787,7 +850,7 @@
       "tipo": "abierto",
       "uso": "Programación y agentes; 1,1 billones de parámetros, para servidores",
       "precio": "Gratis (descarga)",
-      "contexto": "—",
+      "contexto": "1M",
       "entrada": null
     },
     {
@@ -803,10 +866,6 @@
   ],
   "proximo": [
     {
-      "fecha": "2026-12-09",
-      "texto": "Claude Projects empieza a activarse por defecto en los planes Team que cumplan los requisitos, salvo que un administrador lo deje apagado."
-    },
-    {
       "fecha": "2026-12-11",
       "texto": "OpenAI apaga gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 y o3-pro en su API."
     },
@@ -817,6 +876,10 @@
     {
       "fecha": "2026-12-14",
       "texto": "Cierra el sitio separado claude.ai/design: pasá o descargá tus proyectos antes."
+    },
+    {
+      "fecha": "2026-12-14",
+      "texto": "El agente Gemini para empresas empieza a probar modelos de OpenAI."
     },
     {
       "fecha": "2026-12-23",
@@ -902,7 +965,7 @@
       "app": "Meta AI",
       "empresa": "Meta",
       "fuerte": "Está adentro de WhatsApp, Instagram y Facebook. También publica modelos abiertos.",
-      "modelos": "Muse Spark 1.2 · Muse Glimmer (abierto)"
+      "modelos": "Muse Spark 1.2 · Muse Ember 1.1 · Muse Glimmer (abierto)"
     },
     {
       "app": "DeepSeek",
