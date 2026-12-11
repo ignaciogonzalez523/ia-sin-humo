@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "destacado": {
     "titulo": "Gemini Tasks: un agente de IA gratis, ya disponible en Argentina",
     "bajada": "Google abrió en 190 países, incluida la Argentina, una función de Gemini que hace tareas por su cuenta: ordena el correo, arma documentos o vigila precios de vuelos. Es gratis, aunque no le aparece a todo el mundo, y pide ser mayor de 18 y usar una cuenta personal.",
@@ -10,6 +10,69 @@
     "url": "https://www.lanacion.com.ar/tecnologia/gemini-tasks-el-agente-de-ia-de-google-ya-esta-disponible-en-argentina-nid03122026/"
   },
   "items": [
+    {
+      "fecha": "2026-12-11",
+      "cat": "apps",
+      "titulo": "ChatGPT jubila sus modos de voz viejos",
+      "resumen": "Desde el 11 de diciembre, las charlas habladas pasan a la nueva voz en vivo (Live) y se van los modos Standard y Advanced. El botón para que te lea en voz alta se queda, y tus charlas viejas siguen en el historial.",
+      "paraVos": "Si usás ChatGPT hablando, probá la voz nueva y fijate qué límite de uso tiene tu plan.",
+      "fuente": "TechRadar",
+      "url": "https://www.techradar.com/ai-platforms-assistants/openai-retires-chatgpt-standard-and-advanced-voice-tomorrow-here-is-everything-you-need-to-know"
+    },
+    {
+      "fecha": "2026-12-10",
+      "cat": "apps",
+      "titulo": "Claude Duet, el agente que trabaja solo, sale sin lista de espera",
+      "resumen": "Anthropic abrió en más de 150 países su asistente que puede vigilar tu correo y calendario y actuar sin que se lo pidas. Es para los planes pagos Pro, Max, Ultra y Team; todavía no llega a la Unión Europea, Reino Unido ni Suiza.",
+      "paraVos": "Gasta del mismo cupo de uso que Claude, y antes de conectarle tus cuentas conviene revisar qué permisos le das.",
+      "fuente": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+    },
+    {
+      "fecha": "2026-12-10",
+      "cat": "apps",
+      "titulo": "Gemini ya se conecta con más de 70 apps",
+      "resumen": "Google sumó nuevas conexiones, como any.do para tareas y Calm para relajación. Se activan en los ajustes de Gemini y las llamás escribiendo @ y el nombre de la app.",
+      "paraVos": "Conectá sólo las que vayas a usar, porque cada una le da a Gemini acceso a más datos tuyos.",
+      "fuente": "Jetstream",
+      "url": "https://jetstream.blog/en/google-gemini-connected-apps-expansion-december-2026/"
+    },
+    {
+      "fecha": "2026-12-10",
+      "cat": "modelos",
+      "titulo": "Google lanza modelos para pasar audio a texto",
+      "resumen": "Gemini Transcribe 1 transcribe grabaciones de hasta 8 horas en 93 idiomas, y la versión Live lo hace en tiempo real. Hay un nivel gratis para programadores y el uso pago ronda los 0,19 dólares por hora grabada.",
+      "paraVos": "Puede servirte para transcribir clases, pero según la fuente Google usa los datos del nivel gratis para mejorar sus productos.",
+      "fuente": "CellCog",
+      "url": "https://cellcog.ai/blog/gemini-transcribe-1/"
+    },
+    {
+      "fecha": "2026-12-10",
+      "cat": "industria",
+      "titulo": "Argentina: la IA podría cambiar tareas que ocupan el 44% del tiempo de trabajo",
+      "resumen": "Un informe de CIPPEC y Accenture calcula que la IA podría subir hasta 18% la producción por trabajador para 2036. También estima que unas 271.000 personas tendrían que pasar a otra ocupación.",
+      "paraVos": "Saber usar herramientas de IA en tu área ya aparece en los avisos de empleo, así que conviene practicarlo mientras estudiás.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/10/el-empleo-en-la-era-de-la-inteligencia-artificial-que-trabajadores-podrian-sobrar-y-cuales-faltaran-en-la-argentina-en-diez-anos/"
+    },
+    {
+      "fecha": "2026-12-10",
+      "cat": "industria",
+      "titulo": "Un proyecto de IA para las compras públicas porteñas fue elegido por el Banco Mundial",
+      "resumen": "La Ciudad de Buenos Aires presentó en Seúl un asistente de IA para su sistema de compras. Fue uno de los 10 proyectos elegidos entre 940 postulaciones de 108 países.",
+      "paraVos": "Si alguna vez le querés vender algo al Estado porteño, un asistente así podría ayudarte con el trámite.",
+      "fuente": "MDZ",
+      "url": "https://www.mdzol.com/politica/2026/12/10/caba-represento-a-la-argentina-en-un-encuentro-de-ia-del-banco-mundial-en-seul-2001338.html"
+    },
+    {
+      "fecha": "2026-12-09",
+      "cat": "industria",
+      "titulo": "EE.UU.: proponen pedir identificación para bajar algunos modelos abiertos",
+      "resumen": "Dos diputados presentaron un proyecto para que sitios como Hugging Face y GitHub verifiquen quién sube o baja ciertos modelos de IA, como los vinculados a China. Todavía es sólo un proyecto y tiene que pasar por el Congreso.",
+      "paraVos": "Por ahora no cambia nada, pero si corrés modelos en tu PC es un tema para seguir.",
+      "fuente": "Android Headlines",
+      "url": "https://www.androidheadlines.com/2026/12/open-source-ai-models-real-name-id-checks-bill.html"
+    },
     {
       "fecha": "2026-12-09",
       "cat": "apps",
@@ -36,6 +99,15 @@
       "paraVos": "Lo que se resuelva puede influir en qué asistentes de IA podés usar dentro de WhatsApp, al menos en Reino Unido.",
       "fuente": "Info Arenales (Ámbito)",
       "url": "https://infoarenales.com/2026/12/09/el-reino-unido-abre-una-investigacion-contra-meta-por-restringir-asistentes-de-ia-en-whatsapp/"
+    },
+    {
+      "fecha": "2026-12-08",
+      "cat": "industria",
+      "titulo": "California discute frenar lanzamientos de IA, y Anthropic lo ve con buenos ojos",
+      "resumen": "Nuevos proyectos de ley permitirían bloquear la salida de modelos y poner evaluadores independientes dentro de las empresas. El jefe de Anthropic dijo que en general le parecen bien, sin llegar a respaldarlos.",
+      "paraVos": "Si se aprueban reglas así, algunos modelos nuevos podrían tardar más en salir.",
+      "fuente": "The Star (AFP)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/anthropic-ceo-welcomes-california039s-plans-to-regulate-ai"
     },
     {
       "fecha": "2026-12-08",
@@ -657,69 +729,6 @@
       "paraVos": "Si lo estás probando por API, conviene hacerlo antes del 1 de diciembre.",
       "fuente": "tecadmin.net",
       "url": "https://tecadmin.net/november-2026-ai-model-releases/"
-    },
-    {
-      "fecha": "2026-11-09",
-      "cat": "modelos",
-      "titulo": "Anthropic lanza Claude Fable 5.2 y Mythos 5.2",
-      "resumen": "Son el mismo modelo. Mythos tiene menos salvaguardas en ciberseguridad y biología y sólo lo usan organizaciones verificadas. Cuestan US$8 / US$40 y tienen 1 millón de tokens de contexto.",
-      "paraVos": "Fable es la opción tope de Claude para programación y agentes. Para el uso normal, Opus o Sonnet 5.5 suelen alcanzar.",
-      "fuente": "Capital and Compute",
-      "url": "https://capitalandcompute.net/blog/new-ai-models-november-2026/"
-    },
-    {
-      "fecha": "2026-11-08",
-      "cat": "apps",
-      "titulo": "ChatGPT pasa a GPT-6 y Gemini 4 Argon queda para todos",
-      "resumen": "OpenAI está llevando la familia GPT-6 a ChatGPT por etapas desde el 29 de octubre. Gemini 4 Argon está disponible para todos desde el 13 de octubre.",
-      "paraVos": "Antes de pagar, revisá la página de planes de cada empresa: los precios y los nombres cambiaron varias veces desde septiembre.",
-      "fuente": "Tech Insider",
-      "url": "https://tech-insider.org/?p=55708"
-    },
-    {
-      "fecha": "2026-11-01",
-      "cat": "industria",
-      "titulo": "Argentina, primera del mundo en uso semanal de IA",
-      "resumen": "Según el informe 2026 del Reuters Institute de la Universidad de Oxford, el 68% de los argentinos usa IA generativa al menos una vez por semana, contra 51% en 2025. El mismo informe ubica al país entre los de menor alfabetización en IA.",
-      "paraVos": "Usarla mucho no es lo mismo que usarla bien: chequeá siempre lo que te responde, aunque suene convincente.",
-      "fuente": "Noticias de la Calle",
-      "url": "https://www.noticiasdelacalle.com.ar/noticias/2026/11/01/204651-argentina-lidera-el-uso-de-inteligencia-artificial-en-el-mundo-el-68por_ciento-la-utiliza-cada-semana"
-    },
-    {
-      "fecha": "2026-10-29",
-      "cat": "industria",
-      "titulo": "Argentina invierte en IA la mitad que el promedio regional",
-      "resumen": "El país invierte el 0,12% de su PIB en IA contra el 0,22% del promedio latinoamericano, y sólo el 11,2% de las empresas la usa formalmente. Está sexto entre 19 países en el índice ILIA.",
-      "paraVos": "Hay espacio para quien sepa aplicar IA a problemas concretos de industria y servicios.",
-      "fuente": "iProfesional",
-      "url": "https://www.iprofesional.com/tecnologia/467797-la-baja-inversion-y-la-escasa-adopcion-frenan-la-ia-en-argentina.amp"
-    },
-    {
-      "fecha": "2026-10-27",
-      "cat": "apps",
-      "titulo": "ChatGPT se conecta con el correo y el calendario de iCloud",
-      "resumen": "Agregó plugins para iCloud Mail y Calendar en todos los planes, en la web, la app de escritorio y iOS.",
-      "paraVos": "Las apps de IA se están conectando con tus herramientas. Revisá qué permisos les das.",
-      "fuente": "Notas de versión de ChatGPT",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-    },
-    {
-      "fecha": "2026-10-15",
-      "cat": "local",
-      "titulo": "Llegan cuatro modelos abiertos de primer nivel en dos semanas",
-      "resumen": "Entre el 5 y el 17 de octubre salieron cuatro modelos abiertos con razonamiento de primer nivel, como Muse Spark Open de Meta. Los más grandes necesitan varias computadoras de alta memoria para correr.",
-      "paraVos": "Lo abierto mejora rápido, pero los modelos grandes no entran en una notebook. Para tu PC conviene un modelo de 8B a 30B cuantizado.",
-      "fuente": "Tech Insider",
-      "url": "https://tech-insider.org/?p=42000"
-    },
-    {
-      "fecha": "2026-08-10",
-      "cat": "local",
-      "titulo": "Meta libera Muse Glimmer, de 30B, para correr en tu PC",
-      "resumen": "Es un modelo abierto con licencia Apache 2.0 pensado para agentes locales. Cuantizado a unos 4 bits, ocupa menos de 20 GB.",
-      "paraVos": "Con una placa de video de gama alta, o una Mac con mucha memoria, podés tener un asistente que funciona sin internet.",
-      "fuente": "The Decoder",
-      "url": "https://the-decoder.com/meta-returns-to-open-models-with-zuckerbergs-plan-to-out-copy-china-and-sell-compute-by-auction/"
     }
   ],
   "modelos": [
@@ -880,6 +889,14 @@
     {
       "fecha": "2026-12-14",
       "texto": "El agente Gemini para empresas empieza a probar modelos de OpenAI."
+    },
+    {
+      "fecha": "2026-12-15",
+      "texto": "En la API de Google, los pedidos a Gemini 4 Argon pasan a Gemini 4 Carbon."
+    },
+    {
+      "fecha": "2026-12-15",
+      "texto": "Termina el uso gratis de Muse Ember 1.1, de Meta."
     },
     {
       "fecha": "2026-12-23",
