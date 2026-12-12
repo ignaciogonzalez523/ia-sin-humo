@@ -1,15 +1,24 @@
 {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-12",
   "destacado": {
-    "titulo": "Gemini Tasks: un agente de IA gratis, ya disponible en Argentina",
-    "bajada": "Google abrió en 190 países, incluida la Argentina, una función de Gemini que hace tareas por su cuenta: ordena el correo, arma documentos o vigila precios de vuelos. Es gratis, aunque no le aparece a todo el mundo, y pide ser mayor de 18 y usar una cuenta personal.",
-    "paraVos": "Probalo con una tarea sencilla y revisá qué permisos le das antes de dejar que toque tu correo o tu calendario.",
-    "cat": "apps",
-    "fecha": "2026-12-02",
-    "fuente": "La Nación",
-    "url": "https://www.lanacion.com.ar/tecnologia/gemini-tasks-el-agente-de-ia-de-google-ya-esta-disponible-en-argentina-nid03122026/"
+    "titulo": "GPT-6.3 Astra: OpenAI estrena un modelo que trabaja más de un día seguido",
+    "bajada": "OpenAI lanzó GPT-6.3 Astra con un \"modo persistente\", que le permite seguir con un mismo problema por más de un día. Entiende sonido y video directamente y mantiene el precio de API en $8 / $40 por millón de tokens. En ChatGPT Plus, Pro y Business, los límites de uso se triplican.",
+    "paraVos": "Si lo usás para estudiar o programar, probá darle tareas largas, pero revisá lo que hace: en las pruebas, a veces siguió sin pedir permiso cuando debía preguntar.",
+    "cat": "modelos",
+    "fecha": "2026-12-11",
+    "fuente": "Virginia Business (Reuters)",
+    "url": "https://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/"
   },
   "items": [
+    {
+      "fecha": "2026-12-11",
+      "cat": "modelos",
+      "titulo": "OpenAI lanza GPT-6.3 Astra, que puede trabajar más de un día en un problema",
+      "resumen": "El nuevo modelo tiene un \"modo persistente\": se queda laburando en una misma tarea durante más de un día. También procesa sonido y video de forma directa, sin pasar por transcripciones. El precio para desarrolladores sigue igual.",
+      "paraVos": "Si pagás ChatGPT Plus, Pro o Business, el límite de uso se triplicó respecto del modelo anterior, así que podés pedirle tareas más largas.",
+      "fuente": "Virginia Business (Reuters)",
+      "url": "https://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/"
+    },
     {
       "fecha": "2026-12-11",
       "cat": "apps",
@@ -720,15 +729,6 @@
       "paraVos": "Podés armar una planilla o una pizarra de ideas sin salir del chat ni copiar y pegar entre programas.",
       "fuente": "Blog de Claude",
       "url": "https://claude.com/blog/category/announcements"
-    },
-    {
-      "fecha": "2026-11-10",
-      "cat": "modelos",
-      "titulo": "Gemini 4 Carbon llega a la API",
-      "resumen": "Es el modelo de razonamiento más capaz de Google. Su precio de lanzamiento (US$2 / US$10 por millón de tokens) se duplica a partir del 1 de diciembre.",
-      "paraVos": "Si lo estás probando por API, conviene hacerlo antes del 1 de diciembre.",
-      "fuente": "tecadmin.net",
-      "url": "https://tecadmin.net/november-2026-ai-model-releases/"
     }
   ],
   "modelos": [
@@ -743,13 +743,13 @@
       "entrada": 8
     },
     {
-      "nombre": "GPT-6.2 Astra",
+      "nombre": "GPT-6.3 Astra",
       "empresa": "OpenAI",
-      "fecha": "2026-11-17",
+      "fecha": "2026-12-11",
       "tipo": "grande",
-      "uso": "Código difícil e investigación",
+      "uso": "Código difícil e investigación; modo persistente de más de un día",
       "precio": "$8 / $40",
-      "contexto": "1,05M",
+      "contexto": "—",
       "entrada": 8
     },
     {
@@ -875,14 +875,6 @@
   ],
   "proximo": [
     {
-      "fecha": "2026-12-11",
-      "texto": "OpenAI apaga gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 y o3-pro en su API."
-    },
-    {
-      "fecha": "2026-12-11",
-      "texto": "ChatGPT retira los GPTs personalizados y los modos de voz Advanced y Standard."
-    },
-    {
       "fecha": "2026-12-14",
       "texto": "Cierra el sitio separado claude.ai/design: pasá o descargá tus proyectos antes."
     },
@@ -964,7 +956,7 @@
       "app": "ChatGPT",
       "empresa": "OpenAI",
       "fuerte": "La app más usada del mundo, con más de mil millones de usuarios por mes. Muy completa para todo.",
-      "modelos": "GPT-6.2 Astra · GPT-6.2 Sol"
+      "modelos": "GPT-6.3 Astra · GPT-6.2 Sol"
     },
     {
       "app": "Gemini",
