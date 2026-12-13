@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-13",
   "destacado": {
     "titulo": "GPT-6.3 Astra: OpenAI estrena un modelo que trabaja más de un día seguido",
     "bajada": "OpenAI lanzó GPT-6.3 Astra con un \"modo persistente\", que le permite seguir con un mismo problema por más de un día. Entiende sonido y video directamente y mantiene el precio de API en $8 / $40 por millón de tokens. En ChatGPT Plus, Pro y Business, los límites de uso se triplican.",
@@ -27,6 +27,24 @@
       "paraVos": "Si usás ChatGPT hablando, probá la voz nueva y fijate qué límite de uso tiene tu plan.",
       "fuente": "TechRadar",
       "url": "https://www.techradar.com/ai-platforms-assistants/openai-retires-chatgpt-standard-and-advanced-voice-tomorrow-here-is-everything-you-need-to-know"
+    },
+    {
+      "fecha": "2026-12-10",
+      "cat": "local",
+      "titulo": "Zyphra libera ZAYA1.5-8B-Diffusion, un modelo abierto que escribe en paralelo",
+      "resumen": "Zyphra publicó un modelo de 8.000 millones de parámetros con licencia Apache 2.0, que se puede usar y modificar libremente. Es de tipo \"difusión\" y ya funciona con vLLM desde el primer día.",
+      "paraVos": "Si te gusta probar modelos en tu PC, es uno chico para experimentar sin pagar nada, aunque conviene esperar a que aparezcan versiones listas para Ollama.",
+      "fuente": "Zyphra",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+    },
+    {
+      "fecha": "2026-12-10",
+      "cat": "local",
+      "titulo": "Grafana libera dos modelos abiertos para analizar sistemas",
+      "resumen": "Grafana Labs presentó la familia Gavel-1. Las versiones Flash y Nano son de pesos abiertos con licencia Apache 2.0, y la más grande queda en prueba privada.",
+      "paraVos": "Es una herramienta pensada para quienes monitorean servidores. Si estudiás ingeniería, sirve de ejemplo de cómo se arman modelos abiertos para un trabajo puntual.",
+      "fuente": "Grafana Labs",
+      "url": "https://grafana.com/blog/introducing-gavel-1/"
     },
     {
       "fecha": "2026-12-10",
@@ -72,6 +90,15 @@
       "paraVos": "Si alguna vez le querés vender algo al Estado porteño, un asistente así podría ayudarte con el trámite.",
       "fuente": "MDZ",
       "url": "https://www.mdzol.com/politica/2026/12/10/caba-represento-a-la-argentina-en-un-encuentro-de-ia-del-banco-mundial-en-seul-2001338.html"
+    },
+    {
+      "fecha": "2026-12-09",
+      "cat": "modelos",
+      "titulo": "FLUX 3.1 Video ya está disponible para todos",
+      "resumen": "Black Forest Labs dejó disponible su generador de video FLUX 3.1 Video. Acepta hasta ocho imágenes de referencia mezcladas para guiar el resultado.",
+      "paraVos": "Si hacés videos con IA, podés darle varias fotos de referencia para que mantenga el mismo estilo o personaje.",
+      "fuente": "Black Forest Labs",
+      "url": "https://docs.bfl.ml/release-notes"
     },
     {
       "fecha": "2026-12-09",
@@ -153,6 +180,15 @@
       "paraVos": "No cambia nada en tus apps hoy, pero muestra que hasta las grandes empresas del sector están pidiendo reglas.",
       "fuente": "Al Jazeera",
       "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns"
+    },
+    {
+      "fecha": "2026-12-07",
+      "cat": "modelos",
+      "titulo": "Meta baja precios de Muse Ember 1.1 y saca el recargo por contexto largo",
+      "resumen": "Meta anunció que Muse Ember 1.1 baja el precio por token y ya no cobra de más cuando le pasás textos muy largos. La nota no detalla las cifras.",
+      "paraVos": "Si usás la API de Meta, procesar documentos largos te va a salir más barato. Mirá la tabla de precios antes de calcular costos.",
+      "fuente": "Meta",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
     },
     {
       "fecha": "2026-12-07",
@@ -691,42 +727,6 @@
       "titulo": "Claude se suma a videollamadas y llega a los agentes de empresa",
       "resumen": "Anthropic presentó Claude Meetings, que se suma a la videollamada y arranca el trabajo mientras se habla. También anunció que las empresas pueden correr Claude Managed Agents dentro de su propia red.",
       "paraVos": "Es la señal más clara del año: la IA pasa de contestar preguntas a trabajar sola en tareas largas.",
-      "fuente": "Blog de Claude",
-      "url": "https://claude.com/blog/category/announcements"
-    },
-    {
-      "fecha": "2026-11-12",
-      "cat": "modelos",
-      "titulo": "Gemini 4 Hydrogen reemplaza a Flash",
-      "resumen": "Es el modelo rápido y barato de Google para el uso diario. Tiene nivel gratuito y cuesta US$1,50 por millón de tokens de entrada.",
-      "paraVos": "Para estudiar o redactar en Gemini, este es el modelo de todos los días.",
-      "fuente": "tecadmin.net",
-      "url": "https://tecadmin.net/november-2026-ai-model-releases/"
-    },
-    {
-      "fecha": "2026-11-12",
-      "cat": "industria",
-      "titulo": "La IA podría sumar US$17.700 millones a la Argentina hacia 2030",
-      "resumen": "Un estudio sobre competitividad en IA calcula que equivale al 2,1% del PBI proyectado para ese año, pero advierte que las empresas tienen que acelerar la adopción.",
-      "paraVos": "Saber usar IA en el trabajo es una ventaja concreta en un país donde todavía pocas empresas la adoptaron formalmente.",
-      "fuente": "APE / Camarco",
-      "url": "https://www.camarco.org.ar/2026/11/12/la-ia-puede-sumar-us17-700-millones-a-la-argentina-hasta-2030-pero-necesita-acelerar-la-adopcion-en-empresas/"
-    },
-    {
-      "fecha": "2026-11-11",
-      "cat": "local",
-      "titulo": "MiniMax publica H3-Image con pesos abiertos",
-      "resumen": "Es un modelo para generar imágenes cuyos pesos se pueden descargar. Salió sin precio en dólares porque no se vende por API.",
-      "paraVos": "Los modelos de imagen abiertos se pueden correr en tu PC con herramientas como ComfyUI, si tenés una placa de video con suficiente memoria.",
-      "fuente": "Capital and Compute",
-      "url": "https://capitalandcompute.net/blog/new-ai-models-november-2026/"
-    },
-    {
-      "fecha": "2026-11-10",
-      "cat": "apps",
-      "titulo": "Claude suma planillas, pizarras y apps adentro del chat",
-      "resumen": "Llegaron Claude Sheets, Whiteboards y Data, y las apps de otras empresas ahora se pueden abrir dentro de la conversación gracias a MCP.",
-      "paraVos": "Podés armar una planilla o una pizarra de ideas sin salir del chat ni copiar y pegar entre programas.",
       "fuente": "Blog de Claude",
       "url": "https://claude.com/blog/category/announcements"
     }
