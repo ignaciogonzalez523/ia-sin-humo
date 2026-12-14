@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-14",
   "destacado": {
     "titulo": "GPT-6.3 Astra: OpenAI estrena un modelo que trabaja más de un día seguido",
     "bajada": "OpenAI lanzó GPT-6.3 Astra con un \"modo persistente\", que le permite seguir con un mismo problema por más de un día. Entiende sonido y video directamente y mantiene el precio de API en $8 / $40 por millón de tokens. En ChatGPT Plus, Pro y Business, los límites de uso se triplican.",
@@ -10,6 +10,51 @@
     "url": "https://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/"
   },
   "items": [
+    {
+      "fecha": "2026-12-13",
+      "cat": "industria",
+      "titulo": "Una encuesta de Anthropic: la gente teme depender de la IA",
+      "resumen": "Anthropic encuestó a 490.074 usuarios de Claude en 180 países. 215.038 mencionaron por su cuenta el miedo a depender de la IA, y el 62% de ese grupo dijo que ya vio señales de exceso de confianza.",
+      "paraVos": "Si estudiás con IA, usala para entender y no sólo para copiar: intentá primero resolver vos y después compará.",
+      "fuente": "The Decoder",
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/"
+    },
+    {
+      "fecha": "2026-12-13",
+      "cat": "industria",
+      "titulo": "OpenAI publica 12 trabajos de matemática, entre ellos una supuesta prueba de la hipótesis de Riemann",
+      "resumen": "OpenAI difundió 12 manuscritos de matemática. Uno, de unas 150 páginas, propone una prueba de la hipótesis de Riemann extendida. Un profesor de matemática la calificó de \"sueño psicodélico\" hecho por una IA sobrehumana.",
+      "paraVos": "Todavía hay que verificarla: una prueba larga hecha por IA no vale hasta que la revisen matemáticos.",
+      "fuente": "The Decoder",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+    },
+    {
+      "fecha": "2026-12-13",
+      "cat": "local",
+      "titulo": "Nvidia Nanolize rehace programas con 45 a 59% menos código",
+      "resumen": "Un equipo de Nvidia creó Nanolize, un sistema de agentes de IA que reconstruye proyectos de código abierto desde cero. Según la nota, usa entre 45 y 59% menos código y mantiene todas las funciones. El código está en GitHub.",
+      "paraVos": "Si programás, es una idea para mirar: la IA también puede servir para limpiar y achicar código viejo.",
+      "fuente": "The Decoder",
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+    },
+    {
+      "fecha": "2026-12-12",
+      "cat": "local",
+      "titulo": "Molmo 3: modelos abiertos chicos que entienden el espacio en 3D",
+      "resumen": "El Allen Institute for AI lanzó Molmo 3, modelos que ven imágenes y entienden dónde están las cosas en 3D. Vienen en versiones de 4 y 8 mil millones de parámetros, chicas para una PC.",
+      "paraVos": "Las versiones chicas se pueden probar en una PC con una placa común, ideal para proyectos de visión por computadora.",
+      "fuente": "The Decoder",
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
+    },
+    {
+      "fecha": "2026-12-12",
+      "cat": "industria",
+      "titulo": "El Reino Unido publica borradores de guías para IA de frontera",
+      "resumen": "El instituto de seguridad de IA británico publicó tres borradores de guías técnicas para desarrollar los modelos más avanzados. Todavía no son finales.",
+      "paraVos": "Son borradores, pero muestran qué reglas podrían pedirles a las empresas más adelante.",
+      "fuente": "The Decoder",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
+    },
     {
       "fecha": "2026-12-11",
       "cat": "modelos",
@@ -684,51 +729,6 @@
       "paraVos": "Si usás Office con Copilot, en las próximas semanas vas a tener un modelo más nuevo sin hacer nada.",
       "fuente": "note.com",
       "url": "https://note.com/ai_saboru_kz/n/n18740faca9bd?hl=en"
-    },
-    {
-      "fecha": "2026-11-20",
-      "cat": "apps",
-      "titulo": "ChatGPT Space llega a todos los usuarios Plus",
-      "resumen": "OpenAI empezó a habilitar Space para los usuarios Plus mayores de 18 en todo el mundo. Los usuarios gratis no pueden abrir las páginas compartidas.",
-      "paraVos": "Si pagás Plus, fijate si ya te apareció; si usás la versión gratis, por ahora no lo vas a ver.",
-      "fuente": "FourWeekMBA",
-      "url": "https://fourweekmba.com/ai-this-week-in-ai-apps-5-changes-to-claude-chatgpt-gemini/"
-    },
-    {
-      "fecha": "2026-11-18",
-      "cat": "modelos",
-      "titulo": "Google lanza Gemini 4 Neon, pensado para agentes",
-      "resumen": "Su calidad se acerca a la de Carbon, pero es más rápido. Está hecho para agentes que trabajan solos durante mucho tiempo. Cuesta US$3 por millón de tokens de entrada y US$15 de salida.",
-      "paraVos": "Si usás Gemini para tareas largas de varios pasos, Neon es el punto medio entre precio y calidad.",
-      "fuente": "llmgateway.io",
-      "url": "https://llmgateway.io/timeline"
-    },
-    {
-      "fecha": "2026-11-17",
-      "cat": "modelos",
-      "titulo": "OpenAI presenta GPT-6.2 Astra y GPT-6.2 Sol",
-      "resumen": "Son dos modelos para trabajo profesional que buscan bajar el costo de las tareas complejas. Astra es el más capaz, para programación difícil e investigación. Sol es el eficiente, para el uso de todos los días.",
-      "paraVos": "La lógica es la misma en todas las empresas: un modelo grande para lo pesado y uno mediano para lo cotidiano.",
-      "fuente": "The Neuron",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-18-2026/"
-    },
-    {
-      "fecha": "2026-11-16",
-      "cat": "modelos",
-      "titulo": "Alibaba lanza Qwen4-Max: 2,4 billones de parámetros",
-      "resumen": "Es un modelo de primer nivel con arquitectura de mezcla de expertos. Se usa sólo a través de la API, sin pesos abiertos, y la entrada cuesta US$1,50 por millón de tokens.",
-      "paraVos": "Este Qwen no se puede descargar, a diferencia de otros modelos de la misma familia. Para correr algo en tu PC, buscá las versiones abiertas.",
-      "fuente": "tecadmin.net",
-      "url": "https://tecadmin.net/november-2026-ai-model-releases/"
-    },
-    {
-      "fecha": "2026-11-12",
-      "cat": "apps",
-      "titulo": "Claude se suma a videollamadas y llega a los agentes de empresa",
-      "resumen": "Anthropic presentó Claude Meetings, que se suma a la videollamada y arranca el trabajo mientras se habla. También anunció que las empresas pueden correr Claude Managed Agents dentro de su propia red.",
-      "paraVos": "Es la señal más clara del año: la IA pasa de contestar preguntas a trabajar sola en tareas largas.",
-      "fuente": "Blog de Claude",
-      "url": "https://claude.com/blog/category/announcements"
     }
   ],
   "modelos": [
