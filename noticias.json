@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-15",
   "destacado": {
     "titulo": "GPT-6.3 Astra: OpenAI estrena un modelo que trabaja más de un día seguido",
     "bajada": "OpenAI lanzó GPT-6.3 Astra con un \"modo persistente\", que le permite seguir con un mismo problema por más de un día. Entiende sonido y video directamente y mantiene el precio de API en $8 / $40 por millón de tokens. En ChatGPT Plus, Pro y Business, los límites de uso se triplican.",
@@ -10,6 +10,15 @@
     "url": "https://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/"
   },
   "items": [
+    {
+      "fecha": "2026-12-14",
+      "cat": "local",
+      "titulo": "Fish Audio libera Realtime1-Mini, un asistente de voz abierto",
+      "resumen": "Fish Audio publicó un sistema de voz de pesos abiertos que puede hablar y escuchar a la vez, como en una charla real. Combina un modelo de razonamiento de audio de 35B parámetros (3B activos) con un detector de turnos en tiempo real.",
+      "paraVos": "Si te gusta armar tus propios asistentes de voz, ahora hay una base abierta para probar sin depender de una API paga.",
+      "fuente": "Fish Audio",
+      "url": "https://fish.audio/blog/fish-audio-realtime1-mini/"
+    },
     {
       "fecha": "2026-12-13",
       "cat": "industria",
@@ -54,6 +63,15 @@
       "paraVos": "Son borradores, pero muestran qué reglas podrían pedirles a las empresas más adelante.",
       "fuente": "The Decoder",
       "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
+    },
+    {
+      "fecha": "2026-12-12",
+      "cat": "local",
+      "titulo": "Aleph Alpha libera Bienenelfe-Mini, un modelo abierto de razonamiento",
+      "resumen": "Es un modelo chico de investigación para inglés y alemán, con 11,9B parámetros en total pero sólo 0,65B activos a la vez. Sale con licencia Apache 2.0 y con varios puntos del entrenamiento para estudiar.",
+      "paraVos": "Por lo liviano que es, sirve para que estudiantes experimenten con razonamiento en una PC común; eso sí, está pensado para inglés y alemán.",
+      "fuente": "Aleph Alpha",
+      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini"
     },
     {
       "fecha": "2026-12-11",
@@ -711,24 +729,6 @@
       "paraVos": "Si tenés una entrega, no dependas de una sola app: tené a mano otra IA como plan B.",
       "fuente": "note.com",
       "url": "https://note.com/ai_saboru_kz/n/n18740faca9bd?hl=en"
-    },
-    {
-      "fecha": "2026-11-20",
-      "cat": "apps",
-      "titulo": "Claude puede usar la computadora en planes de empresa",
-      "resumen": "Anthropic habilitó en beta el uso de computadora (que Claude maneje apps por vos) para los planes Team y Enterprise. Viene apagado y sólo el dueño de la cuenta lo puede activar.",
-      "paraVos": "Si tu facultad o trabajo usa Claude Team, preguntá si lo activaron: sirve para automatizar tareas repetitivas.",
-      "fuente": "FourWeekMBA",
-      "url": "https://fourweekmba.com/ai-this-week-in-ai-apps-5-changes-to-claude-chatgpt-gemini/"
-    },
-    {
-      "fecha": "2026-11-20",
-      "cat": "apps",
-      "titulo": "Microsoft 365 Copilot suma GPT-6.2 Sol y Astra",
-      "resumen": "Microsoft agregó los modelos nuevos de OpenAI a Copilot. Sol llega de a poco a los usuarios habilitados y Astra, en Word, Excel y PowerPoint, queda para un programa de acceso anticipado.",
-      "paraVos": "Si usás Office con Copilot, en las próximas semanas vas a tener un modelo más nuevo sin hacer nada.",
-      "fuente": "note.com",
-      "url": "https://note.com/ai_saboru_kz/n/n18740faca9bd?hl=en"
     }
   ],
   "modelos": [
@@ -874,14 +874,6 @@
     }
   ],
   "proximo": [
-    {
-      "fecha": "2026-12-14",
-      "texto": "Cierra el sitio separado claude.ai/design: pasá o descargá tus proyectos antes."
-    },
-    {
-      "fecha": "2026-12-14",
-      "texto": "El agente Gemini para empresas empieza a probar modelos de OpenAI."
-    },
     {
       "fecha": "2026-12-15",
       "texto": "En la API de Google, los pedidos a Gemini 4 Argon pasan a Gemini 4 Carbon."
