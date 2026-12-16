@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "destacado": {
     "titulo": "GPT-6.3 Astra: OpenAI estrena un modelo que trabaja más de un día seguido",
     "bajada": "OpenAI lanzó GPT-6.3 Astra con un \"modo persistente\", que le permite seguir con un mismo problema por más de un día. Entiende sonido y video directamente y mantiene el precio de API en $8 / $40 por millón de tokens. En ChatGPT Plus, Pro y Business, los límites de uso se triplican.",
@@ -10,6 +10,24 @@
     "url": "https://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/"
   },
   "items": [
+    {
+      "fecha": "2026-12-15",
+      "cat": "apps",
+      "titulo": "ElevenLabs lanza Eleven Dubbing v2.5 para doblar videos a más de 90 idiomas",
+      "resumen": "ElevenLabs presentó una nueva versión de su herramienta de doblaje con IA. Traduce audio y video a más de 90 idiomas y mantiene la voz y la forma de hablar de la persona.",
+      "paraVos": "Si hacés videos o clases grabadas, podés probar sacar versiones en otros idiomas sin volver a grabar nada.",
+      "fuente": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+    },
+    {
+      "fecha": "2026-12-15",
+      "cat": "modelos",
+      "titulo": "PixVerse V7: un modelo que genera video de hasta 60 segundos con sonido",
+      "resumen": "PixVerse presentó su versión 7 para crear videos con IA. Tiene un modo beta para clips continuos de hasta 60 segundos con audio incluido, y se puede guiar con imágenes, videos o audios de referencia.",
+      "paraVos": "Los videos de IA cada vez duran más: si te interesa el contenido, ya podés pensar en escenas largas y no sólo clips de unos segundos.",
+      "fuente": "PixVerse",
+      "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7"
+    },
     {
       "fecha": "2026-12-14",
       "cat": "local",
@@ -711,24 +729,6 @@
       "paraVos": "NVIDIA también hace las placas de video que se usan para correr IA en casa, así que su rumbo pesa en los precios y los lanzamientos.",
       "fuente": "ThursdAI",
       "url": "https://thursdai.news/releases/2026-11"
-    },
-    {
-      "fecha": "2026-11-21",
-      "cat": "local",
-      "titulo": "Ollama suma Inkling 2 Mini para correr en la compu",
-      "resumen": "La versión 0.40.17 de Ollama agrega Inkling 2 Mini, un modelo de 26.000 millones de parámetros que usa sólo 5.400 millones por vez (mezcla de expertos). Por ahora funciona sólo en Mac con chip Apple.",
-      "paraVos": "Si tenés una Mac con chip M, lo probás con un solo comando: ollama run inkling-2-mini.",
-      "fuente": "Releasebot (notas de Ollama)",
-      "url": "https://releasebot.io/updates/ollama"
-    },
-    {
-      "fecha": "2026-11-21",
-      "cat": "apps",
-      "titulo": "ChatGPT y la API de OpenAI se cayeron unas 3 horas y media",
-      "resumen": "El sábado 21 fallaron el login, las conversaciones, la búsqueda y la voz. Según OpenAI, dos bases de datos de respaldo se rompieron a la vez durante un mantenimiento.",
-      "paraVos": "Si tenés una entrega, no dependas de una sola app: tené a mano otra IA como plan B.",
-      "fuente": "note.com",
-      "url": "https://note.com/ai_saboru_kz/n/n18740faca9bd?hl=en"
     }
   ],
   "modelos": [
@@ -874,14 +874,6 @@
     }
   ],
   "proximo": [
-    {
-      "fecha": "2026-12-15",
-      "texto": "En la API de Google, los pedidos a Gemini 4 Argon pasan a Gemini 4 Carbon."
-    },
-    {
-      "fecha": "2026-12-15",
-      "texto": "Termina el uso gratis de Muse Ember 1.1, de Meta."
-    },
     {
       "fecha": "2026-12-23",
       "texto": "GPT-5.6 Sol y Terra salen de ChatGPT y Codex."
