@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "destacado": {
     "titulo": "GPT-6.3 Astra: OpenAI estrena un modelo que trabaja más de un día seguido",
     "bajada": "OpenAI lanzó GPT-6.3 Astra con un \"modo persistente\", que le permite seguir con un mismo problema por más de un día. Entiende sonido y video directamente y mantiene el precio de API en $8 / $40 por millón de tokens. En ChatGPT Plus, Pro y Business, los límites de uso se triplican.",
@@ -18,6 +18,33 @@
       "paraVos": "Las empresas de IA vigilan el uso indebido; si ves mensajes de reclutamiento o propaganda raros, desconfiá.",
       "fuente": "Anthropic",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "fecha": "2026-12-16",
+      "cat": "apps",
+      "titulo": "Google presenta Gemini Live 1 y Gemini Live Duplex 1, modelos para charlar en tiempo real",
+      "resumen": "Google anunció dos modelos de conversación por voz y cámara. El Duplex puede escuchar, mirar y hablar al mismo tiempo, como en una charla de verdad.",
+      "paraVos": "Si usás Gemini para practicar un idioma o consultar algo mostrándole la cámara, la charla debería sentirse menos cortada.",
+      "fuente": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "fecha": "2026-12-16",
+      "cat": "modelos",
+      "titulo": "Google lanza Gemini Titanium, un modelo de ciberseguridad con acceso limitado",
+      "resumen": "Es un modelo pensado para pruebas de seguridad autorizadas y defensa informática. Sólo pueden usarlo socios aprobados por Google.",
+      "paraVos": "No es para uso general: no vas a poder probarlo, pero muestra que las empresas arman modelos aparte para tareas delicadas.",
+      "fuente": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "fecha": "2026-12-16",
+      "cat": "industria",
+      "titulo": "Anthropic estima que la IA sumó productividad en EEUU, pero no se vio en los sueldos",
+      "resumen": "Según el Índice Económico de Anthropic, la IA sumó entre 0,3 y 1 punto porcentual por año al crecimiento de la productividad en EEUU desde 2025. En las industrias más expuestas a la IA, la productividad subió 20% desde fines de 2022, contra 3% en las menos expuestas.",
+      "paraVos": "Si estudiás o recién entrás a trabajar, saber usar IA puede mejorar lo que rendís, aunque por ahora no siempre se note en el sueldo.",
+      "fuente": "AI Weekly (Anthropic)",
+      "url": "https://aiweekly.co/alerts/anthropic-finds-ai-added-03-1-points-to-us-productivity-not-pay"
     },
     {
       "fecha": "2026-12-15",
@@ -702,33 +729,6 @@
       "paraVos": "Muestra que las empresas chinas siguen sacando modelos grandes y eficientes; para vos, es más competencia que tiende a bajar precios.",
       "fuente": "No Code MBA",
       "url": "https://www.nocode.mba/ai-release-tracker/2026/11"
-    },
-    {
-      "fecha": "2026-11-25",
-      "cat": "industria",
-      "titulo": "Arrancó la 2da Semana de la Inteligencia Artificial en Buenos Aires",
-      "resumen": "El Gobierno abrió la segunda edición en el Centro Cultural de la Ciencia, con charlas hasta el viernes 27. Hubo paneles con Globant, Google, Microsoft, AWS, CONAE e INVAP.",
-      "paraVos": "Si estudiás ingeniería, estos eventos son gratis y sirven para ver qué buscan las empresas y el Estado en IA.",
-      "fuente": "Argentina.gob.ar",
-      "url": "https://www.argentina.gob.ar/noticias/la-secretaria-de-innovacion-ciencia-y-tecnologia-adriana-baravalle-abrio-la-2da-semana-de"
-    },
-    {
-      "fecha": "2026-11-24",
-      "cat": "modelos",
-      "titulo": "Ya van más de 20 modelos nuevos en noviembre",
-      "resumen": "Según el registro de llmgateway.io, en noviembre salieron más de 20 modelos de 14 empresas distintas. Los últimos fueron S1 Fast y S1 Pro, el 24.",
-      "paraVos": "No hace falta seguirlos todos: con mirar las 3 o 4 familias principales y probar con tus propias tareas alcanza.",
-      "fuente": "llmgateway.io",
-      "url": "https://llmgateway.io/timeline"
-    },
-    {
-      "fecha": "2026-11-24",
-      "cat": "apps",
-      "titulo": "Claude: los artifacts se instalan como apps y llegan las skills por MCP",
-      "resumen": "Las páginas que arma Claude (artifacts) ahora se pueden instalar como apps en Mac y Windows, con acceso a tus conexiones y avisos opcionales. Además, en beta pública, un agente conectado a un servidor MCP (el estándar para enchufar la IA a otras herramientas) puede bajarse las instrucciones que escribió el autor de ese servidor.",
-      "paraVos": "Una calculadora o un tablero que le pediste a Claude puede quedar como una app más en tu compu, sin abrir el navegador.",
-      "fuente": "ThursdAI",
-      "url": "https://thursdai.news/releases/2026-11"
     }
   ],
   "modelos": [
