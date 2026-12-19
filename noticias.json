@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-19",
   "destacado": {
     "titulo": "GPT-6.3 Astra: OpenAI estrena un modelo que trabaja más de un día seguido",
     "bajada": "OpenAI lanzó GPT-6.3 Astra con un \"modo persistente\", que le permite seguir con un mismo problema por más de un día. Entiende sonido y video directamente y mantiene el precio de API en $8 / $40 por millón de tokens. En ChatGPT Plus, Pro y Business, los límites de uso se triplican.",
@@ -10,6 +10,78 @@
     "url": "https://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/"
   },
   "items": [
+    {
+      "fecha": "2026-12-17",
+      "cat": "modelos",
+      "titulo": "Mistral presenta Mistral 5 en versión preliminar, con dos modelos abiertos",
+      "resumen": "Mistral publicó dos modelos de prueba: Flash, de 422.000 millones de parámetros (usa 24.000 millones por vez), y Nano, de 95.000 millones (usa 7.000 millones). Los pesos se pueden bajar, con una licencia MIT modificada que pone condiciones a quienes los ofrecen como servicio o facturan mucho.",
+      "paraVos": "Son versiones de prueba y Flash es enorme: no es para tu PC. Igual sirve como señal de que Europa sigue sacando modelos abiertos grandes.",
+      "fuente": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "fecha": "2026-12-17",
+      "cat": "industria",
+      "titulo": "Cuatro estados de EEUU demandan a las grandes empresas de IA",
+      "resumen": "Una coalición de fiscales generales pide controles de seguridad independientes y frenar el entrenamiento o lanzamiento de sistemas de alto riesgo hasta que las empresas demuestren seguridad. La demanda nombra a OpenAI y Anthropic, según el comunicado de la fiscalía de Rhode Island.",
+      "paraVos": "Todavía es una demanda, no una sentencia. Si avanza, podría cambiar qué modelos salen y cuándo, aunque hoy no cambia nada en las apps que usás.",
+      "fuente": "Fiscalía General de Rhode Island",
+      "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+    },
+    {
+      "fecha": "2026-12-17",
+      "cat": "industria",
+      "titulo": "Google dejará que las escuelas apaguen la IA en el buscador",
+      "resumen": "El cambio llega después de un acuerdo de 1.000 millones de dólares con la FTC (la agencia de protección al consumidor de EEUU) por la privacidad de los chicos. Los controles para escuelas llegan \"en los próximos meses\" y los padres tendrán opciones parecidas con Family Link. El acuerdo todavía necesita aprobación de un juez.",
+      "paraVos": "Si estudiás o tenés hermanos chicos, quizás veas más opciones para desactivar las respuestas de IA, pero todavía no están disponibles.",
+      "fuente": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+      "fecha": "2026-12-17",
+      "cat": "apps",
+      "titulo": "Meta lanza Muse Video 2 y Muse Image 2 para crear videos e imágenes",
+      "resumen": "Muse Video 2 hace clips de hasta 30 segundos con sonido sincronizado y puede unir varias escenas. Muse Image 2 mejora la creación y edición de imágenes. Los desarrolladores acceden por la API de Meta.",
+      "paraVos": "Si querés probar video con IA, ahora hay otra opción además de las de Google y OpenAI. Para los desarrolladores, Meta publicó precios por imagen y por segundo de video.",
+      "fuente": "Meta",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+      "fecha": "2026-12-17",
+      "cat": "apps",
+      "titulo": "Adobe suma un botón para apagar todas las funciones de IA generativa",
+      "resumen": "Con la actualización de Photoshop 28.1 y Lightroom, se destildá \"Enable generative AI features\" en Preferencias. Herramientas como Seleccionar sujeto siguen funcionando. El ajuste no controla los plugins de terceros.",
+      "paraVos": "Si trabajás con diseño y no querés IA en tus archivos, ahora podés apagarla desde un solo lugar.",
+      "fuente": "Adobe",
+      "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+    },
+    {
+      "fecha": "2026-12-17",
+      "cat": "industria",
+      "titulo": "Anthropic: la IA todavía no muestra efecto claro en el desempleo ni en los sueldos",
+      "resumen": "Su informe dice que no se ve un efecto claro de la exposición a IA en el desempleo general ni en los salarios. La productividad subió más de 20% desde fines de 2022 en las industrias más expuestas, contra 3% en el resto. También marcan que hay menos empleo para gente junior.",
+      "paraVos": "Para quien está por empezar a trabajar: el riesgo que miran los datos hoy es la dificultad para entrar, más que los despidos masivos.",
+      "fuente": "Anthropic",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    },
+    {
+      "fecha": "2026-12-17",
+      "cat": "local",
+      "titulo": "Loyal comprime un asistente de 27B a 6 GB para correr en tu compu",
+      "resumen": "El modelo, basado en Qwen 3.8 de 27.000 millones de parámetros, pesa 6,16 GB de descarga, unas 8,7 veces menos que su versión completa. Tiene licencia Apache 2.0. Ojo: ese tamaño cuenta sólo los pesos, y necesita memoria extra al usarse.",
+      "paraVos": "Si tenés una placa con 8 GB de VRAM, puede ser un buen candidato para probar en Ollama o LM Studio, pero fijate la memoria extra que pide.",
+      "fuente": "Loyal (X)",
+      "url": "https://x.com/loyal/status/2133032083480355182"
+    },
+    {
+      "fecha": "2026-12-17",
+      "cat": "apps",
+      "titulo": "Perplexity publica Hydra 1 Flash: agentes de investigación que trabajan en equipo",
+      "resumen": "Perplexity dice que un agente igualó a Claude Opus 5.5 en su prueba WANDR a menor costo, y que un equipo de cuatro superó a GPT-6.2 Sol. Los pesos y el software de coordinación están disponibles. Son resultados de la propia empresa.",
+      "paraVos": "Tomalo con cautela: son pruebas de la propia empresa. Igual es una buena noticia para quien quiera armar agentes propios.",
+      "fuente": "Perplexity (X)",
+      "url": "https://x.com/perplexity_ai/status/2133248476440117552"
+    },
     {
       "fecha": "2026-12-16",
       "cat": "industria",
@@ -657,78 +729,6 @@
       "paraVos": "Por ahora es sólo un proyecto: no cambia nada en las aulas hasta que el Congreso lo apruebe.",
       "fuente": "Parlamentario",
       "url": "https://www.parlamentario.com/2026/12/01/proponen-que-la-alfabetizacion-mediatica-y-en-inteligencia-artificial-sea-obligatoria-en-todas-las-escuelas/"
-    },
-    {
-      "fecha": "2026-12-01",
-      "cat": "apps",
-      "titulo": "Claude Design ahora está dentro de Claude y el sitio aparte cierra el 14",
-      "resumen": "La herramienta de diseño de Anthropic pasó a la app principal de Claude. El sitio separado, claude.ai/design, cierra el 14 de diciembre.",
-      "paraVos": "Si tenés proyectos ahí, pasalos o descargalos antes del 14.",
-      "fuente": "Releasebot",
-      "url": "https://releasebot.io/updates/anthropic/claude"
-    },
-    {
-      "fecha": "2026-12-01",
-      "cat": "apps",
-      "titulo": "Claude llega al Apple Watch",
-      "resumen": "Anthropic sacó la app de Claude para el reloj de Apple, para hablarle por voz. Está en todos los planes, incluido el gratis, y necesita watchOS 26 o posterior y un iPhone para configurarla.",
-      "paraVos": "Si tenés Apple Watch, podés hacerle preguntas rápidas sin sacar el teléfono.",
-      "fuente": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/"
-    },
-    {
-      "fecha": "2026-12-01",
-      "cat": "modelos",
-      "titulo": "Amazon saca Ergo, su primer modelo propio de pesos abiertos",
-      "resumen": "Tiene 1,1 billones de parámetros, aunque activa unos 55 mil millones a la vez, y apunta a programación y tareas largas. Se puede descargar para usarlo en servidores propios o usarlo en la nube de Amazon.",
-      "paraVos": "Que sea abierto no quiere decir que entre en tu PC: por tamaño es para servidores de empresas.",
-      "fuente": "Kill The AI",
-      "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/"
-    },
-    {
-      "fecha": "2026-12-01",
-      "cat": "modelos",
-      "titulo": "Gemini: suben precios en la API y se redirigen los modelos 2.5",
-      "resumen": "Desde el 1 de diciembre, Gemini 4 Carbon y Argon pasan de USD 2 a 4 por millón de tokens de entrada (pedacitos de texto) y de 10 a 20 de salida. Además, los pedidos a Gemini 2.5 Pro y 2.5 Flash ahora van a modelos más nuevos.",
-      "paraVos": "Si tenés un proyecto con la API de Gemini, revisá qué modelo usa, cuánto te cuesta y si sigue funcionando igual.",
-      "fuente": "Hello Growth",
-      "url": "https://hellogrowth.ai/en/blog/ai-news-december-2026"
-    },
-    {
-      "fecha": "2026-11-30",
-      "cat": "local",
-      "titulo": "Mistral libera Clipstral, un modelo que entiende fotos, videos y texto",
-      "resumen": "Mistral publicó Multimodal Embed (apodado Clipstral), un modelo abierto de 1.240 millones de parámetros con licencia Apache 2.0. No chatea: convierte imágenes, videos y texto en números comparables, para buscar y ordenar contenido.",
-      "paraVos": "Si querés armar un buscador de fotos o videos propio (por ejemplo, para un proyecto de la facu), es una base libre y gratis; eso sí, Mistral lo pensó para una placa de servidor, no para una notebook.",
-      "fuente": "Mistral AI",
-      "url": "https://mistral.ai/news/mistral-multimodal-embed/"
-    },
-    {
-      "fecha": "2026-11-30",
-      "cat": "local",
-      "titulo": "IBM suma tres modelos abiertos Granite para leer documentos",
-      "resumen": "IBM publicó Granite Docling V2 (500M y 2B de parámetros), que pasa páginas de documentos a un formato ordenado y las exporta a Markdown, HTML o JSON. También sacó un modelo de visión para gráficos y tablas y otro para buscar páginas a partir de imágenes, sin necesidad de OCR (lectura de texto en imágenes).",
-      "paraVos": "Si tenés que pasar apuntes o PDFs escaneados a texto para un proyecto, son modelos chicos y abiertos para probar; revisá la licencia de cada uno antes de usarlos.",
-      "fuente": "IBM Research",
-      "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work"
-    },
-    {
-      "fecha": "2026-11-25",
-      "cat": "local",
-      "titulo": "JetBrains saca Mellum2.1 Instruct, un modelo abierto para programar",
-      "resumen": "JetBrains, la empresa de IntelliJ y PyCharm, lanzó Mellum2.1 Instruct con pesos abiertos. Responde directo, sin \"pensar en voz alta\" (sin cadena de razonamiento), para que los agentes de código vayan más rápido.",
-      "paraVos": "Para cambios chicos de código, un modelo que contesta directo puede ser más rápido que uno que razona; igual, probá siempre lo que te devuelve con tus tests.",
-      "fuente": "No Code MBA",
-      "url": "https://www.nocode.mba/ai-release-tracker/2026/11"
-    },
-    {
-      "fecha": "2026-11-25",
-      "cat": "modelos",
-      "titulo": "China Telecom muestra Xing4.1, con contexto de un millón de tokens",
-      "resumen": "China Telecom presentó Xing4.1-Preview, un modelo de 285.000 millones de parámetros que usa sólo 17.000 millones por respuesta (arquitectura MoE, una mezcla de \"expertos\"). Lee hasta un millón de tokens de una vez, algo así como varios libros.",
-      "paraVos": "Muestra que las empresas chinas siguen sacando modelos grandes y eficientes; para vos, es más competencia que tiende a bajar precios.",
-      "fuente": "No Code MBA",
-      "url": "https://www.nocode.mba/ai-release-tracker/2026/11"
     }
   ],
   "modelos": [
@@ -853,16 +853,6 @@
       "entrada": null
     },
     {
-      "nombre": "Amazon Ergo",
-      "empresa": "Amazon",
-      "fecha": "2026-12-01",
-      "tipo": "abierto",
-      "uso": "Programación y agentes; 1,1 billones de parámetros, para servidores",
-      "precio": "Gratis (descarga)",
-      "contexto": "1M",
-      "entrada": null
-    },
-    {
       "nombre": "Muse Glimmer",
       "empresa": "Meta",
       "fecha": "2026-08-10",
@@ -881,6 +871,16 @@
       "precio": "$0,10 / sin cargo de salida",
       "contexto": "—",
       "entrada": 0.1
+    },
+    {
+      "nombre": "Mistral 5 Flash",
+      "empresa": "Mistral AI",
+      "fecha": "2026-12-17",
+      "tipo": "abierto",
+      "uso": "Versión preliminar abierta de 422B (24B activos)",
+      "precio": "—",
+      "contexto": "—",
+      "entrada": null
     }
   ],
   "proximo": [
@@ -992,7 +992,7 @@
       "app": "Mistral Vibe",
       "empresa": "Mistral AI",
       "fuerte": "La principal empresa europea, con modelos abiertos y cerrados.",
-      "modelos": "Mistral Large 4"
+      "modelos": "Mistral Large 4 · Mistral 5 Flash y Nano (abiertos, en preview)"
     }
   ],
   "telegram": "",
