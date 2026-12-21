@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-21",
   "destacado": {
     "titulo": "GPT-6.3 Astra: OpenAI estrena un modelo que trabaja más de un día seguido",
     "bajada": "OpenAI lanzó GPT-6.3 Astra con un \"modo persistente\", que le permite seguir con un mismo problema por más de un día. Entiende sonido y video directamente y mantiene el precio de API en $8 / $40 por millón de tokens. En ChatGPT Plus, Pro y Business, los límites de uso se triplican.",
@@ -10,6 +10,78 @@
     "url": "https://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/"
   },
   "items": [
+    {
+      "fecha": "2026-12-19",
+      "cat": "local",
+      "titulo": "Ollama 0.40.25 suma Mistral 5 y Muse Glimmer 1.5",
+      "resumen": "La nueva versión de Ollama, un programa para correr IA en tu compu, agrega esos dos modelos. Mistral 5 entra por MLX, el motor de Apple para sus chips.",
+      "paraVos": "Si usás Ollama, actualizalo para probarlos, pero antes mirá cuánta memoria pide cada modelo.",
+      "fuente": "Releasebot",
+      "url": "https://releasebot.io/updates/ollama"
+    },
+    {
+      "fecha": "2026-12-19",
+      "cat": "local",
+      "titulo": "LM Studio 0.4.32 ajusta solo varias opciones de los modelos",
+      "resumen": "El programa ahora aplica la configuración de generación que trae cada modelo y reconoce el formato de herramientas de Mistral 5. Si copiaste o migraste la instalación, quizás tengas que volver a iniciar sesión en LM Link.",
+      "paraVos": "Actualizalo si los modelos te responden raro: ahora usa los ajustes que recomienda cada uno.",
+      "fuente": "Bodega One",
+      "url": "https://www.bodegaone.ai/resources/model-updates"
+    },
+    {
+      "fecha": "2026-12-19",
+      "cat": "industria",
+      "titulo": "Anthropic no dejará que su próximo Claude Opus ayude a preentrenar modelos",
+      "resumen": "Anthropic avisó que el próximo Opus se va a negar a colaborar con investigación de preentrenamiento, la primera etapa en la que un modelo aprende de montones de datos.",
+      "paraVos": "Para el uso diario no cambia nada; si investigás sobre modelos de lenguaje, tené presente esta limitación.",
+      "fuente": "AI E-News (The Next Web)",
+      "url": "https://aienews.org/digest/2026-12-20/"
+    },
+    {
+      "fecha": "2026-12-18",
+      "cat": "modelos",
+      "titulo": "Google lanza Gemini Helium, que reemplaza a Hydrogen al mismo precio",
+      "resumen": "El modelo ya está disponible en la API, con nivel gratis y pago. Cuesta USD 1,50 por millón de tokens de entrada y USD 7,50 por millón de salida, y acepta alrededor de 1 millón de tokens de contexto.",
+      "paraVos": "Si programás con la API, podés probarlo gratis, pero en ese nivel Google puede usar lo que mandás para mejorar sus productos.",
+      "fuente": "Unite.AI",
+      "url": "https://www.unite.ai/google-releases-gemini-helium-for-high-volume-ai-workloads/"
+    },
+    {
+      "fecha": "2026-12-18",
+      "cat": "local",
+      "titulo": "Meta libera Muse Glimmer 1.5, un modelo de 30B para correr en tu PC",
+      "resumen": "Es un modelo abierto con licencia Apache 2.0, pensado para programar y para agentes. Lee texto, imágenes y video, y la versión comprimida a 4 bits pesa unos 22 GiB.",
+      "paraVos": "Si tenés una placa grande o bastante memoria, es un buen candidato para probar como asistente de código local.",
+      "fuente": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/"
+    },
+    {
+      "fecha": "2026-12-18",
+      "cat": "apps",
+      "titulo": "ChatGPT ahora puede ver video en vivo mientras hablás",
+      "resumen": "OpenAI lanzó GPT-Live-1.2, un modelo de voz que suma video y pantalla compartida. El video en vivo llega a las apps de celular para Plus, Pro, Business y Enterprise; los planes Free y Go quedan sólo con audio.",
+      "paraVos": "Si tenés Plus, podés mostrarle un ejercicio o un circuito con la cámara, pero chequeá lo que responde porque puede leer mal el texto chico.",
+      "fuente": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video/"
+    },
+    {
+      "fecha": "2026-12-18",
+      "cat": "industria",
+      "titulo": "Argentina: crecen las consultas a la IA para hacer las compras de Navidad",
+      "resumen": "Según un informe de la empresa Zapia, las consultas navideñas a asistentes de IA se multiplicaron por 2,5 entre principios de noviembre y principios de diciembre. El 89% de las interacciones de compra fue para comparar precios o investigar.",
+      "paraVos": "La IA sirve para comparar, pero confirmá precio y stock en la tienda antes de pagar.",
+      "fuente": "Fortuna (Perfil)",
+      "url": "https://fortuna.perfil.com/noticias/consumo/compras-de-navidad-con-inteligencia-artificial-que-buscan-los-argentinos-y-cuanto-gastan.phtml"
+    },
+    {
+      "fecha": "2026-12-17",
+      "cat": "apps",
+      "titulo": "Claude suma dictado en cualquier app y traducción en vivo",
+      "resumen": "Desde la app de escritorio podés dictar donde tengas el cursor, también en el plan gratis. La traducción en vivo desde el celular es para Pro, Max y Ultra, y los idiomas que no son inglés siguen en beta (prueba).",
+      "paraVos": "Probá dictar apuntes o mails, y revisá el texto antes de mandarlo.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/tecno/2026/12/18/ahora-podras-hablarle-a-claude-para-dictar-textos-en-cualquier-app-y-delegar-tareas-en-50-idiomas/"
+    },
     {
       "fecha": "2026-12-17",
       "cat": "modelos",
@@ -117,6 +189,24 @@
       "paraVos": "Si estudiás o recién entrás a trabajar, saber usar IA puede mejorar lo que rendís, aunque por ahora no siempre se note en el sueldo.",
       "fuente": "AI Weekly (Anthropic)",
       "url": "https://aiweekly.co/alerts/anthropic-finds-ai-added-03-1-points-to-us-productivity-not-pay"
+    },
+    {
+      "fecha": "2026-12-15",
+      "cat": "industria",
+      "titulo": "Milei dice que Argentina no va a regular la IA de forma preventiva",
+      "resumen": "En la cumbre del G20 en Miami, el presidente rechazó poner reglas por adelantado a la inteligencia artificial y la presentó como una ventaja para atraer inversiones.",
+      "paraVos": "Por ahora no esperes una ley local que limite las herramientas de IA; igual cuidá qué datos personales les das.",
+      "fuente": "Noticias NQN",
+      "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/15/364828-milei-anuncio-que-argentina-no-regulara-la-inteligencia-artificial-y-apuesta-a-una-inversion-millonaria"
+    },
+    {
+      "fecha": "2026-12-15",
+      "cat": "industria",
+      "titulo": "Proyectan un gran centro de datos para IA en Neuquén",
+      "resumen": "Pampa Energía y el fondo Kaszek quieren construirlo, y el banco de exportación de Estados Unidos podría financiar hasta USD 3.500 millones. La inversión total podría superar los USD 10.000 millones, pero Pampa dice que todavía está en evaluación.",
+      "paraVos": "Si estudiás ingeniería, es un proyecto para seguir: cruza energía, refrigeración y sistemas, aunque todavía no está confirmado.",
+      "fuente": "MDZ",
+      "url": "https://www.mdzol.com/economia/2026/12/15/estados-unidos-prepara-una-apuesta-millonaria-por-la-inteligencia-artificial-en-argentina-2002303.html"
     },
     {
       "fecha": "2026-12-15",
@@ -639,96 +729,6 @@
       "paraVos": "Todavía no hay reglas nuevas, pero muestra que la regulación de la IA está entrando en la agenda de la región.",
       "fuente": "Prensa Latina",
       "url": "https://www.prensa-latina.cu/2026/12/03/mexico-celebrara-foros-para-avanzar-hacia-regulacion-de-ia/"
-    },
-    {
-      "fecha": "2026-12-02",
-      "cat": "industria",
-      "titulo": "N5, una fintech argentina, lanza Memo: IA para registrar reuniones de ventas",
-      "resumen": "Según la empresa, la herramienta graba y transcribe reuniones comerciales, arma los próximos pasos y actualiza el CRM, el sistema donde se guardan los clientes. Es un comunicado de la propia empresa, publicado como publicidad.",
-      "paraVos": "Muestra cómo la IA llega a tareas administrativas de empresas argentinas; los datos de mejora son de la compañía.",
-      "fuente": "Infobae (comunicado)",
-      "url": "https://www.infobae.com/america/agencias/2026/12/02/n5-lanza-memo-una-nueva-inteligencia-artificial-y-recibe-el-premio-a-la-innovacion-con-impacto-2026/"
-    },
-    {
-      "fecha": "2026-12-02",
-      "cat": "apps",
-      "titulo": "Gemini Tasks, el agente de Google, llega gratis a Argentina",
-      "resumen": "Google habilitó en 190 países una función de Gemini que hace tareas por su cuenta, como ordenar el correo o vigilar precios de vuelos. Pide ser mayor de 18, usar una cuenta personal y tener activado el historial; los planes pagos dan más uso.",
-      "paraVos": "Podés probarlo sin pagar, pero revisá a qué apps y datos le das acceso antes de dejarlo trabajar solo.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/tecnologia/gemini-tasks-el-agente-de-ia-de-google-ya-esta-disponible-en-argentina-nid03122026/"
-    },
-    {
-      "fecha": "2026-12-02",
-      "cat": "industria",
-      "titulo": "América Latina aprueba una agenda común sobre IA",
-      "resumen": "Países de América Latina y el Caribe aprobaron en San Pablo la agenda eLAC2028, con 36 objetivos sobre tecnología e inteligencia artificial. Firmaron todos menos Costa Rica, que objetó un párrafo sobre gobernanza digital.",
-      "paraVos": "No cambia nada en tu día a día, pero marca hacia dónde quiere ir la región con la IA.",
-      "fuente": "ImpactoTIC",
-      "url": "https://impactotic.co/tecnologia/agenda-elac2028-cepal-inteligencia-artificial-america-latina"
-    },
-    {
-      "fecha": "2026-12-02",
-      "cat": "modelos",
-      "titulo": "Google presenta Gemini 4 Live, para charlar por voz",
-      "resumen": "Google mostró Gemini 4 Live y Gemini 4 Live Translate, en versión de prueba para programadores. Según la empresa, la voz responde más de 3 veces más rápido que la anterior y el traductor cubre más de 70 idiomas.",
-      "paraVos": "El traductor va a ir llegando a Google Translate y Meet, así que te puede servir para videollamadas en otro idioma.",
-      "fuente": "Digest AI",
-      "url": "https://digestai.news/story/google-launches-gemini-4-live-faster-than-gemini-3-8-live"
-    },
-    {
-      "fecha": "2026-12-02",
-      "cat": "apps",
-      "titulo": "Dots, el agente siempre activo de OpenAI, llega a ChatGPT Plus",
-      "resumen": "Dots es un asistente que trabaja solo, con su propia computadora virtual, y ahora lo pueden usar quienes pagan Plus (USD 20 por mes). Es para mayores de 18, su uso cuenta dentro de los límites del plan y las fuentes no coinciden en qué países cubre esta ampliación.",
-      "paraVos": "Si tenés Plus, fijate si ya te aparece y empezá con tareas chicas, revisando lo que hace antes de darle más permisos.",
-      "fuente": "AI Daily Digest (GitHub)",
-      "url": "https://github.com/diclogic/ai-daily-digest/issues/232"
-    },
-    {
-      "fecha": "2026-12-02",
-      "cat": "industria",
-      "titulo": "Europa ya prohíbe la IA que genera imágenes íntimas sin permiso",
-      "resumen": "Desde el 2 de diciembre, la ley europea de IA prohíbe sistemas que crean o editan imágenes íntimas de personas identificables sin su consentimiento, y los que generan material de abuso sexual infantil. Las multas llegan hasta 35 millones de euros o el 7% de la facturación mundial.",
-      "paraVos": "La regla es europea, pero marca un criterio claro: nunca generes ni compartas imágenes íntimas de alguien sin su permiso.",
-      "fuente": "The Next Web",
-      "url": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines"
-    },
-    {
-      "fecha": "2026-12-02",
-      "cat": "industria",
-      "titulo": "CDW compra Lovelytics, una firma de datos e IA con raíces argentinas",
-      "resumen": "La estadounidense CDW cerró la compra por unos USD 525 millones. Lovelytics se fusionó en 2025 con la porteña Datalytics, cerca del 40% de sus más de 600 profesionales trabaja desde Argentina y planea sumar 150 personas en la región en 2027.",
-      "paraVos": "Si estudiás ingeniería, datos e IA es un área con empresas que contratan desde Argentina para clientes de afuera.",
-      "fuente": "Forbes Argentina",
-      "url": "https://www.forbesargentina.com/negocios/el-gigante-estadounidense-cdw-compro-una-firma-inteligencia-artificial-adn-argentino-us-525-millones-n103794"
-    },
-    {
-      "fecha": "2026-12-02",
-      "cat": "industria",
-      "titulo": "ATE lanza un observatorio sobre IA, trabajo y Estado",
-      "resumen": "El gremio de trabajadores estatales presentó un observatorio para capacitar, investigar y opinar sobre cómo la tecnología afecta el empleo público. Su secretario general estimó que entre el 30% y el 45% de las horas en la administración pública son tareas rutinarias que se pueden automatizar.",
-      "paraVos": "Las tareas repetitivas son las más expuestas: conviene aprender a usar IA y reforzar lo que pide criterio propio.",
-      "fuente": "ATE",
-      "url": "https://ate.org.ar/20261202-nacional/"
-    },
-    {
-      "fecha": "2026-12-02",
-      "cat": "local",
-      "titulo": "Ai2 libera MolmoWeb 2, un modelo abierto que navega la web",
-      "resumen": "Es un agente (un programa que hace tareas solo) que mira la pantalla y usa páginas web, en tamaños de 4, 9 y 27 mil millones de parámetros, que son las perillas internas del modelo. Publicaron los pesos (el modelo para descargar), datos y código de entrenamiento.",
-      "paraVos": "El más grande pide unos 80 GB de memoria de placa de video, así que en una PC común mirá la versión de 4B.",
-      "fuente": "Digest AI",
-      "url": "https://digestai.news/story/ai2-releases-molmoweb-2-with-open-training-recipe-for-web-agents"
-    },
-    {
-      "fecha": "2026-12-01",
-      "cat": "industria",
-      "titulo": "Proponen que enseñar sobre IA y medios sea obligatorio en las escuelas argentinas",
-      "resumen": "El diputado Guillermo Agüero (UCR) presentó un proyecto para que todas las escuelas enseñen a entender, revisar y verificar información, incluida la que involucra IA. También prevé capacitación gratuita para docentes.",
-      "paraVos": "Por ahora es sólo un proyecto: no cambia nada en las aulas hasta que el Congreso lo apruebe.",
-      "fuente": "Parlamentario",
-      "url": "https://www.parlamentario.com/2026/12/01/proponen-que-la-alfabetizacion-mediatica-y-en-inteligencia-artificial-sea-obligatoria-en-todas-las-escuelas/"
     }
   ],
   "modelos": [
@@ -823,11 +823,11 @@
       "entrada": 0.8
     },
     {
-      "nombre": "Gemini 4 Hydrogen",
+      "nombre": "Gemini Helium",
       "empresa": "Google",
-      "fecha": "2026-11-12",
+      "fecha": "2026-12-18",
       "tipo": "chico",
-      "uso": "Rápido y barato; tiene nivel gratis",
+      "uso": "Rápido y barato; reemplaza a Hydrogen y tiene nivel gratis",
       "precio": "$1,50 / $7,50",
       "contexto": "1M",
       "entrada": 1.5
@@ -853,13 +853,13 @@
       "entrada": null
     },
     {
-      "nombre": "Muse Glimmer",
+      "nombre": "Muse Glimmer 1.5",
       "empresa": "Meta",
-      "fecha": "2026-08-10",
+      "fecha": "2026-12-18",
       "tipo": "abierto",
-      "uso": "30B para correr local; menos de 20 GB en 4 bits",
+      "uso": "30B para código y agentes en local; unos 22 GiB en 4 bits",
       "precio": "Gratis (descarga)",
-      "contexto": "—",
+      "contexto": "1M+",
       "entrada": null
     },
     {
@@ -895,6 +895,14 @@
     {
       "fecha": "2027-01-01",
       "texto": "Gemini 3.8 Flash y 3.6 Flash duplican su precio en la API."
+    },
+    {
+      "fecha": "2027-01-05",
+      "texto": "ChatGPT retira las voces viejas de la función de leer en voz alta."
+    },
+    {
+      "fecha": "2027-01-12",
+      "texto": "Cambian los precios de la caché (texto guardado para reusar) en la API de Gemini."
     },
     {
       "fecha": "2027-01-14",
@@ -956,7 +964,7 @@
       "app": "Gemini",
       "empresa": "Google",
       "fuerte": "Viene integrada en Android, Gmail y el buscador. Es la que más creció en usuarios.",
-      "modelos": "Gemini 4 Carbon · Neon · Hydrogen · Live"
+      "modelos": "Gemini 4 Carbon · Neon · Helium · Live"
     },
     {
       "app": "Claude",
@@ -968,7 +976,7 @@
       "app": "Meta AI",
       "empresa": "Meta",
       "fuerte": "Está adentro de WhatsApp, Instagram y Facebook. También publica modelos abiertos.",
-      "modelos": "Muse Spark 1.2 · Muse Ember 1.1 · Muse Glimmer (abierto)"
+      "modelos": "Muse Spark 1.2 · Muse Ember 1.1 · Muse Glimmer 1.5 (abierto)"
     },
     {
       "app": "DeepSeek",
@@ -1108,7 +1116,7 @@
       "out": 0.5
     },
     {
-      "nombre": "GPT-6.2 Astra",
+      "nombre": "GPT-6.3 Astra",
       "in": 8,
       "out": 40
     },
@@ -1133,7 +1141,7 @@
       "out": 15
     },
     {
-      "nombre": "Gemini 4 Hydrogen",
+      "nombre": "Gemini Helium",
       "in": 1.5,
       "out": 7.5
     },
@@ -1151,15 +1159,15 @@
   "placas": [
     {
       "gpu": "NVIDIA GeForce RTX 3050 6 GB",
-      "ars": 424990,
-      "tienda": "Mercado Libre",
-      "fecha": "2026-11"
+      "ars": 583830,
+      "tienda": "Quantum Hardstore",
+      "fecha": "2026-12"
     },
     {
       "gpu": "AMD Radeon RX 7600",
-      "ars": 569999,
+      "ars": 609900,
       "tienda": "Mercado Libre",
-      "fecha": "2026-11"
+      "fecha": "2026-12"
     },
     {
       "gpu": "NVIDIA GeForce RTX 5060 Ti 8 GB",
@@ -1195,8 +1203,8 @@
   "pcs": [
     {
       "n": "Ryzen 5 5600GT + 16 GB, sin placa",
-      "ars": 1308400,
-      "tienda": "Mercado Libre",
+      "ars": 895940,
+      "tienda": "FullH4rd",
       "cf": {
         "cpu": "AMD Ryzen 5 5600GT",
         "gpu": "",
@@ -1306,5 +1314,5 @@
       }
     }
   ],
-  "preciosNota": "Precios de una publicación concreta en tiendas argentinas en octubre y noviembre de 2026. Cambian todo el tiempo: tomalos como referencia y editalos si encontrás otro."
+  "preciosNota": "Precios de una publicación concreta en tiendas argentinas en octubre, noviembre y diciembre de 2026. Cambian todo el tiempo: tomalos como referencia y editalos si encontrás otro."
 }
