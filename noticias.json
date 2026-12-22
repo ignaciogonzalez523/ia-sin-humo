@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "destacado": {
     "titulo": "GPT-6.3 Astra: OpenAI estrena un modelo que trabaja más de un día seguido",
     "bajada": "OpenAI lanzó GPT-6.3 Astra con un \"modo persistente\", que le permite seguir con un mismo problema por más de un día. Entiende sonido y video directamente y mantiene el precio de API en $8 / $40 por millón de tokens. En ChatGPT Plus, Pro y Business, los límites de uso se triplican.",
@@ -10,6 +10,15 @@
     "url": "https://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/"
   },
   "items": [
+    {
+      "fecha": "2026-12-21",
+      "cat": "modelos",
+      "titulo": "OpenAI presenta GPT-Ada, un modelo con acceso limitado",
+      "resumen": "Según el listado de lanzamientos de No Code MBA, es el primer modelo del programa Voyager de OpenAI, pensado para empresas y centros de investigación elegidos. Se dice que crea mundos 3D editables y ayuda en trabajos de ingeniería y software.",
+      "paraVos": "No lo vas a poder usar todavía: por ahora es sólo para socios elegidos, pero muestra para dónde va la IA en videojuegos e ingeniería.",
+      "fuente": "No Code MBA",
+      "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+    },
     {
       "fecha": "2026-12-19",
       "cat": "local",
@@ -36,6 +45,24 @@
       "paraVos": "Para el uso diario no cambia nada; si investigás sobre modelos de lenguaje, tené presente esta limitación.",
       "fuente": "AI E-News (The Next Web)",
       "url": "https://aienews.org/digest/2026-12-20/"
+    },
+    {
+      "fecha": "2026-12-18",
+      "cat": "local",
+      "titulo": "Prime Intellect libera INTELLECT-4, un modelo abierto para agentes",
+      "resumen": "Es un modelo de pesos abiertos de 284.000 millones de parámetros, que usa 13.000 millones por vez, con contexto de 1 millón de tokens. Fue entrenado para tareas largas de agentes.",
+      "paraVos": "Es demasiado grande para una PC común, pero sirve para ver qué modelos abiertos podrían llegar después en versiones más chicas.",
+      "fuente": "No Code MBA",
+      "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+    },
+    {
+      "fecha": "2026-12-18",
+      "cat": "local",
+      "titulo": "NVIDIA publica Nemotron-Labs Cascade-3, un modelo abierto para programar",
+      "resumen": "Es un modelo abierto de 30.000 millones de parámetros que activa 3.000 millones por vez, pensado para programación con agentes. NVIDIA dice que lo entrenó con casi un millón de entornos y tareas.",
+      "paraVos": "Al activar pocos parámetros por vez, este tipo de modelo suele correr más liviano; si tenés una placa con buena memoria, vale mirar si sale en formato para Ollama o LM Studio.",
+      "fuente": "No Code MBA",
+      "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
     },
     {
       "fecha": "2026-12-18",
@@ -702,33 +729,6 @@
       "paraVos": "Si usás Ollama, esperá la versión estable salvo que quieras experimentar; y no uses un modelo local como médico.",
       "fuente": "GitHub de Ollama",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3"
-    },
-    {
-      "fecha": "2026-12-03",
-      "cat": "modelos",
-      "titulo": "DeepSeek avisa que no va a liberar todos sus modelos más potentes sin condiciones",
-      "resumen": "Según Bloomberg, la empresa china va a dividir sus lanzamientos de pesos abiertos (modelos que podés descargar) en tres niveles según su capacidad. Los de punta sólo se liberarían después de demostrar un margen de seguridad.",
-      "paraVos": "Si dependés de modelos abiertos para correr en tu PC, tené presente que los más fuertes podrían tardar en llegar.",
-      "fuente": "Nohumans",
-      "url": "https://nohumans.jp/en/article/kesa-no-yoten-20261205-6m4i"
-    },
-    {
-      "fecha": "2026-12-03",
-      "cat": "modelos",
-      "titulo": "MiniMax lanza M4, con contexto de un millón de tokens",
-      "resumen": "La empresa china MiniMax presentó M4, que entiende texto, imágenes y video. Por ahora se usa por API (la conexión para programadores) o con planes pagos; prometió publicar los pesos para descargarlo, pero todavía no lo hizo.",
-      "paraVos": "No lo cuentes todavía como modelo abierto: hasta que no salgan los pesos, no lo podés bajar.",
-      "fuente": "DEV Community",
-      "url": "https://dev.to/rohan_techofficial_81a0f/minimax-m4-1m-token-ai-model-launches-59i7"
-    },
-    {
-      "fecha": "2026-12-03",
-      "cat": "industria",
-      "titulo": "México prepara foros para regular la IA",
-      "resumen": "La presidenta Claudia Sheinbaum dijo que regular la inteligencia artificial es indispensable. Anunció que el año que viene empieza un debate en foros con especialistas y legisladores.",
-      "paraVos": "Todavía no hay reglas nuevas, pero muestra que la regulación de la IA está entrando en la agenda de la región.",
-      "fuente": "Prensa Latina",
-      "url": "https://www.prensa-latina.cu/2026/12/03/mexico-celebrara-foros-para-avanzar-hacia-regulacion-de-ia/"
     }
   ],
   "modelos": [
