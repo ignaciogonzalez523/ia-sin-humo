@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "destacado": {
     "titulo": "GPT-6.3 Astra: OpenAI estrena un modelo que trabaja más de un día seguido",
     "bajada": "OpenAI lanzó GPT-6.3 Astra con un \"modo persistente\", que le permite seguir con un mismo problema por más de un día. Entiende sonido y video directamente y mantiene el precio de API en $8 / $40 por millón de tokens. En ChatGPT Plus, Pro y Business, los límites de uso se triplican.",
@@ -10,6 +10,24 @@
     "url": "https://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/"
   },
   "items": [
+    {
+      "fecha": "2026-12-22",
+      "cat": "modelos",
+      "titulo": "Moonshot AI presenta Kimi K3.2 Flash, un modelo chico y rápido",
+      "resumen": "Es una versión más liviana de Kimi, pensada para el uso cotidiano a menor costo. Entiende imágenes y video, y maneja hasta 1 millón de tokens (unas 750 mil palabras) de contexto.",
+      "paraVos": "Todavía no se puede bajar: según la fuente, la API y los pesos abiertos llegan más adelante.",
+      "fuente": "nocode.mba",
+      "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+    },
+    {
+      "fecha": "2026-12-21",
+      "cat": "modelos",
+      "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6",
+      "resumen": "Anthropic sacó dos modelos nuevos que mejoran a los 5.5, sobre todo en tareas visuales y espaciales. Sonnet 5.6, el más ligero, pasa a ser el modelo por defecto del plan gratis de Claude.",
+      "paraVos": "Si usás Claude gratis, desde ahora te contesta con un modelo más nuevo sin que hagas nada.",
+      "fuente": "nocode.mba",
+      "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+    },
     {
       "fecha": "2026-12-21",
       "cat": "modelos",
@@ -711,24 +729,6 @@
       "paraVos": "Si vivís en Mendoza, estate atento a la inscripción y confirmá si el curso es sin costo para vos.",
       "fuente": "Diario San Rafael",
       "url": "https://diariosanrafael.com.ar/mendoza-licitara-cursos-gratuitos-de-ia-con-una-millonaria-inversion/"
-    },
-    {
-      "fecha": "2026-12-04",
-      "cat": "local",
-      "titulo": "Qwen4-35B-A3B: un modelo abierto de Alibaba para tu PC",
-      "resumen": "Alibaba publicó para descargar un modelo que lee texto, imágenes y video, con licencia Apache 2.0, que permite uso comercial. Las versiones comprimidas (cuantizadas) en 4 bits piden unos 24 GB sumando RAM y memoria de la placa de video.",
-      "paraVos": "Si tenés 24 GB entre RAM y placa y unos 30 GB libres en disco, podés probarlo en tu compu con herramientas como Ollama.",
-      "fuente": "pasqualepillitteri.it",
-      "url": "https://pasqualepillitteri.it/en/news/39001/qwen4-35b-a3b-run-locally-24gb"
-    },
-    {
-      "fecha": "2026-12-03",
-      "cat": "local",
-      "titulo": "Ollama suma Molmo 3 y MedGemma 2 en una versión de prueba",
-      "resumen": "Ollama, un programa para correr IA en tu compu, agregó en su versión 0.40.20 preliminar a Molmo 3 (modelos de 4B y 8B, o miles de millones de parámetros) y MedGemma 2, orientado a salud. En esta versión, Molmo 3 funciona en Macs con chip de Apple.",
-      "paraVos": "Si usás Ollama, esperá la versión estable salvo que quieras experimentar; y no uses un modelo local como médico.",
-      "fuente": "GitHub de Ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3"
     }
   ],
   "modelos": [
@@ -763,11 +763,11 @@
       "entrada": 4
     },
     {
-      "nombre": "Claude Opus 5.5",
+      "nombre": "Claude Opus 5.6",
       "empresa": "Anthropic",
-      "fecha": "2026-09-25",
+      "fecha": "2026-12-21",
       "tipo": "grande",
-      "uso": "Tareas complejas y trabajo largo",
+      "uso": "Tareas complejas, código y trabajo visual",
       "precio": "—",
       "contexto": "—",
       "entrada": null
@@ -793,11 +793,11 @@
       "entrada": 2
     },
     {
-      "nombre": "Claude Sonnet 5.5",
+      "nombre": "Claude Sonnet 5.6",
       "empresa": "Anthropic",
-      "fecha": "2026-09-28",
+      "fecha": "2026-12-21",
       "tipo": "mediano",
-      "uso": "Más rápido y barato que Opus",
+      "uso": "Más rápido y barato que Opus; modelo del plan gratis",
       "precio": "—",
       "contexto": "—",
       "entrada": null
@@ -970,7 +970,7 @@
       "app": "Claude",
       "empresa": "Anthropic",
       "fuerte": "Muy fuerte en programación, escritura y agentes que trabajan solos en tareas largas.",
-      "modelos": "Fable 5.2 · Opus 5.5 · Sonnet 5.5 · Haiku 5.5"
+      "modelos": "Fable 5.2 · Opus 5.6 · Sonnet 5.6 · Haiku 5.5"
     },
     {
       "app": "Meta AI",
