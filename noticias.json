@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "destacado": {
     "titulo": "GPT-6.3 Astra: OpenAI estrena un modelo que trabaja más de un día seguido",
     "bajada": "OpenAI lanzó GPT-6.3 Astra con un \"modo persistente\", que le permite seguir con un mismo problema por más de un día. Entiende sonido y video directamente y mantiene el precio de API en $8 / $40 por millón de tokens. En ChatGPT Plus, Pro y Business, los límites de uso se triplican.",
@@ -884,10 +884,6 @@
     }
   ],
   "proximo": [
-    {
-      "fecha": "2026-12-23",
-      "texto": "GPT-5.6 Sol y Terra salen de ChatGPT y Codex."
-    },
     {
       "fecha": "2026-12-31",
       "texto": "Vence el plazo para que las empresas de IA del acuerdo voluntario con la Casa Blanca tengan equipo de seguridad y auditores externos."
