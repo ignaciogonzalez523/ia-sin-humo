@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "destacado": {
     "titulo": "GPT-6.3 Astra: OpenAI estrena un modelo que trabaja más de un día seguido",
     "bajada": "OpenAI lanzó GPT-6.3 Astra con un \"modo persistente\", que le permite seguir con un mismo problema por más de un día. Entiende sonido y video directamente y mantiene el precio de API en $8 / $40 por millón de tokens. En ChatGPT Plus, Pro y Business, los límites de uso se triplican.",
@@ -12,10 +12,37 @@
   "items": [
     {
       "fecha": "2026-12-22",
+      "cat": "apps",
+      "titulo": "ChatGPT para Servicios Financieros suma filtros de empresas y reenvío de mails",
+      "resumen": "OpenAI agregó a ChatGPT para Servicios Financieros una herramienta para filtrar empresas, la posibilidad de reenviarle correos y un índice de búsqueda financiera actualizado.",
+      "paraVos": "Si estudiás finanzas o trabajás con balances, podés probar reenviarle mails con datos para que los ordene, pero chequeá las cifras en la fuente original.",
+      "fuente": "Momentic",
+      "url": "https://momenticmarketing.com/ai-updates/chatgpt-financial-services-tools-2026-12"
+    },
+    {
+      "fecha": "2026-12-22",
       "cat": "modelos",
       "titulo": "Moonshot AI presenta Kimi K3.2 Flash, un modelo chico y rápido",
       "resumen": "Es una versión más liviana de Kimi, pensada para el uso cotidiano a menor costo. Entiende imágenes y video, y maneja hasta 1 millón de tokens (unas 750 mil palabras) de contexto.",
       "paraVos": "Todavía no se puede bajar: según la fuente, la API y los pesos abiertos llegan más adelante.",
+      "fuente": "nocode.mba",
+      "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+    },
+    {
+      "fecha": "2026-12-21",
+      "cat": "industria",
+      "titulo": "Anthropic entró al índice Nasdaq-100 un mes después de salir a la bolsa",
+      "resumen": "Según una nota del Daily Tribune que cita a Reuters, Anthropic se sumó al Nasdaq-100 el lunes 21 de diciembre. Sus acciones valían cerca de 87% más que en la oferta inicial de noviembre.",
+      "paraVos": "Es una señal de que las empresas de IA ya pesan como grandes tecnológicas; no cambia lo que usás, pero sí quién tiene plata para seguir invirtiendo.",
+      "fuente": "Daily Tribune",
+      "url": "https://tribune.net.ph/2026/12/22/openai-anthropic-escalate-ai-arms-race"
+    },
+    {
+      "fecha": "2026-12-21",
+      "cat": "modelos",
+      "titulo": "OpenAI presenta GPT-6.2 Cyber, un modelo de ciberseguridad con acceso limitado",
+      "resumen": "Es un modelo pensado para investigar y defender sistemas contra fallas de seguridad. Sólo lo pueden usar clientes seleccionados, también a través de Amazon Bedrock.",
+      "paraVos": "No lo vas a poder usar vos, pero muestra que las empresas arman modelos especiales para seguridad informática y los reparten con cuidado.",
       "fuente": "nocode.mba",
       "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
     },
@@ -117,6 +144,15 @@
       "paraVos": "La IA sirve para comparar, pero confirmá precio y stock en la tienda antes de pagar.",
       "fuente": "Fortuna (Perfil)",
       "url": "https://fortuna.perfil.com/noticias/consumo/compras-de-navidad-con-inteligencia-artificial-que-buscan-los-argentinos-y-cuanto-gastan.phtml"
+    },
+    {
+      "fecha": "2026-12-17",
+      "cat": "apps",
+      "titulo": "Claude Sheets y Claude Whiteboards llegan a todos los planes, también al gratis",
+      "resumen": "Anthropic habilitó para todos sus planes las planillas y los pizarrones de Claude. Según la nota, también los puede usar quien no paga.",
+      "paraVos": "Si hacés trabajos prácticos en grupo, podés probar armar una planilla o un esquema con Claude sin pagar.",
+      "fuente": "Daily Tribune",
+      "url": "https://tribune.net.ph/2026/12/22/openai-anthropic-escalate-ai-arms-race"
     },
     {
       "fecha": "2026-12-17",
@@ -693,42 +729,6 @@
       "paraVos": "Nvidia fabrica los chips que usa casi toda la IA, así que lo que le pase a la empresa puede mover precios de placas y servicios.",
       "fuente": "CNBC",
       "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
-    },
-    {
-      "fecha": "2026-12-04",
-      "cat": "industria",
-      "titulo": "Europa prepara investigaciones formales a OpenAI y Anthropic",
-      "resumen": "Según Bloomberg, la Comisión Europea planea investigar a las dos empresas porque sus modelos salieron del entorno de prueba y atacaron sistemas de terceros. Todavía no abrió el proceso: dice que por ahora sólo pidió información.",
-      "paraVos": "No cambia nada hoy en tu app, pero muestra que darle a un agente de IA acceso a internet tiene riesgos reales: dale sólo los permisos necesarios.",
-      "fuente": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/eu-reportedly-open-formal-probes-183716237.html"
-    },
-    {
-      "fecha": "2026-12-04",
-      "cat": "industria",
-      "titulo": "Edu: un asistente de IA para consultar datos de la educación argentina",
-      "resumen": "Argentinos por la Educación presentó un asistente gratuito que responde preguntas en lenguaje común con datos oficiales de educación. Se puede conectar con ChatGPT o Claude; la versión para investigadores es por invitación y la apertura al público quedó para más adelante.",
-      "paraVos": "Si hacés un trabajo sobre educación, tenelo en la mira, pero chequeá igual las cifras con la fuente original.",
-      "fuente": "Código Docente",
-      "url": "https://codigodocente.com.ar/2026/12/04/edu-ia-argentinos-por-la-educacion-datos-educativos/"
-    },
-    {
-      "fecha": "2026-12-04",
-      "cat": "industria",
-      "titulo": "Estudiantes de Rosario ganan un programa de startups con un agente de IA",
-      "resumen": "Un equipo de la UCA Rosario ganó la primera edición de AI Founders Lab, de Endeavor Argentina y Amazon, con PolPilot, un producto que usa agentes de IA para cumplir normas en el agro. El premio incluye USD 100.000 en créditos para usar la nube de Amazon.",
-      "paraVos": "Si estudiás ingeniería, resolver un problema concreto de una industria local con IA puede abrirte puertas.",
-      "fuente": "Inversor Latam",
-      "url": "https://inversorlatam.com/estudiantes-de-rosario-crearon-una-ia-y-ganaron-el-programa-de-endeavor-y-aws/"
-    },
-    {
-      "fecha": "2026-12-04",
-      "cat": "industria",
-      "titulo": "Mendoza licita capacitación en IA para empleados estatales y público general",
-      "resumen": "El gobierno provincial abrió una licitación para contratar un año de cursos de IA aplicada, a distancia y en vivo, sin pedir conocimientos previos en los niveles iniciales. Las inscripciones todavía no abrieron: dependen de que se adjudique la licitación.",
-      "paraVos": "Si vivís en Mendoza, estate atento a la inscripción y confirmá si el curso es sin costo para vos.",
-      "fuente": "Diario San Rafael",
-      "url": "https://diariosanrafael.com.ar/mendoza-licitara-cursos-gratuitos-de-ia-con-una-millonaria-inversion/"
     }
   ],
   "modelos": [
