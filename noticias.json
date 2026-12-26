@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "destacado": {
     "titulo": "GPT-6.3 Astra: OpenAI estrena un modelo que trabaja más de un día seguido",
     "bajada": "OpenAI lanzó GPT-6.3 Astra con un \"modo persistente\", que le permite seguir con un mismo problema por más de un día. Entiende sonido y video directamente y mantiene el precio de API en $8 / $40 por millón de tokens. En ChatGPT Plus, Pro y Business, los límites de uso se triplican.",
@@ -10,6 +10,15 @@
     "url": "https://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/"
   },
   "items": [
+    {
+      "fecha": "2026-12-24",
+      "cat": "local",
+      "titulo": "Tencent publica Hy4.1 flash, un modelo abierto para tareas de oficina y computadora",
+      "resumen": "Tencent presentó Hy4.1 flash, la versión mejorada de Hy4 flash. Fue entrenado para tareas de oficina, armar pantallas web y manejar una computadora. Dice que acierta el 74,9% de las tareas de la prueba OSWorld 2.1, casi 7 puntos más que antes.",
+      "paraVos": "Si probás modelos abiertos, anotalo: es una opción para automatizar tareas de escritorio, pero esa cifra la da la propia empresa, así que esperá pruebas independientes.",
+      "fuente": "No Code MBA",
+      "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+    },
     {
       "fecha": "2026-12-22",
       "cat": "apps",
@@ -720,15 +729,6 @@
       "paraVos": "Si tenés una PC con poca memoria, la versión chica se puede probar localmente, pero no sirve como consejo médico real.",
       "fuente": "MarkTechPost",
       "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model"
-    },
-    {
-      "fecha": "2026-12-04",
-      "cat": "industria",
-      "titulo": "Nvidia avisa que demora su informe trimestral",
-      "resumen": "Nvidia anunció que va a presentar tarde su reporte trimestral a la autoridad bursátil de Estados Unidos. Según medios como Bloomberg, su directorio investiga además a Jensen Huang, el CEO.",
-      "paraVos": "Nvidia fabrica los chips que usa casi toda la IA, así que lo que le pase a la empresa puede mover precios de placas y servicios.",
-      "fuente": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
     }
   ],
   "modelos": [
